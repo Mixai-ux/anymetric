@@ -1,5 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
 
 # Block form confirmation pages — no indexing value
 Disallow: /thank-you
