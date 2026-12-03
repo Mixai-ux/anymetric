@@ -1,4 +1,5 @@
 (function () {
+ try {
   if (localStorage.getItem('am_lang_chosen')) return;
   var c = (document.cookie.match(/(?:^|;\s*)am_country=([^;]+)/) || [])[1] || '';
   var deC = ['de', 'at', 'ch'], ruC = ['ru', 'by', 'kz'];
@@ -10,5 +11,8 @@
   else if (n === 'ru') loc = 'ru';
   else loc = 'en';
   localStorage.setItem('am_lang_chosen', 'auto');
-  if (loc !== 'en') window.location.replace('/' + loc + '/');
+  // Russian audience goes to the GitHub Pages mirror (main host is blocked in RU); DE stays on the main host.
+  var target = { de: '/de/', ru: 'https://ru.anymetric.ai/' };
+  if (loc !== 'en') window.location.replace(target[loc]);
+ } catch (e) {}
 }());

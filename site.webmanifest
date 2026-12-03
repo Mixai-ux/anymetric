@@ -1,7 +1,7 @@
 {
-  "name": "anymetric — AI Product Revenue Lab",
+  "name": "anymetric — Outsourced Product Management & Growth",
   "short_name": "anymetric",
-  "description": "AI products with outcome guaranteed. We find revenue bottlenecks and fix fast — voice & chat agents, agentic automation, AEO/GEO, analytics, team workflows.",
+  "description": "Outsourced product management for e-commerce and SaaS: acquisition, onboarding, conversion, retention, product audits and AI agents.",
   "icons": [
     {
       "src": "/android-chrome-192.png",
@@ -14,8 +14,8 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#0d1323",
-  "background_color": "#0d1323",
+  "theme_color": "#ecebe4",
+  "background_color": "#ecebe4",
   "display": "standalone",
   "start_url": "/"
 }
