@@ -37,15 +37,7 @@
 <!-- ── Plausible Analytics (privacy-first, GDPR-compliant, no cookies) ── -->
 <script defer data-domain="anymetric.ai" src="https://plausible.io/js/script.tagged-events.js"></script>
 
-<!-- ── Microsoft Clarity (heatmaps, session recordings) ── -->
-<script type="text/javascript">
-  (function(c,l,a,r,i,t,y){
-    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-  })(window, document, "clarity", "script", "wnuy5iu5x3");
-</script>
-
+<script src="/consent.js" defer></script>
 
 <script type="application/ld+json">
 {
@@ -210,7 +202,7 @@
     <div><label class="fl" for="a-email">Work email</label><input id="a-email" type="email" name="email" autocomplete="email" placeholder="you@company.com" required></div>
     <div class="full"><label class="fl" for="a-company">Company</label><input id="a-company" type="text" name="company" autocomplete="organization" placeholder="Your company"></div>
     <div class="full"><label class="fl" for="a-challenge">Your challenge &amp; the metric you want to move</label><textarea id="a-challenge" name="challenge" placeholder="The metric you want to move, the bottleneck you face, or the opportunity you think you are missing."></textarea></div>
-    <div class="full"><button type="submit" class="btn" style="width:100%" onclick="window.plausible&&plausible('Audit Form Submit',{props:{form:'audit-intake'}})">Submit for free audit →</button><p class="micro">Answered by a senior AI PM within 48h. No sales team. No follow-up unless you want one.</p></div>
+    <div class="full"><button type="submit" class="btn" style="width:100%" onclick="window.plausible&&plausible('Audit Form Submit',{props:{form:'audit-intake'}})">Submit for free audit →</button><p class="micro">Answered by a senior AI PM within 48h. No sales team. No follow-up unless you want one.</p><p class="micro consent">By submitting you agree that we use your details to reply to you. See the <a href="javascript:void(0)" onclick="openLegal('privacy')">Privacy Policy</a>.</p></div>
   </form>
 </div></section>
 
@@ -222,17 +214,18 @@
       <p>Outsourced product management and AI product revenue lab.<br>Central Europe · <a href="mailto:lab@anymetric.ai" style="text-decoration:underline">lab@anymetric.ai</a></p>
       <div class="certs"><span class="cert">AI Product Academy</span><span class="cert">Maven</span><span class="cert">DeepLearning.AI</span></div>
     </div>
-    <div class="foot-col"><h4>How we work</h4><a href="/product-management-outsourcing">Product management outsourcing</a><a href="/ai-product-management">AI product management</a><a href="/project-management">Project management</a></div>
-    <div class="foot-col"><h4>What we fix</h4><a href="/customer-acquisition">Customer acquisition</a><a href="/onboarding-activation">Onboarding and activation</a><a href="/conversion-optimization">Conversion rate optimization</a><a href="/customer-retention">Retention and repeat purchase</a><a href="/ai-agents">AI agents and automation</a><a href="/geo-aeo-optimization">GEO / AEO optimization</a><a href="/on-premise-ai">On-premise AI</a></div>
-    <div class="foot-col"><h4>Product audit</h4><a href="/product-audit">Product audit</a><a href="/ux-audit">UX and usability audit</a><a href="/customer-journey-audit">Customer journey audit</a><a href="/performance-audit">Performance and server response audit</a><a href="/seo-audit">SEO and AI-search readiness audit</a></div>
-    <div class="foot-col"><h4>Company</h4><a href="/results">Case results</a><a href="/white-label">White label for agencies</a><a href="/playbook">Product Growth Playbook</a><a href="/#audit">Free audit</a><a href="https://ru.anymetric.ai/on-premise-ai" hreflang="ru" lang="ru">Русская версия</a><a href="/de/on-premise-ai" hreflang="de" lang="de">Deutsch</a></div>
+    <div class="foot-col"><div class="fh">How we work</div><a href="/product-management-outsourcing">Product management outsourcing</a><a href="/ai-product-management">AI product management</a><a href="/project-management">Project management</a></div>
+    <div class="foot-col"><div class="fh">What we fix</div><a href="/customer-acquisition">Customer acquisition</a><a href="/onboarding-activation">Onboarding and activation</a><a href="/conversion-optimization">Conversion rate optimization</a><a href="/customer-retention">Retention and repeat purchase</a><a href="/ai-agents">AI agents and automation</a><a href="/geo-aeo-optimization">GEO / AEO optimization</a><a href="/on-premise-ai">On-premise AI</a></div>
+    <div class="foot-col"><div class="fh">Product audit</div><a href="/product-audit">Product audit</a><a href="/ux-audit">UX and usability audit</a><a href="/customer-journey-audit">Customer journey audit</a><a href="/performance-audit">Performance and server response audit</a><a href="/seo-audit">SEO and AI-search readiness audit</a></div>
+    <div class="foot-col"><div class="fh">Company</div><a href="/results">Case results</a><a href="/white-label">White label for agencies</a><a href="/playbook">Product Growth Playbook</a><a href="/#audit">Free audit</a><a href="https://ru.anymetric.ai/on-premise-ai" hreflang="ru" lang="ru">Русская версия</a><a href="/de/on-premise-ai" hreflang="de" lang="de">Deutsch</a></div>
   </div>
   <div class="foot-bot">
     <div>© 2026 anymetric. All rights reserved.</div>
     <div>
       <a href="javascript:void(0)" onclick="openLegal('privacy')">Privacy Policy</a> &nbsp;·&nbsp;
       <a href="javascript:void(0)" onclick="openLegal('terms')">Terms of Service</a> &nbsp;·&nbsp;
-      <a href="javascript:void(0)" onclick="openLegal('cookies')">Cookie Policy</a>
+      <a href="javascript:void(0)" onclick="openLegal('cookies')">Cookie Policy</a> &nbsp;·&nbsp;
+      <a href="javascript:void(0)" onclick="window.amConsent&&amConsent()">Cookie settings</a>
     </div>
   </div>
 </div></footer>

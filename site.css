@@ -202,7 +202,7 @@ footer{border-top:1px solid var(--ink);padding:44px 0 36px;color:var(--ink-2);fo
 .foot-grid{display:grid;gap:32px}
 .foot-brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:19px;letter-spacing:.04em;margin-bottom:12px}
 .foot-brand svg{width:24px;height:22px}
-.foot-col h4{font-family:var(--m);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);font-weight:500;margin-bottom:10px}
+.foot-col .fh{font-family:var(--m);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);font-weight:500;margin-bottom:10px}
 .foot-col a{display:flex;align-items:center;min-height:36px;color:var(--ink-2)}
 .foot-col a:hover{color:var(--red-d)}
 .certs{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
@@ -251,6 +251,9 @@ footer{border-top:1px solid var(--ink);padding:44px 0 36px;color:var(--ink-2);fo
 }
 
 /* ---- subpages ---- */
+.foot-col .fh{font-family:var(--m);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);font-weight:500;margin-bottom:10px}
+.consent{font-size:12px!important;opacity:.85}
+.consent a{text-decoration:underline}
 .drawer-h{font-family:var(--m);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin:22px 0 4px}
 .drawer-sub{padding:11px 0;border-bottom:1px solid var(--line);font-size:17px;font-weight:500;letter-spacing:-.01em}
 .drawer-sub:hover{color:var(--red-d)}

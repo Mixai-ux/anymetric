@@ -30,15 +30,7 @@
 <link rel="alternate" hreflang="x-default" href="https://anymetric.ai/on-premise-ai">
 <script defer data-domain="anymetric.ai" src="https://plausible.io/js/script.tagged-events.js"></script>
 
-<!-- ── Microsoft Clarity (heatmaps, session recordings) ── -->
-<!-- TODO: replace wnuy5iu5x3 after creating account at clarity.microsoft.com -->
-<script type="text/javascript">
-  (function(c,l,a,r,i,t,y){
-    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-  })(window, document, "clarity", "script", "wnuy5iu5x3");
-</script>
+<script src="/consent.js" defer></script>
 
 <script type="application/ld+json">
 {
@@ -884,7 +876,7 @@ document.querySelectorAll("form[name]").forEach(form => {
       &nbsp;·&nbsp;
       <a href="javascript:void(0)" onclick="openLegal('terms')" style="color:var(--text-muted);text-decoration:none;">AGB</a>
       &nbsp;·&nbsp;
-      <a href="javascript:void(0)" onclick="openLegal('cookies')" style="color:var(--text-muted);text-decoration:none;">Cookie-Richtlinie</a>
+      <a href="javascript:void(0)" onclick="openLegal('cookies')" style="color:var(--text-muted);text-decoration:none;">Cookie-Richtlinie</a> &nbsp;·&nbsp; <a href="javascript:void(0)" onclick="window.amConsent&&amConsent()">Cookie-Einstellungen</a>
     </div>
   </div>
 </footer>
