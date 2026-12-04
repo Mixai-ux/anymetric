@@ -1,5 +1,6 @@
 (function () {
  try {
+  if (/[?&]lang=(en|de|ru)/.test(location.search)) { localStorage.setItem('am_lang_chosen', 'manual'); return; }
   if (localStorage.getItem('am_lang_chosen')) return;
   var c = (document.cookie.match(/(?:^|;\s*)am_country=([^;]+)/) || [])[1] || '';
   var deC = ['de', 'at', 'ch'], ruC = ['ru', 'by', 'kz'];
