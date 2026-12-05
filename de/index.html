@@ -19,7 +19,7 @@
 <meta property="og:url"         content="https://anymetric.ai/de/">
 <meta property="og:title"       content="anymetric — KI-Produkt-Umsatzlabor">
 <meta property="og:description" content="KI-Produkte mit garantiertem Ergebnis. Wir finden Umsatzengpässe und beheben sie schnell — Voice- & Chat-Agenten, agentische Automatisierung, AEO/GEO, Analytics, Team-Workflows.">
-<meta property="og:image"       content="https://anymetric.ai/og-image-v2.png">
+<meta property="og:image"       content="https://anymetric.ai/og-image-v3.png">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
 <meta property="og:locale"      content="de_DE">
@@ -31,7 +31,7 @@
 <meta name="twitter:card"        content="summary_large_image">
 <meta name="twitter:title"       content="anymetric — KI-Produkt-Umsatzlabor">
 <meta name="twitter:description" content="KI-Produkte mit garantiertem Ergebnis. Wir finden Umsatzengpässe und beheben sie schnell — Voice- & Chat-Agenten, agentische Automatisierung, AEO/GEO, Analytics, Team-Workflows.">
-<meta name="twitter:image"       content="https://anymetric.ai/og-image-v2.png">
+<meta name="twitter:image"       content="https://anymetric.ai/og-image-v3.png">
 
 <!-- ── Canonical ── -->
 <link rel="canonical" href="https://anymetric.ai/de/">
@@ -781,50 +781,10 @@ nav.site-nav{display:flex;align-items:center;justify-content:space-between;heigh
         - LEFT/hypotenuse (92,8)→(8,92): CURVED — concave inward (bows toward right angle) ✓
         - Internal lines: radial fan from apex + arcs from multiple centers ✓
       -->
-      <svg class="nav-mark" width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="gld" x1="8" y1="92" x2="92" y2="8" gradientUnits="userSpaceOnUse">
-            <stop offset="0%"   stop-color="#6a4000"/>
-            <stop offset="30%"  stop-color="#b87010"/>
-            <stop offset="65%"  stop-color="#ffb94c"/>
-            <stop offset="100%" stop-color="#fff5cc"/>
-          </linearGradient>
-        </defs>
-
-        <!-- Outer triangle:
-             right side: straight (92,8)→(92,92)
-             bottom:     straight (92,92)→(8,92)
-             hypotenuse: CURVED — cubic bezier bowing inward toward right angle
-             Control points pull the curve toward ~(65,65) creating the concave "sail" shape -->
-        <path d="M92 8 L92 92 L8 92 C 38 92 72 58 92 8 Z"
-              stroke="url(#gld)" stroke-width="1.6" fill="none"
-              stroke-linejoin="round"/>
-
-        <!-- Radial fan from apex (92,8) → spread across base -->
-        <line x1="92" y1="8" x2="8"  y2="92" stroke="url(#gld)" stroke-width="0.90" opacity="0.88"/>
-        <line x1="92" y1="8" x2="24" y2="92" stroke="url(#gld)" stroke-width="0.75" opacity="0.75"/>
-        <line x1="92" y1="8" x2="40" y2="92" stroke="url(#gld)" stroke-width="0.62" opacity="0.64"/>
-        <line x1="92" y1="8" x2="56" y2="92" stroke="url(#gld)" stroke-width="0.52" opacity="0.54"/>
-        <line x1="92" y1="8" x2="72" y2="92" stroke="url(#gld)" stroke-width="0.42" opacity="0.42"/>
-
-        <!-- Horizontal parallels from hypotenuse curve to right edge
-             At each y, the curve x ≈ follows the bezier, so start a bit inside -->
-        <line x1="75" y1="24" x2="92" y2="24" stroke="url(#gld)" stroke-width="0.68" opacity="0.65"/>
-        <line x1="63" y1="38" x2="92" y2="38" stroke="url(#gld)" stroke-width="0.60" opacity="0.57"/>
-        <line x1="53" y1="52" x2="92" y2="52" stroke="url(#gld)" stroke-width="0.52" opacity="0.50"/>
-        <line x1="40" y1="66" x2="92" y2="66" stroke="url(#gld)" stroke-width="0.44" opacity="0.42"/>
-        <line x1="26" y1="80" x2="92" y2="80" stroke="url(#gld)" stroke-width="0.38" opacity="0.34"/>
-
-        <!-- Arcs — centered at right-angle corner (92,92), sweeping from base to right side
-             These give the web/mesh pattern in the lower portion of the logo -->
-        <path d="M70 92 A22 22 0 0 0 92 70" fill="none" stroke="url(#gld)" stroke-width="0.72" opacity="0.70"/>
-        <path d="M54 92 A38 38 0 0 0 92 54" fill="none" stroke="url(#gld)" stroke-width="0.64" opacity="0.62"/>
-        <path d="M38 92 A54 54 0 0 0 92 38" fill="none" stroke="url(#gld)" stroke-width="0.56" opacity="0.54"/>
-        <path d="M22 92 A70 70 0 0 0 92 22" fill="none" stroke="url(#gld)" stroke-width="0.48" opacity="0.44"/>
-        <path d="M10 92 A83 83 0 0 0 92 10" fill="none" stroke="url(#gld)" stroke-width="0.40" opacity="0.34"/>
-
-        <!-- Apex accent dot -->
-        <circle cx="92" cy="8" r="1.8" fill="#fff5cc"/>
+      <svg class="nav-mark" width="32" height="30" viewBox="-2 0 34 29" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <g stroke="#12b5c2" stroke-width="2.5"><path d="M1 2 L15 26 L29 2" transform="translate(-1.7,-0.1)"/><path d="M6.3 11 H23.7" transform="translate(-1.7,-0.7)"/></g>
+        <g stroke="#e8390e" stroke-width="2.5"><path d="M1 2 L15 26 L29 2" transform="translate(1.7,0.6)"/><path d="M6.3 11 H23.7" transform="translate(1.7,0.7)"/></g>
+        <g stroke="#111110" stroke-width="1.9"><path d="M1 2 L15 26 L29 2"/><path d="M6.3 11 H23.7"/></g>
       </svg>
       <span class="nav-wordmark">anymetric</span>
     </a>
