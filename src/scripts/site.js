@@ -36,13 +36,29 @@ matchMedia('(min-width:1024px)').addEventListener('change', () => setDrawer(fals
 
 document.addEventListener('click', (e) => { const a = e.target.closest('a[data-event]'); if (a) track(a.dataset.event); });
 
+// Services menu: closes on Escape, outside click and link click
+const mega = $('mega');
+document.addEventListener('click', (e) => { if (!mega.contains(e.target) || e.target.closest('.mega-panel a')) mega.open = false; });
+addEventListener('keydown', (e) => { if (e.key === 'Escape' && mega.open) { mega.open = false; mega.firstElementChild.focus(); } });
+
+// Phone CTA: appears after the first screen, hides while a form is visible
+const dock = $('dock');
+if (dock) {
+  let past = false, form = false;
+  const show = () => dock.classList.toggle('on', past && !form);
+  new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; show(); }).observe(document.querySelector('.hero .cta, .ph .cta'));
+  const seen = new Set();
+  const fo = new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target))); form = seen.size > 0; show(); });
+  document.querySelectorAll('form, footer').forEach((el) => fo.observe(el));
+}
+
 // Language menu and a suggestion instead of a forced redirect
 const sw = $('langSw');
 document.addEventListener('click', (e) => { if (!sw.contains(e.target)) sw.removeAttribute('open'); if (e.target.closest('[data-lang]')) store.set('am_lang_chosen', 'manual'); });
-const SUGGEST = { en: 'This page is available in English', de: 'Diese Seite gibt es auch auf Deutsch', ru: 'Эта страница есть на русском' };
-const here = document.documentElement.lang;
+const SUGGEST = { en: 'This page is available in English', de: 'Diese Seite gibt es auch auf Deutsch', ru: 'Эта страница есть на русском', pt: 'Esta página está disponível em português', ar: 'هذه الصفحة متاحة بالعربية' };
+const here = document.documentElement.lang.slice(0, 2);
 const want = (navigator.language || '').slice(0, 2).toLowerCase();
-const alt = want !== here && SUGGEST[want] && document.querySelector(`link[rel=alternate][hreflang="${want}"]`);
+const alt = want !== here && SUGGEST[want] && document.querySelector(`link[rel=alternate][hreflang^="${want}"]`);
 if (alt && !store.get('am_lang_chosen')) {
   const d = document.createElement('div'); d.className = 'lang-hint'; d.lang = want;
   const a = document.createElement('a'); a.href = alt.href; a.textContent = SUGGEST[want] + ' →';

@@ -4,7 +4,7 @@ Astro, static output. One repository builds two sites from the same content:
 
 | Site | Command | Output | Hosting |
 |---|---|---|---|
-| anymetric.ai (EN, DE) | `npm run build` | `dist` | Cloudflare Pages |
+| anymetric.ai (EN, DE, PT-BR, AR) | `npm run build` | `dist` | Cloudflare Pages |
 | ru.anymetric.ai (RU) | `npm run build:ru` | `dist-ru` | GitHub Pages, repo `anymetric-ru` |
 
 Cloudflare Pages settings: build command `npm run build`, output directory `dist`. Node version comes from `.node-version`.
@@ -23,7 +23,8 @@ Generated on build, never edited by hand: canonical, hreflang, JSON-LD, sitemap.
 - **Edit a text:** change the `.md` file, set `updated`, commit.
 - **Translate a page:** copy the EN file to the language folder with the same name, translate, set `status: draft`, run `npm run i18n -- sync <lang>/<page>`.
 - **Publish a translation:** after a native speaker has checked it, remove `status: draft`. The page then enters hreflang, sitemap and llms.txt by itself.
+- **Languages in the menu:** a language appears once its homepage is published, or earlier with `menu: true` in `locales.mjs`. Drafts open by direct link for the reviewer.
 - **See outdated translations:** `npm run i18n`.
-- **Add a language:** one line in `locales.mjs`, one line in `SUGGEST` in `src/scripts/site.js`, then `ui`, `home` and at least one page. For Arabic set `dir: 'rtl'` and check the CSS for left/right properties.
+- **Add a language:** one line in `locales.mjs`, one line in `SUGGEST` in `src/scripts/site.js`, then `ui`, `home` and at least one page. CSS uses logical properties (`padding-inline-start`, `inset-inline-end`), so right-to-left works from `dir: 'rtl'`.
 
 `npm run build` stops if a link is dead, FAQ markup differs from the text, a client brand or a guarantee appears, or hreflang is not reciprocal.

@@ -1,20 +1,28 @@
 ---
 import Langs from './Langs.astro';
+import { LOCALES } from '../lib/locales.mjs';
 import { NAV, href, label, own, page, ui } from '../lib/site';
 const { lang, slug } = Astro.props;
 const t = ui(lang);
 const h = (l: string) => href(lang, l);
 const A = 'M1 2 L15 26 L29 2', B = 'M6.3 11 H23.7';
 const layers = [['#12b5c2', '-2'], ['#e8390e', '2'], ['#111110', '0']];
-const top = [['/#services', t.services], ['/product-audit', page(lang, 'product-audit') && label(lang, 'product-audit')], ['/geo-aeo-optimization', t.geo], ['/on-premise-ai', label(lang, 'on-premise-ai')], ['/results', t.results]].filter(([, x]) => x);
+const top = [['product-audit', label(lang, 'product-audit')], ['geo-aeo-optimization', t.geo], ['results', t.results]].filter(([s]) => page(lang, s));
+const here = (s: string) => (s === slug ? 'page' : undefined);
+const arrow = LOCALES[lang].dir === 'rtl' ? '←' : '→';
 const groups = [['work', NAV.work], ['fix', NAV.fix], ['audit', NAV.audit], ['more', [NAV.ai[0], NAV.ai[1], 'white-label', 'results', 'playbook']]] as [string, string[]][];
 ---
 <nav class="nav" aria-label={t.aria.main}><div class="wrap">
   <a class="brand" href={h('/')} aria-label={t.aria.brand}><svg viewBox="0 0 30 28" fill="none" aria-hidden="true"><g stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">{layers.map(([c, x]) => <g stroke={c} opacity={x === '0' ? undefined : '.75'} stroke-width={x === '0' ? '2.4' : undefined} transform={`translate(${x},0)`}><path d={A}/><path d={B}/></g>)}</g></svg>anymetric</a>
-  <div class="links">{top.map(([l, x]) => <a href={h(l)}>{x}</a>)}</div>
+  <div class="links">
+    <details class="mega" id="mega"><summary>{t.services}</summary><div class="mega-panel"><div class="wrap">
+      {groups.map(([g, list]) => own(lang, list).length > 0 && <div><div class="fh">{t.groups[g]}</div>{own(lang, list).map((s) => <a href={h('/' + s)} aria-current={here(s)}>{label(lang, s)}</a>)}</div>)}
+    </div></div></details>
+    {top.map(([s, x]) => <a href={h('/' + s)} aria-current={here(s)}>{x}</a>)}
+  </div>
   <div class="nav-right">
     <Langs lang={lang} slug={slug} aria={t.aria.lang} />
-    <a class="btn" href={h('/#audit')} data-event="CTA Click — Free Audit">{t.freeAudit} <span aria-hidden="true">→</span></a>
+    <a class="btn" href={h('/#audit')} data-event="CTA Click — Free Audit">{t.freeAudit} <span aria-hidden="true">{arrow}</span></a>
     <button class="burger" id="burger" aria-label={t.aria.burger} aria-expanded="false" aria-controls="drawer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">{[6, 11, 16].map((y) => <rect fill="currentColor" x="3" y={y} width="18" height="2" rx="1"/>)}</svg></button>
   </div>
 </div></nav>
@@ -23,7 +31,7 @@ const groups = [['work', NAV.work], ['fix', NAV.fix], ['audit', NAV.audit], ['mo
   <button class="drawer-close" id="drawerClose" type="button" aria-label={t.aria.close}>×</button>
   <nav class="drawer-nav">
     <a class="drawer-item" href={h('/')}>{t.home}</a>
-    {groups.map(([g, list]) => own(lang, list).length > 0 && <><div class="drawer-h">{t.groups[g]}</div>{own(lang, list).map((s) => <a class="drawer-sub" href={h('/' + s)}>{label(lang, s)}</a>)}</>)}
+    {groups.map(([g, list]) => own(lang, list).length > 0 && <><div class="drawer-h">{t.groups[g]}</div>{own(lang, list).map((s) => <a class="drawer-sub" href={h('/' + s)} aria-current={here(s)}>{label(lang, s)}</a>)}</>)}
   </nav>
-  <div class="drawer-cta"><a class="btn red" href={h('/#audit')} data-event="CTA Click — Free Audit">{t.getAudit} →</a></div>
+  <div class="drawer-cta"><a class="btn red" href={h('/#audit')} data-event="CTA Click — Free Audit">{t.getAudit} {arrow}</a></div>
 </aside>

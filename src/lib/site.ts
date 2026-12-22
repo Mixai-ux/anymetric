@@ -30,12 +30,14 @@ export function href(lang: string, link: string): string {
 export const isFallback = (lang: string, slug: string) => lang !== 'en' && !has.has(`${lang}/${slug}`);
 
 /** hreflang set: published versions only, so links are always reciprocal. */
-export const alternates = (slug: string) => LANGS.filter((l) => isLive(l, slug)).map((l) => ({ lang: l, href: url(l, slug) }));
+export const alternates = (slug: string) => LANGS.filter((l) => isLive(l, slug)).map((l) => ({ lang: LOCALES[l].code, href: url(l, slug) }));
+/** Languages offered to visitors: published ones, plus those switched on in locales.mjs. */
+export const menuLangs = (current: string) => LANGS.filter((l) => l === current || isLive(l, '') || (LOCALES[l].menu && has.has(`${l}/`)));
 
 export const label = (lang: string, slug: string) => (page(lang, slug) ?? page('en', slug)).data.nav;
 
 export const NAV = {
-  work: ['product-management-outsourcing', 'ai-product-management', 'project-management'],
+  work: ['product-management-outsourcing', 'ai-product-management', 'product-analyst-outsourcing', 'project-management'],
   fix: ['customer-acquisition', 'onboarding-activation', 'conversion-optimization', 'customer-retention', 'ai-agents'],
   ai: ['geo-aeo-optimization', 'on-premise-ai'],
   audit: ['product-audit', 'ux-audit', 'customer-journey-audit', 'performance-audit', 'seo-audit'],

@@ -9,7 +9,7 @@ const thanks = target.site + href(lang, '/thank-you');
 ---
 <form class="form-grid reveal" name={name} method="POST" action="https://api.web3forms.com/submit" style={single ? 'grid-template-columns:1fr' : undefined} data-event={event} data-sending={t.sending} data-ok-title={t.okTitle} data-ok-text={t.okText} data-error={t.error}>
   <input type="hidden" name="access_key" value={target.formKey}>
-  <input type="hidden" name="subject" value={`${target.subject}${lang === 'de' ? ' [de]' : ''} ${subject}`}>
+  <input type="hidden" name="subject" value={`${target.subject}${['en', 'ru'].includes(lang) ? '' : ` [${lang}]`} ${subject}`}>
   <input type="hidden" name="redirect" value={thanks}>
   <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
   {Object.entries<any>(copy.fields).map(([k, f]) => (

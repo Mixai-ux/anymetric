@@ -3,10 +3,10 @@ import '../styles/site.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { LOCALES } from '../lib/locales.mjs';
-import { alternates, homes, page, ui, url } from '../lib/site';
+import { alternates, homes, ui, url } from '../lib/site';
 
-interface Props { lang: string; slug: string; title: string; description: string; noindex?: boolean; schema?: object[]; markdown?: boolean }
-const { lang, slug, title, description, noindex = false, schema = [], markdown = false } = Astro.props;
+interface Props { dock?: string; lang: string; slug: string; title: string; description: string; noindex?: boolean; schema?: object[]; markdown?: boolean }
+const { lang, slug, title, description, noindex = false, schema = [], markdown = false, dock } = Astro.props;
 const loc = LOCALES[lang];
 const t = ui(lang);
 const canonical = url(lang, slug);
@@ -16,14 +16,15 @@ const graph = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Organization', '@id': org, name: 'Anymetric', url: loc.site + '/', logo: loc.site + '/android-chrome-512.png',
     email: 'lab@anymetric.ai', description: (homes.find((h) => h.id === lang)!.data as any).orgDescription,
     address: { '@type': 'PostalAddress', addressCountry: 'RS' } },
-  ...(slug === '' ? [{ '@type': 'WebSite', '@id': loc.site + '/#website', url: canonical, name: 'Anymetric', inLanguage: lang, publisher: { '@id': org } }] : []),
+  ...(slug === '' ? [{ '@type': 'WebSite', '@id': loc.site + '/#website', url: canonical, name: 'Anymetric', inLanguage: loc.code, publisher: { '@id': org } }] : []),
   ...schema,
 ] };
 const image = loc.site + '/og-image-v3.png';
-const fonts = lang === 'ru' ? ['cyrillic-800', 'cyrillic-400'] : ['latin-800', 'latin-400'];
+const it = (f: string) => `inter-tight-${f}-normal`;
+const fonts = lang === 'ru' ? [it('cyrillic-800'), it('cyrillic-400')] : lang === 'ar' ? ['ibm-plex-sans-arabic-arabic-700-normal', 'ibm-plex-sans-arabic-arabic-400-normal'] : [it('latin-800'), it('latin-400')];
 ---
 <!DOCTYPE html>
-<html lang={lang} dir={loc.dir}>
+<html lang={loc.code} dir={loc.dir}>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -51,7 +52,7 @@ const fonts = lang === 'ru' ? ['cyrillic-800', 'cyrillic-400'] : ['latin-800', '
 <meta property="og:locale" content={loc.og}>
 <meta property="og:site_name" content="Anymetric">
 <meta name="twitter:card" content="summary_large_image">
-{fonts.map((f) => <link rel="preload" href={`/fonts/inter-tight-${f}-normal.woff2`} as="font" type="font/woff2" crossorigin>)}
+{fonts.map((f) => <link rel="preload" href={`/fonts/${f}.woff2`} as="font" type="font/woff2" crossorigin>)}
 <script is:inline defer data-domain="anymetric.ai" src="https://plausible.io/js/script.tagged-events.js"></script>
 <script type="application/ld+json" is:inline set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
 </head>
@@ -61,6 +62,7 @@ const fonts = lang === 'ru' ? ['cyrillic-800', 'cyrillic-400'] : ['latin-800', '
 <Header lang={lang} slug={slug} />
 <main id="main"><slot /></main>
 <Footer lang={lang} slug={slug} />
+{dock && <div class="dock" id="dock"><a class="btn" href={dock} data-event="CTA Click — Free Audit">{t.getAudit} {loc.dir === 'rtl' ? '←' : '→'}</a></div>}
 <script>
   import '../scripts/site.js';
   import '../scripts/consent.js';

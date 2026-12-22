@@ -3,6 +3,8 @@
   var L = {
     en: ['We use cookies for session recordings (Microsoft Clarity) only if you agree. Basic visit statistics (Plausible) use no cookies.', 'Accept', 'Decline', 'Cookie settings'],
     de: ['Wir verwenden Cookies für Sitzungsaufzeichnungen (Microsoft Clarity) nur mit Ihrer Zustimmung. Einfache Besuchsstatistiken (Plausible) kommen ohne Cookies aus.', 'Akzeptieren', 'Ablehnen', 'Cookie-Einstellungen'],
+    pt: ['Usamos cookies para gravar sessões (Microsoft Clarity) apenas se você concordar. As estatísticas básicas de visitas (Plausible) não usam cookies.', 'Aceitar', 'Recusar', 'Configurações de cookies'],
+    ar: ['نستخدم ملفات تعريف الارتباط لتسجيل الجلسات (Microsoft Clarity) فقط إذا وافقت. إحصاءات الزيارات الأساسية (Plausible) لا تستخدم ملفات تعريف الارتباط.', 'قبول', 'رفض', 'إعدادات ملفات تعريف الارتباط'],
     ru: ['Cookie для записи сессий (Microsoft Clarity) используются только с вашего согласия. Базовая статистика посещений (Plausible) работает без cookie.', 'Принять', 'Отклонить', 'Настройки cookie']
   };
   var lang = (document.documentElement.lang || 'en').slice(0, 2); var T = L[lang] || L.en;

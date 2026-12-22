@@ -3,10 +3,13 @@
 const MAIN = 'https://anymetric.ai';
 const RU = 'https://ru.anymetric.ai'; // GitHub Pages mirror: the main host is blocked in Russia.
 
+// A language appears in the menu once its homepage is published, or earlier with menu: true.
 export const LOCALES = {
-  en: { target: 'main', site: MAIN, prefix: '', og: 'en_GB', name: 'English', dir: 'ltr' },
-  de: { target: 'main', site: MAIN, prefix: '/de', og: 'de_DE', name: 'Deutsch', dir: 'ltr' },
-  ru: { target: 'ru', site: RU, prefix: '', og: 'ru_RU', name: 'Русский', dir: 'ltr' },
+  en: { code: 'en', target: 'main', site: MAIN, prefix: '', og: 'en_GB', name: 'English', dir: 'ltr' },
+  de: { code: 'de', target: 'main', site: MAIN, prefix: '/de', og: 'de_DE', name: 'Deutsch', dir: 'ltr', menu: true },
+  pt: { code: 'pt-BR', target: 'main', site: MAIN, prefix: '/pt-br', og: 'pt_BR', name: 'Português', dir: 'ltr' },
+  ar: { code: 'ar', target: 'main', site: MAIN, prefix: '/ar', og: 'ar_AR', name: 'العربية', dir: 'rtl' },
+  ru: { code: 'ru', target: 'ru', site: RU, prefix: '', og: 'ru_RU', name: 'Русский', dir: 'ltr' },
 };
 
 const TARGETS = {

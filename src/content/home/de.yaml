@@ -23,6 +23,7 @@ stats:
   label: Conversion zum Vorquartal
 - value: 50+
   label: UX/CX- und Produkt-Audits
+statsNote: Wie diese Zahlen entstanden sind und wo ihre Grenzen liegen
 work:
   tag: 01 · So arbeiten wir
   h2: Ein Produktteam <em>für Ihre Aufgabe.</em>
@@ -36,6 +37,10 @@ work:
     h: KI-Produktmanagement
     p: 'Anwendungsfälle, Evaluierung, Qualitätsprüfungen und Rollout für KI-Funktionen und KI-Produkte: von der Idee bis zu etwas, das Menschen dauerhaft nutzen.'
   - n: C
+    page: product-analyst-outsourcing
+    h: Externe Produkt- und Businessanalysten
+    p: 'Anforderungen, nach denen Ihr Team bauen kann: funktional, nicht-funktional und technisch, vor der Entwicklung mit einer Kennzahl verknüpft.'
+  - n: D
     page: project-management
     h: Projektmanagement
     p: Umsetzung, Dienstleister, Migrationen und Launches nach Plan, Budget und Termin.
@@ -200,21 +205,4 @@ start:
   tag: 09 · Start
   h2: Welche Kennzahl sollen wir <em>zuerst bewegen?</em>
   lead: Senden Sie uns Ihre Herausforderung. Wir ermitteln Ihre drei größten Umsatzchancen und senden innerhalb von 48 Stunden einen priorisierten Aktionsplan. Unverbindlich.
-  fields:
-    name:
-      label: Name
-      placeholder: Ihr Name
-    email:
-      label: E-Mail
-      placeholder: name@firma.de
-    company:
-      label: Unternehmen
-      placeholder: Ihr Unternehmen
-    role:
-      label: Rolle
-      placeholder: Gründer / CMO / CTO
-    challenge:
-      label: Ihre Herausforderung
-      placeholder: Die Kennzahl, der Engpass oder die Chance, die Sie Ihrer Meinung nach verpassen.
-  button: Herausforderung senden →
-  micro: Antwort von einem Senior AI PM innerhalb von 48 Stunden. Ein Gespräch nur, wenn Sie es möchten.
+  button: Kostenloses Audit anfordern →

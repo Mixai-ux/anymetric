@@ -22,6 +22,7 @@ stats:
   label: conversion QoQ
 - value: 50+
   label: UX/CX and product audits
+statsNote: How these figures were measured, and their limits
 work:
   tag: 01 · How we work
   h2: A product team <em>for your task.</em>
@@ -35,6 +36,10 @@ work:
     h: AI product management
     p: 'Use cases, evaluation, quality gates and rollout for AI features and products: from idea to something people keep using.'
   - n: C
+    page: product-analyst-outsourcing
+    h: Outsourced product and business analysts
+    p: 'Requirements your team can build from: functional, non-functional and technical, tied to a metric before development starts.'
+  - n: D
     page: project-management
     h: Project management
     p: Delivery, vendors, migrations and launches run to plan, budget and date.
@@ -204,21 +209,4 @@ start:
   tag: 09 · Start
   h2: Which metric should we <em>move first?</em>
   lead: Send us your challenge. We map your top 3 revenue opportunities and return a prioritised action plan within 48 hours. No obligation.
-  fields:
-    name:
-      label: Name
-      placeholder: Your name
-    email:
-      label: Email
-      placeholder: you@company.com
-    company:
-      label: Company
-      placeholder: Your company
-    role:
-      label: Role
-      placeholder: Founder / CMO / CTO
-    challenge:
-      label: Your challenge
-      placeholder: The metric you want to move, the bottleneck you face, or the opportunity you think you're missing.
-  button: Send your challenge →
-  micro: Answered by a senior AI PM within 48 hours. A call only if you want one.
+  button: Get the free audit →

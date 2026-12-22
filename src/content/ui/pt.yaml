@@ -1,0 +1,64 @@
+skip: Ir para o conteúdo
+home: Início
+services: Serviços
+geo: GEO / AEO
+results: Resultados
+freeAudit: Auditoria gratuita
+getAudit: Pedir auditoria gratuita
+aria: {main: Navegação principal, brand: 'anymetric, página inicial', lang: Idioma, burger: Abrir ou fechar o menu, menu: Menu, close: Fechar menu, crumbs: Trilha de navegação}
+groups: {work: Como trabalhamos, fix: O que melhoramos, audit: Auditoria de produto, more: Mais, company: Empresa}
+footer:
+  about: Experiência prática em produto, projetos e crescimento. Qualquer modelo de contratação.
+  place: Europa Central
+  rights: © 2026 anymetric. Todos os direitos reservados.
+  cookieSettings: Configurações de cookies
+page: {cta: Pedir a auditoria gratuita →, all: Todos os serviços, faq: Perguntas frequentes, relatedTag: Relacionados, related: Serviços relacionados, updated: Atualizado em}
+form:
+  tag: Auditoria gratuita
+  h2: Conte o que deve <em>melhorar primeiro.</em>
+  lead: Descreva o seu desafio e a métrica que você quer melhorar. Um gerente de produto sênior com experiência em IA responde em até 48 horas com uma análise direta. Sem apresentação de vendas.
+  fields:
+    name: {label: Nome completo, placeholder: Seu nome}
+    email: {label: E-mail profissional, placeholder: voce@empresa.com.br}
+    company: {label: Empresa, placeholder: Sua empresa}
+    challenge: {label: Seu desafio e a métrica que você quer melhorar, placeholder: 'A métrica, o gargalo ou a oportunidade que você acha que está perdendo.'}
+  button: Enviar para auditoria gratuita →
+  micro: Resposta de um gerente de produto sênior em até 48 horas. Sem equipe de vendas. Sem insistência, a menos que você queira.
+  consent: 'Ao enviar, você concorda que usemos seus dados para responder. Veja a '
+  consentLink: Política de Privacidade (em inglês)
+  sending: Enviando…
+  okTitle: Recebido. Um gerente de produto sênior responderá em até 48 horas.
+  okText: Verifique sua caixa de entrada e, por garantia, também o spam.
+  error: Algo deu errado. Tente novamente ou escreva para lab@anymetric.ai
+playbook:
+  tag: Download gratuito
+  h2: Receba o <em>playbook.</em>
+  lead: Informe seu e-mail profissional e enviaremos o material para esse endereço.
+  cta: Receber o playbook →
+  fields:
+    email: {label: E-mail profissional, placeholder: voce@empresa.com.br}
+    company: {label: Empresa, placeholder: Sua empresa}
+  button: Receber o playbook →
+  micro: Enviado por e-mail. Sem sequência de mensagens. Só o conteúdo.
+notFound:
+  title: Página não encontrada
+  h1: Esta página não existe.
+  sub: O endereço pode ter mudado ou nunca existiu. Comece por uma destas páginas ou volte ao início.
+  cta: Página inicial →
+  cards:
+  - {page: product-management-outsourcing, note: Um líder de produto sênior sem contratação fixa.}
+  - {page: product-audit, note: Auditoria com backlog priorizado.}
+  - {page: ai-product-management, note: Da ideia de IA ao produto que as pessoas usam.}
+  - {page: geo-aeo-optimization, note: Ser encontrado e citado por IA.}
+contact:
+  title: Contato
+  h1: Escreva para nós.
+  sub: Perguntas, opiniões, ideias ou algo que devemos corrigir. Lemos todas as mensagens, geralmente em até um dia.
+  email: E-mail (opcional, para podermos responder)
+  role: Sua função
+  message: Sua mensagem
+  follow: Podem me responder por e-mail
+  rolePh: Fundador · PM · Marketing · Investidor · Outro
+  messagePh: O que você está pensando? O que ficou confuso? O que faltou? Pode ser direto.
+  button: Enviar mensagem
+  okTitle: Recebido.
