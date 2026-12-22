@@ -1,5 +1,5 @@
 title: 'Anymetric: gestão de produto, projetos e crescimento'
-description: 'Gestão de produto para e-commerce e SaaS: aquisição, onboarding, conversão, retenção, auditorias e agentes de IA. Pagamento por etapa.'
+description: 'Gestão de produto para e-commerce e SaaS: aquisição, onboarding, conversão, retenção, auditorias e agentes de IA. Pagamento flexível.'
 status: draft
 updated: '2026-12-22'
 orgDescription: 'Gestão de produto para e-commerce e SaaS: aquisição de clientes, onboarding, conversão, retenção, auditorias de produto e agentes de IA.'
@@ -7,80 +7,177 @@ hero:
   eyebrow: Produto · Projetos
   eyebrowMore: ' · Design · Automação'
   h1: Seu próximo 2× já está no produto.
-  lines: ['Seu próximo', '<em>2×</em> já está', 'no produto.']
+  lines:
+  - Seu próximo
+  - <em>2×</em> já está
+  - no produto.
   sub: 'Cuidamos da gestão de produto para e-commerce e SaaS: encontramos o gargalo de receita que suas métricas não mostram, corrigimos com IA em semanas e trabalhamos por etapas que você pode verificar.'
   cta: Pedir a auditoria gratuita →
   more: O que melhoramos
 stats:
-- {value: +103%, label: vendas online no varejo}
-- {value: ×3, label: conversão de pedidos}
-- {value: +58%, label: 'conversão, trimestre a trimestre'}
-- {value: 50+, label: auditorias de UX/CX e produto}
+- value: +103%
+  label: vendas online no varejo
+- value: ×3
+  label: conversão de pedidos
+- value: +58%
+  label: conversão, trimestre a trimestre
+- value: 50+
+  label: auditorias de UX/CX e produto
 statsNote: Como esses números foram medidos e quais são os limites
 work:
   tag: 01 · Como trabalhamos
   h2: Uma equipe de produto <em>para a sua demanda.</em>
   rows:
-  - {n: A, page: product-management-outsourcing, h: Gestão de produto terceirizada, p: 'Head de produto em tempo parcial ou uma equipe externa completa: roadmap, backlog, discovery, entrega e resultados, de ponta a ponta. Gestão de produto clássica, com gestão de produtos de IA incluída.'}
-  - {n: B, page: ai-product-management, h: Gestão de produtos de IA, p: 'Casos de uso, avaliação, critérios de qualidade e lançamento de recursos e produtos de IA: da ideia a algo que as pessoas continuam usando.'}
-  - {n: C, page: product-analyst-outsourcing, h: Analistas de produto e de negócios, p: 'Requisitos que sua equipe consegue construir: funcionais, não funcionais e técnicos, ligados a uma métrica antes do desenvolvimento.'}
-  - {n: D, page: project-management, h: Gestão de projetos, p: 'Entregas, fornecedores, migrações e lançamentos dentro do plano, do orçamento e do prazo.'}
+  - n: A
+    page: product-management-outsourcing
+    h: Gestão de produto terceirizada
+    p: 'Head de produto em tempo parcial ou uma equipe externa completa: roadmap, backlog, discovery, entrega e resultados, de ponta a ponta. Gestão de produto clássica, com gestão de produtos de IA incluída.'
+  - n: B
+    page: ai-product-management
+    h: Gestão de produtos de IA
+    p: 'Casos de uso, avaliação, critérios de qualidade e lançamento de recursos e produtos de IA: da ideia a algo que as pessoas continuam usando.'
+  - n: C
+    page: product-team
+    h: Equipe de produto e especialistas
+    p: 'Um especialista ou uma equipe: produto, análise, design, desenvolvimento web e mobile, QA, dados, DevOps, CTO. Por hora, tarefa, etapa ou projeto.'
+  - n: D
+    page: project-management
+    h: Gestão de projetos
+    p: Entregas, fornecedores, migrações e lançamentos dentro do plano, do orçamento e do prazo.
 fix:
   tag: 02 · O que melhoramos
   h2: Da primeira visita à <em>recompra.</em>
   rows:
-  - {n: '01', page: customer-acquisition, h: Aquisição de clientes, p: 'SEO, visibilidade na busca com IA (GEO / AEO), tráfego e funil por canal: ser encontrado no Google e citado pelo ChatGPT.'}
-  - {n: '02', page: onboarding-activation, h: Onboarding e ativação, p: 'Cadastro, primeira compra, primeiro valor. Removemos o que impede novos usuários de começar.'}
-  - {n: '03', page: conversion-optimization, h: Otimização de conversão, p: 'Catálogo, carrinho e checkout, refeitos com base em pesquisa de UX e testados com dados.'}
-  - {n: '04', page: customer-retention, h: Retenção e recompra, p: 'Fidelidade, comunicação ao longo do ciclo de vida, reativação de clientes que saíram.'}
-  - {n: '05', page: product-audit, h: 'Auditoria de produto: funcional e não funcional', p: 'Funcional: UX e usabilidade, jornada do cliente, onde clientes e receita se perdem. Não funcional: velocidade, resposta do servidor, segurança, arquitetura, leitura por buscadores e agentes de IA.'}
-  - {n: '06', page: ai-agents, h: Agentes de IA e automação, p: 'Agentes de chat e voz, automação de processos e IA em servidor próprio, apoiados nas melhorias acima.'}
-chips: [product-management-outsourcing, ai-product-management, product-audit, geo-aeo-optimization]
+  - n: '01'
+    page: customer-acquisition
+    h: Aquisição de clientes
+    p: 'SEO, visibilidade na busca com IA (GEO / AEO), tráfego e funil por canal: ser encontrado no Google e citado pelo ChatGPT.'
+  - n: '02'
+    page: onboarding-activation
+    h: Onboarding e ativação
+    p: Cadastro, primeira compra, primeiro valor. Removemos o que impede novos usuários de começar.
+  - n: '03'
+    page: conversion-optimization
+    h: Otimização de conversão
+    p: Catálogo, carrinho e checkout, refeitos com base em pesquisa de UX e testados com dados.
+  - n: '04'
+    page: customer-retention
+    h: Retenção e recompra
+    p: Fidelidade, comunicação ao longo do ciclo de vida, reativação de clientes que saíram.
+  - n: '05'
+    page: product-audit
+    h: 'Auditoria de produto: funcional e não funcional'
+    p: 'Funcional: UX e usabilidade, jornada do cliente, onde clientes e receita se perdem. Não funcional: velocidade, resposta do servidor, segurança, arquitetura, leitura por buscadores e agentes de IA.'
+  - n: '06'
+    page: ai-agents
+    h: Agentes de IA e automação
+    p: Agentes de chat e voz, automação de processos e IA em servidor próprio, apoiados nas melhorias acima.
+chips:
+- product-management-outsourcing
+- ai-product-management
+- product-audit
+- geo-aeo-optimization
 systems:
   tag: 03 · Sistemas
   h2: Como o dinheiro <em>realmente se move.</em>
   cards:
-  - {h: GEO / AEO, p: O cliente pergunta a uma IA. Sua marca vira a resposta citada., href: /geo-aeo-optimization, more: Otimização GEO e AEO →, alt: 'Da pergunta à IA e à resposta citada', labels: [busca, IA, citado]}
-  - {h: Agente de voz, p: 'Entra uma chamada perdida, sai um agendamento qualificado. Vários idiomas, 24 horas por dia.', href: '#voice', more: Veja um exemplo →, alt: Da chamada ao agendamento, labels: [voz, agenda]}
-  - {h: Automação com agentes, p: Três filas manuais viram um único fluxo que se conclui sozinho., href: /ai-agents, more: Automatizar um processo →, alt: Três filas em um fluxo com agente, labels: [agente]}
+  - h: GEO / AEO
+    p: O cliente pergunta a uma IA. Sua marca vira a resposta citada.
+    href: /geo-aeo-optimization
+    more: Otimização GEO e AEO →
+    alt: Da pergunta à IA e à resposta citada
+    labels:
+    - busca
+    - IA
+    - citado
+  - h: Agente de voz
+    p: Entra uma chamada perdida, sai um agendamento qualificado. Vários idiomas, 24 horas por dia.
+    href: '#voice'
+    more: Veja um exemplo →
+    alt: Da chamada ao agendamento
+    labels:
+    - voz
+    - agenda
+  - h: Automação com agentes
+    p: Três filas manuais viram um único fluxo que se conclui sozinho.
+    href: /ai-agents
+    more: Automatizar um processo →
+    alt: Três filas em um fluxo com agente
+    labels:
+    - agente
 voice:
   tag: 04 · IA conversacional
   h2: Converse com o produto <em>que vende.</em>
   sub: 'Um agente de voz e chat no seu site: responde perguntas, qualifica leads e agenda a conversa.'
   cta: Testar no seu caso de uso →
   note: Conversa ilustrativa
-  chat: ['Olá, sou o assistente da anymetric. O que você quer melhorar?', 'Perdemos ligações depois das 18h.', 'Então a noite é o seu ganho mais barato. Posso atender, qualificar e agendar. Quer uma auditoria de 10 minutos?', 'Sim, na quinta-feira.']
+  chat:
+  - Olá, sou o assistente da anymetric. O que você quer melhorar?
+  - Perdemos ligações depois das 18h.
+  - Então a noite é o seu ganho mais barato. Posso atender, qualificar e agendar. Quer uma auditoria de 10 minutos?
+  - Sim, na quinta-feira.
 approach:
   tag: 05 · Método
   h2: Como <em>trabalhamos.</em>
   steps:
-  - {h: Encontrar, p: A oportunidade de receita mais rápida.}
-  - {h: Planejar, p: 'Um plano priorizado, não uma apresentação.'}
-  - {h: Entregar, p: 'Construir, testar, lançar. Rápido.'}
-  - {h: Medir, p: Melhorar e acumular o efeito.}
-  - {h: Repetir, p: Continuamos trabalhando. Você cresce.}
+  - h: Encontrar
+    p: A oportunidade de receita mais rápida.
+  - h: Planejar
+    p: Um plano priorizado, não uma apresentação.
+  - h: Entregar
+    p: Construir, testar, lançar. Rápido.
+  - h: Medir
+    p: Melhorar e acumular o efeito.
+  - h: Repetir
+    p: Continuamos trabalhando. Você cresce.
 audit:
   tag: 06 · Auditoria gratuita
   h2: Qual das suas métricas é a mais <em>subestimada?</em>
   lead: Conte onde você está travado ou onde suspeita que existe a maior oportunidade. Um gerente de produto sênior com experiência em IA volta com uma auditoria direta e aplicável. Sem apresentação de vendas.
-  steps: [Envie o seu desafio, Receba uma auditoria personalizada em até 48 horas, 'Decida, sem pressão, se faz sentido trabalharmos juntos']
+  steps:
+  - Envie o seu desafio
+  - Receba uma auditoria personalizada em até 48 horas
+  - Decida, sem pressão, se faz sentido trabalharmos juntos
   fields:
-    name: {label: Nome completo, placeholder: Seu nome}
-    email: {label: E-mail profissional, placeholder: voce@empresa.com.br}
-    company: {label: Empresa, placeholder: Sua empresa}
-    role: {label: Sua função, placeholder: CMO / CTO / fundador}
-    focus: {label: Foco principal, placeholder: ''}
-    challenge: {label: Seu desafio e a métrica que você quer melhorar, placeholder: 'Por exemplo: nossa taxa de conversão caiu desde que a busca com IA cresceu. Estamos perdendo visibilidade e precisamos saber o que corrigir primeiro.'}
+    name:
+      label: Nome completo
+      placeholder: Seu nome
+    email:
+      label: E-mail profissional
+      placeholder: voce@empresa.com.br
+    company:
+      label: Empresa
+      placeholder: Sua empresa
+    role:
+      label: Sua função
+      placeholder: CMO / CTO / fundador
+    focus:
+      label: Foco principal
+      placeholder: ''
+    challenge:
+      label: Seu desafio e a métrica que você quer melhorar
+      placeholder: 'Por exemplo: nossa taxa de conversão caiu desde que a busca com IA cresceu. Estamos perdendo visibilidade e precisamos saber o que corrigir primeiro.'
   button: Enviar para auditoria gratuita →
   micro: Resposta de um gerente de produto sênior em até 48 horas. Sem equipe de vendas. Sem insistência, a menos que você queira.
-  options: [Escolha sua prioridade..., Crescimento de receita e conversão, Redução de custos e automação, Desenvolvimento de produto de IA, Experiência e retenção de clientes, Visibilidade em IA (GEO / AEO), Dados e analytics]
+  options:
+  - Escolha sua prioridade...
+  - Crescimento de receita e conversão
+  - Redução de custos e automação
+  - Desenvolvimento de produto de IA
+  - Experiência e retenção de clientes
+  - Visibilidade em IA (GEO / AEO)
+  - Dados e analytics
 playbook:
   tag: 07 · Download gratuito
   h2: O Playbook de <em>Crescimento de Produto.</em>
-  lead: 'Os frameworks, arquiteturas e estratégias que usamos para melhorar métricas de receita, da otimização GEO aos sistemas com agentes.'
+  lead: Os frameworks, arquiteturas e estratégias que usamos para melhorar métricas de receita, da otimização GEO aos sistemas com agentes.
   fields:
-    email: {label: E-mail profissional, placeholder: voce@empresa.com.br}
-    company: {label: Empresa, placeholder: Sua empresa}
+    email:
+      label: E-mail profissional
+      placeholder: voce@empresa.com.br
+    company:
+      label: Empresa
+      placeholder: Sua empresa
   button: Receber o playbook →
   micro: Enviado por e-mail. Sem sequência de mensagens. Só o conteúdo.
 faq:
@@ -88,14 +185,22 @@ faq:
   h2: Perguntas que merecem <em>respostas de verdade.</em>
   lead: Escritas do jeito que quem decide pesquisa e que a IA cita.
   items:
-  - {q: 'O que é gestão de produto terceirizada?', a: 'É a gestão de produto feita por um líder sênior ou uma equipe externa, em vez de uma contratação fixa. O escopo é o mesmo: estratégia, roadmap, backlog, entrega e resultados. Você tem senioridade sem um salário permanente e pode aumentar ou reduzir o volume.'}
-  - {q: 'Qual é a diferença para uma agência ou um head de produto contratado?', a: 'Uma agência costuma entregar peças, como layouts ou código, e um head de produto contratado é um compromisso de longo prazo. Nós assumimos as decisões e os resultados de produto em um escopo e período definidos, junto com sua equipe e seus fornecedores.'}
-  - {q: 'Qual métrica devemos melhorar primeiro?', a: 'A que mais faz você perder receita. A auditoria gratuita olha aquisição, onboarding, conversão e retenção em conjunto e aponta as três maiores oportunidades, para que a escolha se baseie em dados e não em opinião.'}
-  - {q: 'O que a auditoria gratuita inclui e quanto tempo leva?', a: 'Você envia o desafio pelo formulário e, em até 48 horas, um gerente de produto sênior devolve uma análise personalizada com as três maiores oportunidades de receita, o caminho mais rápido para um primeiro resultado e uma estimativa de escopo. A entrega é por escrito e, se quiser conversar, estamos disponíveis.'}
-  - {q: 'Como vocês cobram?', a: 'O trabalho é dividido em etapas verificáveis, com uma métrica combinada antes do início, e você paga por etapa, não por hora. O preço é definido por projeto ou mensalidade. A auditoria gratuita mostra um escopo claro antes de qualquer compromisso financeiro.'}
-  - {q: 'Quanto tempo leva um projeto típico?', a: 'Auditoria e backlog levam cerca de uma semana. Uma primeira automação em produção ou otimização GEO leva de duas a quatro semanas. Um produto de IA completo (MLP) leva de quatro a oito semanas, conforme o escopo, e instalações em servidor próprio somam uma a duas semanas de infraestrutura. Todos os prazos são combinados antes do início.'}
-  - {q: 'O que é otimização GEO e ela afeta a receita?', a: 'GEO (generative engine optimization) organiza seu conteúdo e seus sinais de autoridade para que IAs como ChatGPT, Perplexity e Gemini possam citar você. O relatório State of AEO da HubSpot citou 11,4% de conversão em visitas vindas de IA contra 5,3% na busca orgânica, no e-commerce global. É um único relatório e os resultados variam por mercado. Não prometemos citações nem posições.'}
-  - {q: 'Vocês criam agentes de IA e instalam IA em nossos próprios servidores?', a: 'Sim. Criamos agentes de chat e voz e automação de processos, e a instalação em servidor próprio é um dos nossos serviços principais, com modelos locais, orquestração própria e arquitetura em contêineres. Assim seus dados permanecem no seu ambiente.'}
+  - q: O que é gestão de produto terceirizada?
+    a: 'É a gestão de produto feita por um líder sênior ou uma equipe externa, em vez de uma contratação fixa. O escopo é o mesmo: estratégia, roadmap, backlog, entrega e resultados. Você tem senioridade sem um salário permanente e pode aumentar ou reduzir o volume.'
+  - q: Qual é a diferença para uma agência ou um head de produto contratado?
+    a: Uma agência costuma entregar peças, como layouts ou código, e um head de produto contratado é um compromisso de longo prazo. Nós assumimos as decisões e os resultados de produto em um escopo e período definidos, junto com sua equipe e seus fornecedores.
+  - q: Qual métrica devemos melhorar primeiro?
+    a: A que mais faz você perder receita. A auditoria gratuita olha aquisição, onboarding, conversão e retenção em conjunto e aponta as três maiores oportunidades, para que a escolha se baseie em dados e não em opinião.
+  - q: O que a auditoria gratuita inclui e quanto tempo leva?
+    a: Você envia o desafio pelo formulário e, em até 48 horas, um gerente de produto sênior devolve uma análise personalizada com as três maiores oportunidades de receita, o caminho mais rápido para um primeiro resultado e uma estimativa de escopo. A entrega é por escrito e, se quiser conversar, estamos disponíveis.
+  - q: Como vocês cobram?
+    a: Do jeito que combina com a demanda, por hora, por etapa, por projeto ou por mês. Em etapas e projetos, a métrica e o resultado são combinados antes do início. A auditoria gratuita mostra um escopo claro antes de qualquer compromisso financeiro.
+  - q: Quanto tempo leva um projeto típico?
+    a: Auditoria e backlog levam cerca de uma semana. Uma primeira automação em produção ou otimização GEO leva de duas a quatro semanas. Um produto de IA completo (MLP) leva de quatro a oito semanas, conforme o escopo, e instalações em servidor próprio somam uma a duas semanas de infraestrutura. Todos os prazos são combinados antes do início.
+  - q: O que é otimização GEO e ela afeta a receita?
+    a: GEO (generative engine optimization) organiza seu conteúdo e seus sinais de autoridade para que IAs como ChatGPT, Perplexity e Gemini possam citar você. O relatório State of AEO da HubSpot citou 11,4% de conversão em visitas vindas de IA contra 5,3% na busca orgânica, no e-commerce global. É um único relatório e os resultados variam por mercado. Não prometemos citações nem posições.
+  - q: Vocês criam agentes de IA e instalam IA em nossos próprios servidores?
+    a: Sim. Criamos agentes de chat e voz e automação de processos, e a instalação em servidor próprio é um dos nossos serviços principais, com modelos locais, orquestração própria e arquitetura em contêineres. Assim seus dados permanecem no seu ambiente.
 start:
   tag: 09 · Início
   h2: Qual métrica devemos <em>melhorar primeiro?</em>

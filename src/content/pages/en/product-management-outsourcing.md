@@ -1,6 +1,6 @@
 ---
 title: Outsourced Product Management
-description: 'Outsourced product management for e-commerce and SaaS: a senior product lead owns roadmap, delivery and results. Paid per milestone, no full-time hire.'
+description: 'Outsourced product management for e-commerce and SaaS: a senior product lead owns roadmap, delivery and results. No full-time hire, flexible terms.'
 nav: Product management outsourcing
 h1: Outsourced product management for e-commerce and SaaS
 sub: A senior product lead and, when needed, a small product team, embedded in your business without a full-time hire. We own roadmap, backlog, discovery, delivery and results, and report against metrics you can check.
@@ -23,7 +23,7 @@ faq:
 - q: Is this classic product management or AI product management?
   a: Classic product management is the base, because most revenue problems are not AI problems. Where AI is the right tool, we apply it inside the same process. If your goal is an AI product or feature, see AI product management.
 - q: How do you charge?
-  a: Work is scoped to verifiable milestones and a metric agreed before work starts. Pricing is scoped per project or retainer, and the free audit gives you a clear scope before any financial commitment.
+  a: Work is scoped to verifiable milestones and a metric agreed before work starts. Pricing can also be hourly, per project or a monthly retainer, and the free audit gives you a clear scope before any financial commitment.
 related:
 - page: ai-product-management
   note: For AI features and products
@@ -67,7 +67,7 @@ We run product management end to end, the classic way first, with AI product man
 1. **Audit and backlog** Week one. We review product, data and funnel, and return a ranked backlog.
 2. **First shipped improvement** The first change reaches users within the first weeks. Timelines are agreed before work begins.
 3. **Operating cadence** Weekly delivery and reporting, monthly roadmap review.
-4. **Handover or continue** You decide at each milestone. Work is paid per milestone, not per hour.
+4. **Handover or continue** You decide at each milestone. Payment is by milestone, project, month or hour, agreed at the start.
 
 ## Who this is for
 

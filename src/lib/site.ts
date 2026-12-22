@@ -37,7 +37,7 @@ export const menuLangs = (current: string) => LANGS.filter((l) => l === current 
 export const label = (lang: string, slug: string) => (page(lang, slug) ?? page('en', slug)).data.nav;
 
 export const NAV = {
-  work: ['product-management-outsourcing', 'ai-product-management', 'product-analyst-outsourcing', 'project-management'],
+  work: ['product-management-outsourcing', 'ai-product-management', 'product-team', 'project-management'],
   fix: ['customer-acquisition', 'onboarding-activation', 'conversion-optimization', 'customer-retention', 'ai-agents'],
   ai: ['geo-aeo-optimization', 'on-premise-ai'],
   audit: ['product-audit', 'ux-audit', 'customer-journey-audit', 'performance-audit', 'seo-audit'],

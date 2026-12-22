@@ -1,6 +1,6 @@
 ---
 title: Gestão de Produto Terceirizada
-description: 'Gestão de produto terceirizada para e-commerce e SaaS: um líder sênior responde por roadmap, entrega e resultados. Pagamento por etapa.'
+description: 'Gestão de produto terceirizada para e-commerce e SaaS: um líder sênior responde por roadmap, entrega e resultados. Pagamento flexível.'
 nav: Gestão de produto terceirizada
 h1: Gestão de produto terceirizada para e-commerce e SaaS
 sub: Um líder de produto sênior e, quando necessário, uma pequena equipe, integrados ao seu negócio sem contratação fixa. Respondemos por roadmap, backlog, discovery, entrega e resultados, com métricas que você pode conferir.
@@ -12,7 +12,7 @@ stats:
 - {value: ×3, label: conversão de pedidos}
 - {value: +103%, label: vendas online no varejo}
 status: draft
-source: '5862f6c19d'
+source: '9f0af285d7'
 updated: '2026-12-22'
 faq:
 - q: O que é gestão de produto terceirizada?
@@ -22,7 +22,7 @@ faq:
 - q: Isso é gestão de produto clássica ou de IA?
   a: A base é a gestão de produto clássica, porque a maioria dos problemas de receita não é de IA. Quando a IA é a ferramenta certa, ela entra no mesmo processo. Se o seu objetivo é um produto ou recurso de IA, veja a página de gestão de produtos de IA.
 - q: Como vocês cobram?
-  a: O trabalho é dividido em etapas verificáveis, com uma métrica combinada antes do início. O preço é definido por projeto ou mensalidade, e a auditoria gratuita mostra um escopo claro antes de qualquer compromisso financeiro.
+  a: O trabalho é dividido em etapas verificáveis, com uma métrica combinada antes do início. Também é possível por hora, por projeto ou por mês, e a auditoria gratuita mostra um escopo claro antes de qualquer compromisso financeiro.
 related:
 - {page: ai-product-management, note: Para recursos e produtos de IA}
 - {page: project-management, label: Gestão de projetos, note: Para migrações e lançamentos}
@@ -62,7 +62,7 @@ Conduzimos a gestão de produto de ponta a ponta, primeiro do jeito clássico, c
 1. **Auditoria e backlog** Primeira semana. Revisamos produto, dados e funil e entregamos um backlog priorizado.
 2. **Primeira melhoria no ar** A primeira mudança chega aos usuários nas primeiras semanas. Os prazos são combinados antes do início.
 3. **Ritmo de operação** Entrega e relatório semanais, revisão mensal do roadmap.
-4. **Transferir ou continuar** Você decide a cada etapa. O pagamento é por etapa, não por hora.
+4. **Transferir ou continuar** Você decide a cada etapa. O pagamento pode ser por etapa, projeto, mês ou hora, como combinado no início.
 
 ## Para quem é
 

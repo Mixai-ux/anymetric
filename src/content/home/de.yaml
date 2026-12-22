@@ -1,5 +1,5 @@
 title: 'Anymetric: Produktmanagement, Projekte und Wachstum'
-description: 'Produktmanagement für E-Commerce und SaaS: Kundengewinnung, Onboarding, Conversion, Kundenbindung, Audits und KI-Agenten. Zahlung pro Meilenstein.'
+description: 'Produktmanagement für E-Commerce und SaaS: Kundengewinnung, Onboarding, Conversion, Kundenbindung, Audits und KI-Agenten. Flexible Abrechnung.'
 status: draft
 updated: '2026-12-22'
 orgDescription: 'Produktmanagement für E-Commerce und SaaS: Kundengewinnung, Onboarding, Conversion, Kundenbindung, Produkt-Audits und KI-Agenten.'
@@ -37,9 +37,9 @@ work:
     h: KI-Produktmanagement
     p: 'Anwendungsfälle, Evaluierung, Qualitätsprüfungen und Rollout für KI-Funktionen und KI-Produkte: von der Idee bis zu etwas, das Menschen dauerhaft nutzen.'
   - n: C
-    page: product-analyst-outsourcing
-    h: Externe Produkt- und Businessanalysten
-    p: 'Anforderungen, nach denen Ihr Team bauen kann: funktional, nicht-funktional und technisch, vor der Entwicklung mit einer Kennzahl verknüpft.'
+    page: product-team
+    h: Produktteam und Experten
+    p: 'Ein Experte oder ein ganzes Team: Produkt, Analyse, Design, Web- und Mobile-Entwicklung, QA, Daten, DevOps, CTO. Nach Stunden, Aufgabe, Meilenstein oder Projekt.'
   - n: D
     page: project-management
     h: Projektmanagement
@@ -194,7 +194,7 @@ faq:
   - q: Was enthält das kostenlose Audit und wie lange dauert es?
     a: Sie reichen Ihre Herausforderung über das Formular ein, und innerhalb von 48 Stunden erhalten Sie von einem Senior AI Product Manager eine persönliche Analyse mit Ihren drei größten Umsatzchancen, dem schnellsten Weg zu einem ersten Ergebnis und einer groben Aufwandsschätzung. Das Audit kommt schriftlich, und wenn Sie es besprechen möchten, sind wir da.
   - q: Wie rechnen Sie ab?
-    a: Die Arbeit ist in überprüfbare Meilensteine gegliedert, die Kennzahl wird vorher vereinbart, und Sie zahlen pro Meilenstein statt pro Stunde. Der Preis wird pro Projekt oder als Retainer festgelegt, mit Senior-Expertise zu mitteleuropäischen Sätzen. Das kostenlose Audit gibt Ihnen einen klaren Umfang, bevor Sie sich finanziell binden.
+    a: So, wie es zur Aufgabe passt. Nach Stunden, pro Meilenstein, pro Projekt oder als monatlicher Retainer. Bei Meilensteinen und Projekten werden Kennzahl und Ergebnis vor Beginn vereinbart. Das kostenlose Audit gibt Ihnen einen klaren Umfang, bevor Sie sich finanziell binden.
   - q: Wie lange dauert ein typisches Projekt?
     a: Audit und Backlog dauern etwa eine Woche. Eine erste produktive Automatisierung oder GEO-Optimierung dauert zwei bis vier Wochen. Ein vollständiges KI-Produkt (MLP) dauert je nach Umfang vier bis acht Wochen, und On-Premise-Installationen benötigen ein bis zwei Wochen zusätzlich für die Infrastruktur. Alle Zeitpläne werden vor Beginn vereinbart.
   - q: Was ist GEO-Optimierung und wirkt sie sich auf den Umsatz aus?

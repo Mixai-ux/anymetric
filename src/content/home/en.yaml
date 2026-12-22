@@ -1,5 +1,5 @@
 title: 'Anymetric: Product Management, Projects and Growth'
-description: 'Product management for e-commerce and SaaS: acquisition, onboarding, conversion, retention, product audits and AI agents. Paid per milestone.'
+description: 'Product management for e-commerce and SaaS: acquisition, onboarding, conversion, retention, audits and AI agents. By hour, milestone or project.'
 updated: '2026-12-22'
 orgDescription: 'Product management for e-commerce and SaaS: customer acquisition, onboarding, conversion, retention, product audits and AI agents.'
 hero:
@@ -36,9 +36,9 @@ work:
     h: AI product management
     p: 'Use cases, evaluation, quality gates and rollout for AI features and products: from idea to something people keep using.'
   - n: C
-    page: product-analyst-outsourcing
-    h: Outsourced product and business analysts
-    p: 'Requirements your team can build from: functional, non-functional and technical, tied to a metric before development starts.'
+    page: product-team
+    h: Product team and experts
+    p: 'One expert or a whole team: product, analysis, design, web and mobile development, QA, data, DevOps, CTO. By the hour, task, milestone or project.'
   - n: D
     page: project-management
     h: Project management
@@ -198,7 +198,7 @@ faq:
   - q: What does a free audit include and how long does it take?
     a: 'Submit your challenge through the form, and within 48 hours a senior AI product manager returns a personalised analysis: your top three revenue opportunities, the fastest path to a first result and a rough scope estimate. It is delivered asynchronously, and if you want to discuss it further, we are available.'
   - q: How do you charge?
-    a: Work is scoped to verifiable milestones and a metric agreed before work starts, and you pay per milestone rather than per hour. Pricing is set per project or retainer, at senior expertise with Central European rates. The free audit gives you a clear scope before any financial commitment.
+    a: In the way that suits the task. By the hour, by milestone, per project or as a monthly retainer. For milestones and projects, the metric and the result are agreed before work starts. Rates are Central European, at senior expertise. The free audit gives you a clear scope before any financial commitment.
   - q: How long does a typical project take?
     a: Audit and backlog take about one week. A first deployed automation or GEO optimisation takes two to four weeks. A full AI product (MLP) takes four to eight weeks depending on scope, and on-premise deployments add one to two weeks for infrastructure. All timelines are agreed before work begins.
   - q: What is GEO optimization and does it affect revenue?

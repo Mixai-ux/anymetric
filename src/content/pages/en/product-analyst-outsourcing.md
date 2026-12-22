@@ -28,8 +28,8 @@ related:
   note: To find what to specify first
 - page: project-management
   note: For delivery, vendors and dates
-- page: ai-product-management
-  note: For requirements to AI features
+- page: product-team
+  note: To add design, development or QA
 ---
 
 ## Signs you need an analyst
@@ -67,7 +67,7 @@ related:
 - Part-time analyst: a steady share of the week inside your team.
 - Rescue: a review of existing requirements before you sign a contract with a vendor.
 
-Scope and timelines are agreed before work begins, and work is paid per milestone.
+Scope and timelines are agreed before work begins, and you pay by the hour, milestone or project.
 
 ## Who this is for
 
