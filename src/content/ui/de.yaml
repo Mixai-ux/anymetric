@@ -1,0 +1,97 @@
+skip: Zum Inhalt springen
+home: Startseite
+services: Leistungen
+geo: GEO / AEO
+results: Ergebnisse
+freeAudit: Kostenloses Audit
+getAudit: Kostenloses Audit anfordern
+aria:
+  main: Hauptnavigation
+  brand: anymetric, zur Startseite
+  lang: Sprache
+  burger: Menü öffnen oder schließen
+  menu: Menü
+  close: Menü schließen
+  crumbs: Brotkrumen-Navigation
+groups:
+  work: So arbeiten wir
+  fix: Was wir verbessern
+  audit: Produkt-Audit
+  more: Mehr
+  company: Unternehmen
+footer:
+  about: Praktische Expertise in Produkt, Projekten und Wachstum. Jedes Zusammenarbeitsmodell.
+  place: Mitteleuropa
+  rights: © 2026 anymetric. Alle Rechte vorbehalten.
+  cookieSettings: Cookie-Einstellungen
+page:
+  cta: Kostenloses Audit anfordern →
+  all: Alle Leistungen
+  faq: Häufige Fragen
+  relatedTag: Verwandt
+  related: Verwandte Leistungen
+form:
+  tag: Kostenloses Audit
+  h2: Sagen Sie uns, was sich <em>zuerst bewegen soll.</em>
+  lead: Beschreiben Sie Ihre Herausforderung und die Kennzahl, die Sie verbessern möchten. Ein Senior AI Product Manager antwortet innerhalb von 48 Stunden mit einer konkreten Analyse. Ohne Verkaufspräsentation.
+  fields:
+    name:
+      label: Vor- und Nachname
+      placeholder: Ihr Name
+    email:
+      label: Geschäftliche E-Mail
+      placeholder: name@firma.de
+    company:
+      label: Unternehmen
+      placeholder: Ihr Unternehmen
+    challenge:
+      label: Ihre Herausforderung und die Kennzahl, die Sie verbessern möchten
+      placeholder: Die Kennzahl, der Engpass oder die Chance, die Sie Ihrer Meinung nach verpassen.
+  button: Kostenloses Audit anfragen →
+  micro: Antwort von einem Senior AI PM innerhalb von 48 Stunden. Kein Vertriebsteam. Kein Nachfassen, wenn Sie es nicht wünschen.
+  consent: 'Mit dem Absenden stimmen Sie zu, dass wir Ihre Angaben für die Antwort verwenden. Mehr dazu: '
+  consentLink: Datenschutzerklärung (Englisch)
+  sending: Wird gesendet…
+  okTitle: Angekommen. Ein Senior AI PM antwortet innerhalb von 48 Stunden.
+  okText: Bitte prüfen Sie Ihren Posteingang und sicherheitshalber auch den Spam-Ordner.
+  error: Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder schreiben Sie an lab@anymetric.ai
+playbook:
+  tag: Kostenloser Download
+  h2: Holen Sie sich das <em>Playbook.</em>
+  lead: Geben Sie Ihre geschäftliche E-Mail ein, wir senden es an diese Adresse.
+  cta: Playbook anfordern →
+  fields:
+    email:
+      label: Geschäftliche E-Mail
+      placeholder: name@firma.de
+    company:
+      label: Unternehmen
+      placeholder: Ihr Unternehmen
+  button: Playbook anfordern →
+  micro: Kommt per E-Mail. Keine E-Mail-Serie, nur der Inhalt.
+notFound:
+  title: Seite nicht gefunden
+  h1: Diese Seite gibt es nicht.
+  sub: Die Adresse hat sich vielleicht geändert oder nie existiert. Beginnen Sie mit einer dieser Seiten oder gehen Sie zur Startseite.
+  cta: Zur Startseite →
+  cards:
+  - page: geo-aeo-optimization
+    note: In KI-Antworten gefunden und zitiert werden.
+  - page: on-premise-ai
+    note: KI auf Ihren eigenen Servern.
+  - page: white-label
+    note: Für Agenturen und Studios.
+  - page: results
+    note: Ausgewählte Ergebnisse.
+contact:
+  title: Kontakt
+  h1: Schreiben Sie uns.
+  sub: Fragen, Feedback, Ideen oder etwas, das wir verbessern sollen. Wir lesen jede Nachricht, meist innerhalb eines Tages.
+  email: E-Mail (optional, damit wir antworten können)
+  role: Ihre Rolle
+  message: Ihre Nachricht
+  follow: Sie dürfen mir per E-Mail antworten
+  rolePh: Gründer · PM · Marketing · Investor · Andere
+  messagePh: Was beschäftigt Sie? Was war unklar? Was fehlt Ihnen? Schreiben Sie es offen.
+  button: Nachricht senden
+  okTitle: Angekommen.

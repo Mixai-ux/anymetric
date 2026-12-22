@@ -1,0 +1,69 @@
+---
+import '../styles/site.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { LOCALES } from '../lib/locales.mjs';
+import { alternates, homes, page, ui, url } from '../lib/site';
+
+interface Props { lang: string; slug: string; title: string; description: string; noindex?: boolean; schema?: object[]; markdown?: boolean }
+const { lang, slug, title, description, noindex = false, schema = [], markdown = false } = Astro.props;
+const loc = LOCALES[lang];
+const t = ui(lang);
+const canonical = url(lang, slug);
+const alts = noindex ? [] : alternates(slug);
+const org = loc.site + '/#org';
+const graph = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'Organization', '@id': org, name: 'Anymetric', url: loc.site + '/', logo: loc.site + '/android-chrome-512.png',
+    email: 'lab@anymetric.ai', description: (homes.find((h) => h.id === lang)!.data as any).orgDescription,
+    address: { '@type': 'PostalAddress', addressCountry: 'RS' } },
+  ...(slug === '' ? [{ '@type': 'WebSite', '@id': loc.site + '/#website', url: canonical, name: 'Anymetric', inLanguage: lang, publisher: { '@id': org } }] : []),
+  ...schema,
+] };
+const image = loc.site + '/og-image-v3.png';
+const fonts = lang === 'ru' ? ['cyrillic-800', 'cyrillic-400'] : ['latin-800', 'latin-400'];
+---
+<!DOCTYPE html>
+<html lang={lang} dir={loc.dir}>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script is:inline>document.documentElement.className+=' js'</script>
+<title>{title}</title>
+<meta name="description" content={description}>
+{noindex && <meta name="robots" content="noindex">}
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fafafa">
+{!noindex && <link rel="canonical" href={canonical}>}
+{alts.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href}>)}
+{alts.some((a) => a.lang === 'en') && <link rel="alternate" hreflang="x-default" href={url('en', slug)}>}
+{markdown && !noindex && <link rel="alternate" type="text/markdown" href={canonical + '.md'}>}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:url" content={canonical}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:image" content={image}>
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:locale" content={loc.og}>
+<meta property="og:site_name" content="Anymetric">
+<meta name="twitter:card" content="summary_large_image">
+{fonts.map((f) => <link rel="preload" href={`/fonts/inter-tight-${f}-normal.woff2`} as="font" type="font/woff2" crossorigin>)}
+<script is:inline defer data-domain="anymetric.ai" src="https://plausible.io/js/script.tagged-events.js"></script>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
+</head>
+<body>
+<a class="skip" href="#main">{t.skip}</a>
+<div class="progress" id="bar" aria-hidden="true"></div>
+<Header lang={lang} slug={slug} />
+<main id="main"><slot /></main>
+<Footer lang={lang} slug={slug} />
+<script>
+  import '../scripts/site.js';
+  import '../scripts/consent.js';
+</script>
+</body>
+</html>

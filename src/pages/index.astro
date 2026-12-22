@@ -1,0 +1,5 @@
+---
+import Home from '../components/Home.astro';
+import { target } from '../lib/locales.mjs';
+---
+<Home lang={target.id === 'ru' ? 'ru' : 'en'} />

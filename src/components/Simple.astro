@@ -1,0 +1,27 @@
+---
+// Utility pages: legal texts, contact, thank-you, 404.
+import Base from '../layouts/Base.astro';
+import Form from './Form.astro';
+import { sections } from '../lib/body';
+import { href, label, legals, ui } from '../lib/site';
+const { lang, slug } = Astro.props;
+const t = ui(lang);
+const legal = legals.find((l) => l.id === `${lang}/${slug}`);
+const [intro, ...rest] = legal ? legal.body!.trim().split(/^(?=## )/m) : [];
+const view = legal ? { title: legal.data.title, h1: legal.data.title, sub: intro.trim() }
+  : slug === '404' ? t.notFound : slug === 'feedback' ? t.contact : { title: t.form.okTitle.split('.')[0], h1: t.form.okTitle, sub: t.form.okText };
+const c = t.contact;
+const contact = { fields: { email: { label: c.email, placeholder: t.form.fields.email.placeholder }, role: { label: c.role, placeholder: c.rolePh }, message: { label: c.message, placeholder: c.messagePh } }, button: c.button, micro: '' };
+---
+<Base lang={lang} slug={slug} title={`${view.title} | Anymetric`} description={legal ? `${legal.data.title}: Anymetric. ${legal.data.date}.` : view.sub} noindex={!legal}>
+<header class="ph"><div class="wrap">
+  {slug === '404' && <p class="mono idx">404</p>}
+  {legal && <p class="mono idx">{legal.data.date}</p>}
+  <h1>{view.h1}</h1>
+  <p class="sub">{view.sub}</p>
+  {slug !== 'feedback' && !legal && <div class="cta"><a class="btn" href={href(lang, '/')}>{t.notFound.cta}</a>{slug === '404' && <a class="btn ghost" href={href(lang, '/#audit')}>{t.freeAudit}</a>}</div>}
+  {slug === '404' && <div class="rel-grid r4" style="margin-top:40px">{t.notFound.cards.map((r: any) => <a class="rel-card" href={href(lang, '/' + r.page)}><b>{label(lang, r.page)}</b><span>{r.note}</span></a>)}</div>}
+</div></header>
+{legal && sections(rest.join(''), lang).map((s) => <section class="pg"><div class="wrap"><h2 set:html={s.h2} /><div class="body" set:html={s.html} /></div></section>)}
+{slug === 'feedback' && <section class="big-cta pg-cta"><div class="wrap two"><div><h2>{c.title}</h2><p class="lead"><a href="mailto:lab@anymetric.ai">lab@anymetric.ai</a></p></div><Form lang={lang} name="contact" subject="Contact / feedback" copy={contact} id="c" event="feedback-submit" single /></div></section>}
+</Base>

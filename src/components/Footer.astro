@@ -1,0 +1,24 @@
+---
+import { LOCALES, LANGS } from '../lib/locales.mjs';
+import { LEGAL, NAV, href, isFallback, label, legals, own, page, ui, url } from '../lib/site';
+const { lang, slug } = Astro.props;
+const t = ui(lang);
+const h = (l: string) => href(lang, l);
+const cols = [['work', NAV.work], ['fix', [...NAV.fix, ...NAV.ai]], ['audit', NAV.audit]] as [string, string[]][];
+const legal = (k: string) => (legals.find((x) => x.id === `${lang}/${k}`) ?? legals.find((x) => x.id === `en/${k}`))!.data.title;
+---
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand"><svg viewBox="0 0 30 28" fill="none" aria-hidden="true"><g stroke="#e8390e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 2 L15 26 L29 2"/><path d="M6.3 11 H23.7"/></g></svg>anymetric</div>
+      <p>{t.footer.about}<br>{t.footer.place} · <a href="mailto:lab@anymetric.ai" style="text-decoration:underline">lab@anymetric.ai</a></p>
+      <div class="certs">{['AI Product Academy', 'Maven', 'DeepLearning.AI'].map((c) => <span class="cert">{c}</span>)}</div>
+    </div>
+    {cols.map(([g, list]) => own(lang, list).length > 0 && <div class="foot-col"><div class="fh">{t.groups[g]}</div>{own(lang, list).map((s) => <a href={h('/' + s)}>{label(lang, s)}</a>)}</div>)}
+    <div class="foot-col"><div class="fh">{t.groups.company}</div>{own(lang, NAV.company).map((s) => <a href={h('/' + s)}>{label(lang, s)}</a>)}<a href={h('/#audit')} data-event="CTA Click — Free Audit">{t.freeAudit}</a><a href={h('/feedback')}>{t.contact.title}</a>{LANGS.filter((l) => l !== lang && page(l, '')).map((l) => <a href={url(l, page(l, slug) ? slug : '')} hreflang={l} lang={l} data-lang={l}>{LOCALES[l].name}</a>)}</div>
+  </div>
+  <div class="foot-bot">
+    <div>{t.footer.rights}</div>
+    <div>{LEGAL.map((k) => <><a href={h('/' + k)} hreflang={isFallback(lang, k) ? 'en' : undefined}>{legal(k)}</a> &nbsp;·&nbsp; </>)}<button type="button" class="linkbtn" data-consent>{t.footer.cookieSettings}</button></div>
+  </div>
+</div></footer>

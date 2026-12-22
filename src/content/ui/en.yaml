@@ -1,0 +1,97 @@
+skip: Skip to content
+home: Home
+services: Services
+geo: GEO / AEO
+results: Results
+freeAudit: Free audit
+getAudit: Get a free audit
+aria:
+  main: Main
+  brand: anymetric, home
+  lang: Language
+  burger: Toggle navigation
+  menu: Menu
+  close: Close menu
+  crumbs: Breadcrumb
+groups:
+  work: How we work
+  fix: What we fix
+  audit: Product audit
+  more: More
+  company: Company
+footer:
+  about: Hands-on product, project and growth expertise. Any engagement model.
+  place: Central Europe
+  rights: © 2026 anymetric. All rights reserved.
+  cookieSettings: Cookie settings
+page:
+  cta: Get the free audit →
+  all: All services
+  faq: Frequently asked questions
+  relatedTag: Related
+  related: Related services
+form:
+  tag: Free audit
+  h2: Tell us what to <em>move first.</em>
+  lead: Describe your challenge and the metric you want to move. A senior AI product manager replies within 48 hours with a direct analysis. No pitch.
+  fields:
+    name:
+      label: Full name
+      placeholder: Your name
+    email:
+      label: Work email
+      placeholder: you@company.com
+    company:
+      label: Company
+      placeholder: Your company
+    challenge:
+      label: Your challenge & the metric you want to move
+      placeholder: The metric you want to move, the bottleneck you face, or the opportunity you think you are missing.
+  button: Submit for free audit →
+  micro: Answered by a senior AI PM within 48h. No sales team. No follow-up unless you want one.
+  consent: 'By submitting you agree that we use your details to reply to you. See the '
+  consentLink: Privacy Policy
+  sending: Sending…
+  okTitle: Got it. A senior AI PM will respond within 48 hours.
+  okText: Check your inbox, including spam, just in case.
+  error: Something went wrong. Please try again or email lab@anymetric.ai
+playbook:
+  tag: Free download
+  h2: Get the <em>playbook.</em>
+  lead: Enter your work email and we send it to that address.
+  cta: Get the playbook →
+  fields:
+    email:
+      label: Work email
+      placeholder: your@company.com
+    company:
+      label: Company
+      placeholder: Your company
+  button: Get the playbook →
+  micro: Sent by email. No drip sequence. Just the content.
+notFound:
+  title: Page not found
+  h1: This page does not exist.
+  sub: The address may have changed or never existed. Start from one of these, or go to the homepage.
+  cta: Homepage →
+  cards:
+  - page: product-management-outsourcing
+    note: Fractional head of product or a full outsourced product team.
+  - page: product-audit
+    note: Functional and non-functional audit with a ranked backlog.
+  - page: conversion-optimization
+    note: Catalog, cart and checkout, rebuilt on research and tested with data.
+  - page: ai-agents
+    note: Chat and voice agents, workflow automation and on-premise AI.
+contact:
+  title: Get in touch
+  h1: Drop us a line.
+  sub: Questions, feedback, ideas, anything you want us to fix. We read every one, usually within a day.
+  email: Email (optional, but lets us reply)
+  role: Your role
+  message: Your message
+  follow: OK to follow up by email if I have a question
+  rolePh: Founder · PM · Marketer · Investor · Other
+  messagePh: What's on your mind. What confused you. What you wish we built. Be brutal.
+  button: Send message
+  okTitle: Got it.

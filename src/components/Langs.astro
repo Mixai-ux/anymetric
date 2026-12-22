@@ -1,0 +1,10 @@
+---
+import { LOCALES, LANGS } from '../lib/locales.mjs';
+import { page, url } from '../lib/site';
+const { lang, slug } = Astro.props;
+// Same page in the other language, or that language's homepage.
+const items = LANGS.filter((l) => page(l, '')).map((l) => ({ l, href: url(l, page(l, slug) ? slug : '') }));
+---
+<details class="lang-sw" id="langSw"><summary class="ls-cur" aria-label={`${Astro.props.aria}: ${LOCALES[lang].name}`}>{lang.toUpperCase()} ▾</summary><div class="ls-drop">
+{items.map(({ l, href }) => <a href={l === lang ? '#' : href} class:list={['ls-opt', l === lang && 'ls-active']} lang={l} hreflang={l} data-lang={l}>{l.toUpperCase()}</a>)}
+</div></details>
