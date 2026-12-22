@@ -1,26 +1,26 @@
 ---
-title: 'Product Team on Demand: One Expert or a Full Team'
-description: 'Hire a product expert or a full team: PM, analyst, designer, web and mobile developers, QA, data, DevOps, CTO. By the hour, milestone or project.'
-nav: Product team and experts
-h1: 'Your product team on demand: one expert or the whole crew'
-sub: Take one person for ten hours or a full team for a launch. By the hour, by task, by milestone, by project or by month. Outside your company or inside your team. You choose the format and can change it as the work changes.
+title: Product Consulting and Product Team on Demand
+description: 'Senior product lead first, then the experts your product needs: analysis, design, web, mobile, QA, data, DevOps, CTO. By hour, milestone or project.'
+nav: Product team and IT consulting
+h1: Product expertise first. The rest of the team when you need it
+sub: 'We lead the product: what to build, for whom, and which metric it should move. When the work needs design, development, data or a CTO, we add the right expert to the project. By the hour, task, milestone, project or month.'
 service:
-  name: Product team and experts on demand
-  type: Product team outsourcing and staff augmentation
+  name: Product consulting and product team on demand
+  type: Product management and IT consulting
 updated: '2026-12-22'
 faq:
-- q: Can I hire just one person for a few hours?
+- q: Can we take just one expert for a few hours?
   a: Yes. An hourly consultation, a review or a small task is a normal way to start. There is no need to buy a team or a long contract.
 - q: Can we change the format later?
   a: Yes. Many tasks start by the hour, turn into a project and then into a part-time role. You can add a role, pause it or remove it, on the notice period agreed at the start.
-- q: Are these your employees?
-  a: Product management is led by us directly. For other roles we bring in independent specialists and partners, matched to your task and stack. You meet the person and see relevant work before you agree to anything.
+- q: Who does the work?
+  a: Product work is led by us directly. For design, development, data and infrastructure we bring in independent experts and partners, matched to your task and stack. You meet the person and see relevant work before you agree to anything.
 - q: What if you do not have the right person?
   a: We say so. We confirm availability for each request and do not send a weak match to fill a slot.
 - q: Who answers for the result?
-  a: It depends on the format. For milestones and projects, we agree the result in writing and answer for it. For hourly work and people inside your team, you set the tasks and we answer for the quality of the specialist.
-- q: Can you help us hire someone permanently?
-  a: Yes. We describe the role for your goals and company structure, prepare the test task, run the professional interview and give you a written assessment. The employment contract is directly between you and the person.
+  a: For tasks, milestones and projects the result is agreed in writing, and we answer for it. For hourly consulting you set the questions, and we answer for the quality of the advice and the work.
+- q: Can you help us build our own team?
+  a: Yes, as consulting. We describe the role for your goals and company structure, prepare the test task, run the professional interview and give you a written assessment. The decision and the contract with the person are yours.
 related:
 - page: product-management-outsourcing
   label: Outsourced product management
@@ -33,64 +33,72 @@ related:
   note: For agencies that need hands
 ---
 
+## Product: what we lead
+
+- [Product management](/product-management-outsourcing): strategy, roadmap, backlog, delivery and results.
+- [AI product management](/ai-product-management): use cases, evaluation, quality checks and rollout.
+- [Product and business analysis](/product-analyst-outsourcing): functional, non-functional and technical requirements.
+- [Product audit](/product-audit): where customers and revenue drop off, and what to fix first.
+- [Project management](/project-management): plan, budget, vendors and dates.
+
+This is our core work. Every project starts with a product question, even when the request is for a developer.
+
 ## Choose how to work
 
-- By the hour: consultations, reviews, small tasks and support.
+- By the hour: consultations, reviews and small tasks.
 - By task: a clear scope, a clear price, one result.
 - By milestone: a larger goal split into steps, with payment for each one.
-- By project: a fixed scope from the first brief to launch.
-- By month: a part-time or full-time specialist or team at a steady pace.
-- Inside your team: our specialist works in your process, tools and meetings.
+- By project: from the first brief to launch.
+- By month: a steady part-time or full-time pace.
+- Alongside your team: we work in your process, tools and meetings.
 
-Formats can be combined. For example, a designer by project, a developer by month and a CTO for two hours a week.
+Formats can be combined. For example, a product lead by month, a designer by project and a CTO for two hours a week.
 
-## Product and delivery
+## Experts we add to the project
 
-- Product manager: strategy, roadmap, backlog and results.
-- AI product manager: use cases, evaluation and rollout of AI features.
-- Business and system analyst: functional, non-functional and technical requirements, integrations and API contracts.
-- Project manager: plan, budget, vendors and dates.
+- Product designer and UX/UI designer: research, prototypes, interfaces, design systems.
+- Product builder: takes an idea to a working product with AI tools and ready components.
+- Web and mobile developers: frontend, backend, iOS, Android, cross-platform.
+- QA engineer: manual, automated and load testing.
+- Data analyst and data scientist: events, dashboards, experiments, forecasts, recommendations.
+- Forward-deployed engineer: connects AI to your systems and stays until it works in daily use.
+- DevOps engineer and solution architect: cloud, releases, monitoring, system design.
+- CTO by the hour or part-time: architecture, technical audit, vendor control.
 
-## Design
+One expert or several. We confirm who is available before you sign anything.
 
-- Product designer: from research and prototype to a ready interface.
-- UX designer by domain: e-commerce and retail, SaaS, B2B portals, mobile apps.
-- UI and design systems: components your developers can reuse.
+## Technology stacks
 
-## Development
+- Frontend: TypeScript, React, Next.js, Vue, Nuxt, Angular, Astro.
+- Backend: Node.js, Python, PHP, Java, Go, .NET.
+- Mobile: Swift, Kotlin, Flutter, React Native.
+- E-commerce and CMS: Shopify, Magento, WooCommerce, headless CMS.
+- Data: SQL, Python, BigQuery, dbt, Power BI, GA4, Amplitude.
+- AI: OpenAI, Anthropic and open models, RAG, agents, on-premise deployment.
+- Cloud and DevOps: AWS, Google Cloud, Azure, Docker, Kubernetes, Terraform.
 
-- Product builder: takes an idea to a working product alone, using AI tools and ready components.
-- Frontend developer: TypeScript, React, Next.js, Vue, Astro.
-- Backend developer: Node.js, Python, PHP, Java, Go, .NET.
-- Mobile developer: Swift for iOS, Kotlin for Android, Flutter and React Native for both.
-- QA engineer: manual testing, automated tests, load testing.
+This is a list of common requests, not a limit. Name your stack and we look for an expert who knows it.
 
-## Data and AI
+## Domains
 
-- Data and product analyst: events, dashboards, funnels and experiments. SQL, Python, GA4, Amplitude, Power BI.
-- Data scientist or team: forecasts, recommendations, segmentation, model evaluation.
-- Forward-deployed engineer: sits with your people, connects AI to your systems and stays until it works in daily use.
+- E-commerce and omnichannel retail: our own strongest product experience, see [results](/results).
+- B2B and B2C sales, SaaS: product work on acquisition, onboarding, conversion and retention.
+- Fintech and payments, logistics and delivery, healthcare, education, travel, real estate, manufacturing: we lead the product method and add an expert who knows the domain.
 
-## Technology leadership
-
-- CTO by the hour or part-time: architecture, technical audit, hiring and vendor control.
-- Solution architect: a system design that fits your load, budget and team.
-- DevOps engineer: cloud, CI/CD, containers, monitoring and cost control. AWS, Google Cloud, Azure, Docker, Kubernetes, Terraform.
-
-The technologies above are examples of what we search for. Name your stack and we look for a person who knows it.
+If our experience in your domain is thin, we say so on the first call.
 
 ## How it starts
 
-1. **Tell us the task** The goal, the stack, the dates and the budget range. A few sentences are enough.
-2. **Get a proposal** The role or team we suggest, the format and the price. If one person is enough, we say so.
-3. **Meet the people** You talk to each specialist and see relevant work before you decide.
+1. **Tell us the goal** The product, the metric, the stack and the dates. A few sentences are enough.
+2. **Get a product view** What we would do first, who is needed and who is not, the format and the price.
+3. **Meet the experts** You talk to each person and see relevant work before you decide.
 4. **Start small** Begin with a few hours or one task, then extend, change or stop.
 
 ## Who this is for
 
-- Founders who need one strong person now, not a department.
-- Companies with a team that is missing a role for a project or a season.
-- Agencies that need extra hands under their own brand.
-- Businesses planning to hire and unsure whom to hire first.
+- Founders who need a product lead now and a team later.
+- Companies with developers but no one who owns the product result.
+- Teams missing one role for a project or a season.
+- Agencies that need product expertise under their own brand.
 
 It is not the right fit if you need dozens of people at the lowest hourly rate. We work with small, senior teams.

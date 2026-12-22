@@ -38,8 +38,8 @@ work:
     p: 'Casos de uso, avaliação, critérios de qualidade e lançamento de recursos e produtos de IA: da ideia a algo que as pessoas continuam usando.'
   - n: C
     page: product-team
-    h: Equipe de produto e especialistas
-    p: 'Um especialista ou uma equipe: produto, análise, design, desenvolvimento web e mobile, QA, dados, DevOps, CTO. Por hora, tarefa, etapa ou projeto.'
+    h: Equipe de produto e consultoria de TI
+    p: 'Primeiro a liderança de produto, depois os especialistas que o produto exige: design, desenvolvimento web e mobile, QA, dados, DevOps, CTO. Por hora, tarefa, etapa ou projeto.'
   - n: D
     page: project-management
     h: Gestão de projetos
