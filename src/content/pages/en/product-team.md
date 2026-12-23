@@ -1,13 +1,13 @@
 ---
-title: Product Consulting and Product Team on Demand
-description: 'Senior product lead first, then the experts your product needs: analysis, design, web, mobile, QA, data, DevOps, CTO. By hour, milestone or project.'
-nav: Product team and IT consulting
-h1: Product expertise first. The rest of the team when you need it
-sub: 'We lead the product: what to build, for whom, and which metric it should move. When the work needs design, development, data or a CTO, we add the right expert to the project. By the hour, task, milestone, project or month.'
+title: Product Development and Product Team on Demand
+description: 'Product development with a senior product lead and a team for your task: design, web, mobile, QA, data, DevOps, CTO. By hour, milestone or project.'
+nav: Product development
+h1: Product development. A team that fits your task
+sub: A senior product lead owns what to build, for whom, and which metric it should move. Designers, developers, analysts and a CTO join when they are needed. By the hour, task, milestone, project or month.
 service:
-  name: Product consulting and product team on demand
-  type: Product management and IT consulting
-updated: '2026-12-22'
+  name: Product development and product team on demand
+  type: Product development and IT consulting
+updated: '2026-12-23'
 faq:
 - q: Can we take just one expert for a few hours?
   a: Yes. An hourly consultation, a review or a small task is a normal way to start. There is no need to buy a team or a long contract.
