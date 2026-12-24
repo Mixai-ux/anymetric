@@ -180,7 +180,7 @@ playbook:
       label: Unternehmen
       placeholder: Ihr Unternehmen
   button: Playbook anfordern →
-  micro: PDF auf Englisch, 11 Seiten. Keine E-Mail-Serie, nur der Inhalt.
+  micro: PDF auf Deutsch. Keine E-Mail-Serie, nur der Inhalt.
 faq:
   tag: 08 · FAQ
   h2: Fragen, die <em>echte Antworten</em> verdienen.
@@ -199,7 +199,7 @@ faq:
   - q: Wie lange dauert ein typisches Projekt?
     a: Audit und Backlog dauern etwa eine Woche. Eine erste produktive Automatisierung oder GEO-Optimierung dauert zwei bis vier Wochen. Ein vollständiges KI-Produkt (MLP) dauert je nach Umfang vier bis acht Wochen, und On-Premise-Installationen benötigen ein bis zwei Wochen zusätzlich für die Infrastruktur. Alle Zeitpläne werden vor Beginn vereinbart.
   - q: Was ist GEO-Optimierung und wirkt sie sich auf den Umsatz aus?
-    a: GEO (Generative Engine Optimization) strukturiert Ihre Inhalte und Vertrauenssignale so, dass KI-Systeme wie ChatGPT, Perplexity und Gemini Sie zitieren können. Der State-of-AEO-Bericht von HubSpot nennt eine Conversion-Rate von 11,4 % für KI-Verweise gegenüber 5,3 % für organische Suche im globalen E-Commerce. Das ist ein einzelner Bericht, und die Ergebnisse unterscheiden sich je nach Markt. Wir versprechen keine Zitate oder Rankings.
+    a: GEO (Generative Engine Optimization) strukturiert Ihre Inhalte und Vertrauenssignale so, dass KI-Systeme wie ChatGPT, Perplexity und Gemini Sie zitieren können. Laut Adobe Analytics lag die Conversion von Besuchen über KI-Assistenten in US-Onlineshops am Cyber Monday 2026 um 72 % über der von anderen Besuchen. Ein Jahr zuvor waren es 17 %. Das ist eine Quelle und ein Markt, und Adobe nennt die Größe dieses Traffics nicht. Wir versprechen keine Zitate oder Rankings.
   - q: Entwickeln Sie KI-Agenten und betreiben Sie KI auf unseren eigenen Servern?
     a: Ja. Wir bauen Chat- und Sprachagenten sowie Workflow-Automatisierung, und On-Premise-Installation gehört zu unseren Kernleistungen, mit lokalen Modellen, selbst gehosteter Orchestrierung und containerisierter Architektur. So bleiben Ihre Daten in Ihrer Umgebung.
 start:

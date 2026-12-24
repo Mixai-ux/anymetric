@@ -183,7 +183,7 @@ playbook:
       label: Company
       placeholder: Your company
   button: Get the playbook →
-  micro: PDF, 11 pages. No drip sequence. Just the content.
+  micro: PDF. No drip sequence. Just the content.
 faq:
   tag: 08 · FAQ
   h2: Questions that deserve <em>real answers.</em>
@@ -202,7 +202,7 @@ faq:
   - q: How long does a typical project take?
     a: Audit and backlog take about one week. A first deployed automation or GEO optimisation takes two to four weeks. A full AI product (MLP) takes four to eight weeks depending on scope, and on-premise deployments add one to two weeks for infrastructure. All timelines are agreed before work begins.
   - q: What is GEO optimization and does it affect revenue?
-    a: GEO (generative engine optimization) structures your content and authority signals so AI engines such as ChatGPT, Perplexity and Gemini can cite you. HubSpot's State of AEO report cited an 11.4% conversion rate for AI referrals against 5.3% for organic search in global e-commerce. It is one report, and results vary by market. We make no promise of citations or rankings.
+    a: GEO (generative engine optimization) structures your content and authority signals so AI engines such as ChatGPT, Perplexity and Gemini can cite you. On Cyber Monday 2026, visits from AI assistants to US online shops converted 72% better than other visits, according to Adobe Analytics. A year earlier the gap was 17%. This is one source and one market, and Adobe does not say how large that traffic is. We make no promise of citations or rankings.
   - q: Do you build AI agents and deploy AI on our own servers?
     a: 'Yes. We build chat and voice agents and workflow automation, and on-premise deployment is one of our core service types: local models, self-hosted orchestration and containerised architecture, so your data stays in your environment.'
 start:

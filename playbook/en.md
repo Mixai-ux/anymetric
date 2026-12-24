@@ -4,9 +4,9 @@ How we find the metric that is costing you money, fix it and prove the fix worke
 
 ## How to use this document
 
-Read chapters 1 to 4 in order: they are one process. Use chapters 5 to 7 when AI is part of your product or your traffic. Chapter 8 is a 90-day plan, and the last page is a checklist you can print.
+Read chapters 1 to 4 in order: they are one process. Use chapters 5 to 9 when AI is part of your product or your traffic. Chapter 10 is a 90-day plan, followed by a checklist you can print.
 
-Examples marked "illustration" are made-up numbers that show the method. They are not client results.
+Boxes marked "Illustration" use made-up numbers to show the method. They are not client results. Boxes marked "Data" have a source, and the number in brackets leads to the list on the last page. We checked every source in December 2026.
 
 ## 1. Choose a metric that cannot lie to you
 
@@ -27,6 +27,8 @@ Choose the window from your own purchase cycle. Ninety days suits cosmetics and 
 
 **Do not trust ratings alone.** People who had a bad experience often leave without writing. Read the one and two star reviews and the support tickets every month, and compare them with repeat use.
 
+> **Data.** In 2025 Google blocked or removed 292 million Maps reviews that broke its rules [7]. A rating is a signal to check, not proof of loyalty.
+
 ## 2. Build a metric tree
 
 A metric tree links daily work to money. Keep it on one page.
@@ -38,7 +40,7 @@ A metric tree links daily work to money. Keep it on one page.
 
 Every item in the roadmap must point to one branch. If it points to none, it is a request, not a priority.
 
-**Illustration.** A shop has 100,000 visits a month, 2% conversion and an average order of €50. That is 2,000 orders and €100,000. Raising conversion to 2.2% adds €10,000 a month. Raising visits by 10% adds the same amount, but you pay for it again every month. This is why we look at conversion and repeat purchase before traffic.
+> **Illustration.** A shop has 100,000 visits a month, 2% conversion and an average order of €50. That is 2,000 orders and €100,000. Raising conversion to 2.2% adds €10,000 a month. Raising visits by 10% adds the same amount, but you pay for it again every month. This is why we look at conversion and repeat purchase before traffic.
 
 ## 3. Find the leak
 
@@ -59,6 +61,8 @@ Before you improve a funnel, check that you can see it. Three kinds of problem h
 | Product page | Are price, delivery, stock and returns visible without scrolling back? |
 | Cart and checkout | Which field or payment method causes most exits? |
 | After purchase | What reason do they have to come back? |
+
+> **Data.** Baymard asked US shoppers why they left a purchase. Leaving out those who were only browsing, 40% blamed extra costs such as delivery, tax and fees, and 20% blamed slow delivery [3]. Show the full price early.
 
 ## 4. Rank, ship, verify
 
@@ -85,6 +89,8 @@ A change that failed and is written down is worth more than a change that worked
 
 Shoppers now ask an assistant first and often finish on a search engine, a marketplace or your site. The assistant shapes the choice, but your analytics shows a branded search or a direct visit. So measure both sides.
 
+> **Data.** On Cyber Monday 2026, visits from AI assistants to US shops converted 72% better than other visits. A year earlier the gap was 17% [1]. Adobe does not say how big this traffic is. In a Similarweb study of US desktop users, 56% of visits after an AI recommendation arrived through search [2], so reports show them as ordinary search.
+
 **What to fix on the site**
 
 - Put the direct answer first, then the details and the proof.
@@ -102,11 +108,31 @@ Shoppers now ask an assistant first and often finish on a search engine, a marke
 
 Track wrong facts separately from missing mentions. A wrong price is something you can fix this week. Nobody can promise you a place in the answer.
 
-## 6. Measure AI quality without theatre
+## 6. Get ready for shopping agents
+
+Assistants are moving from advice to buying. In October 2026 Google began rolling out Universal Cart in the US. The shopper can pay there or move the cart to the shop's own site, and the shop stays the seller [4].
+
+> **Data.** Paying inside a chat is not a proven habit yet. Walmart said purchases inside ChatGPT converted at one third of the rate of clicks to its own site, and OpenAI scaled the feature back in March 2026 [5].
+
+**What this means.** Choosing moves to assistants faster than paying. Prepare product data first and checkout second.
+
+**Do first**
+
+- Keep one source for price, stock, delivery and returns, and update it the moment something changes.
+- Fill in the product feed completely: product codes, variants, sizes, materials, photos.
+- Say who the product suits and who it does not suit. Agents look for this when they compare.
+- Put delivery and return rules in plain text, not in a picture or a PDF.
+- Once a month, ask an assistant to find your product and put it in the cart. Write down where it stops.
+
+**Measure separately:** feed errors, orders from assistants, returns on those orders and their margin.
+
+**Do not rush.** Outside the US, payment inside assistants may not be open to you yet. Clean product data pays back anyway, because search, ads and marketplaces use the same feed.
+
+## 7. Measure AI quality without theatre
 
 An AI feature can have an excellent quality score and still fail its users. The usual reason: quality is measured only on the questions the system chose to answer.
 
-**Illustration.** Users ask 1,000 questions. The assistant declines 400 and answers 600, of which 570 are right. The report says 95% correct. The user's view is 570 out of 1,000, or 57%.
+> **Illustration.** Users ask 1,000 questions. The assistant declines 400 and answers 600, of which 570 are right. The report says 95% correct. The user's view is 570 out of 1,000, or 57%.
 
 **Always report three numbers together**
 
@@ -127,9 +153,13 @@ An AI feature can have an excellent quality score and still fail its users. The 
 
 If AiX goes up and PX does not, you improved the test, not the product.
 
-## 7. Build agents that finish the job
+> **Data.** LangChain surveyed 1,340 people who build agents. Quality was the most common barrier to launch, named by 32%. 89% can see what their agent does, but only 52% test it on prepared examples [6].
 
-A language model alone cannot book, refund or update anything. What makes an agent work is the system around the model, often called the harness. Teams argue about which model to buy, while most failures come from the harness.
+## 8. Build agents that finish the job
+
+A language model alone cannot book, refund or update anything. What makes an agent work is the system around the model, often called the harness. Teams argue about which model to buy, while many failures come from the harness.
+
+> **Data.** Gartner expects more than 40% of agent projects to be cancelled by the end of 2027 because of cost, unclear value and weak risk control [9]. This is a forecast from June 2025, not a measurement.
 
 **What the harness needs**
 
@@ -150,16 +180,33 @@ A language model alone cannot book, refund or update anything. What makes an age
 1. **Is the process stable?** Automating chaos gives faster chaos.
 2. **Can we check the result?** If not, keep a person in the loop.
 3. **What does one error cost?** Start where an error is cheap.
-4. **What does one task cost today?** Compare it with the cost per finished task, not per request.
+4. **What does one task cost today?** You will need this number in the next chapter.
 
-## 8. The first 90 days
+## 9. Know what AI costs
+
+The price of one request looks tiny. The real cost includes failed answers, repeat attempts and the people who fix them.
+
+> **Data.** 98% of teams in the FinOps Foundation survey now manage AI spending. Two years earlier it was 31% [8].
+
+**Count the cost of a finished task.** Add model and tool fees, checking time and the cost of handing cases to people. Divide by the number of tasks solved correctly.
+
+> **Illustration.** 1,000 questions cost €0.05 each in model fees: €50. The assistant solves 570. The other 430 go to people at €4 each: €1,720. The total is €1,770, and the model is less than 3% of it. Solving 100 more questions saves €400. Halving the model price saves €25.
+
+**Rules that keep the bill under control**
+
+- Use the cheapest model that passes your test set, and test again when you change it.
+- Set a limit per task and per month, with an alert before the limit.
+- Give each AI feature one owner who answers for cost and result together.
+- Write down when you will switch the feature off.
+
+## 10. The first 90 days
 
 | Weeks | Work | Result |
 | --- | --- | --- |
 | 1 to 2 | Agree the metric and definitions, check the tracking, walk the journey | Baseline and ranked list of problems |
 | 3 to 4 | Fix what is cheap and certain | First changes live |
 | 5 to 8 | Two or three larger changes, each with its card | Verified results, including failures |
-| 9 to 10 | Repeat purchase and AI visibility | Second loop started |
+| 9 to 10 | Repeat purchase, product data and AI visibility | Second loop started |
 | 11 to 12 | Review the tree, drop what does not work | Plan for the next quarter |
 
 Hold one short meeting a week with three questions: what moved, what did we learn, what do we stop.
@@ -174,9 +221,17 @@ Hold one short meeting a week with three questions: what moved, what did we lear
 - Every change has a baseline, an expected result and a stop rule.
 - Price, stock and delivery match on the page, in the markup and in the feeds.
 - We ask AI assistants the same list of questions on a schedule.
+- An assistant can find our product, its price and its delivery terms.
 - AI quality is reported with the answer rate.
+- We know what one solved AI task costs.
 - An agent cannot spend money or delete data without a person.
 
 ## Want a second pair of eyes?
 
 Send us one metric you want to move. A senior product manager replies within 48 hours with a direct analysis, free of charge: anymetric.ai
+
+## Sources and limits
+
+All sources were checked in December 2026. Most of the data comes from the US, so expect different numbers in your market. Adobe, Similarweb, LangChain and Baymard sell products or services on the topics they study.
+
+[[SOURCES]]

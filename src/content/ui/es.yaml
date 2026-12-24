@@ -69,10 +69,10 @@ playbook:
       label: Empresa
       placeholder: Su empresa
   button: Obtener el playbook →
-  micro: PDF en inglés, 11 páginas. Sin cadena de correos, solo el contenido.
+  micro: PDF en español. Sin cadena de correos, solo el contenido.
   okTitle: Su playbook está listo.
   okText: Guarde el archivo o envíelo a un colega.
-  file: Descargar el PDF (en inglés) →
+  file: Descargar el PDF →
 notFound:
   title: Página no encontrada
   h1: Esta página no existe.

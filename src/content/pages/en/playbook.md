@@ -3,7 +3,7 @@ title: Product Growth Playbook (Free PDF)
 description: 'Free PDF playbook for e-commerce and SaaS teams: choose an honest metric, find the leak, verify fixes, get into AI answers, build agents that work.'
 nav: Product Growth Playbook
 h1: The Product Growth Playbook
-sub: How to find the metric that is costing you money, fix it and prove the fix worked. 11 pages, free, with a checklist to print.
+sub: How to find the metric that is costing you money, fix it and prove the fix worked. Free, with sources and a checklist to print.
 form: playbook
 updated: '2026-12-24'
 faq:
@@ -13,6 +13,8 @@ faq:
   a: Only if you ask. We answer replies, and we do not enrol you in a sales sequence.
 - q: Are the examples real client cases?
   a: No. Examples marked as illustrations use made-up numbers to show the method. Our own results are on the results page.
+- q: Where does the data come from?
+  a: From nine public sources that we checked in December 2026. They are listed on the last page, together with their limits.
 related:
 - page: product-audit
   note: For findings on your own product
@@ -29,9 +31,11 @@ related:
 3. **Find the leak** Three problems that hide losses in a funnel, and how to walk the customer journey yourself.
 4. **Rank, ship, verify** A short card to fill in before you build, and an honest check afterwards.
 5. **Be found in AI answers** What to fix on the site and how to measure mentions.
-6. **Measure AI quality without theatre** Why 95% correct can mean 57% for your users.
-7. **Build agents that finish the job** What has to surround the model so that it works.
-8. **The first 90 days** A plan by week and a one-page checklist.
+6. **Get ready for shopping agents** What to prepare in product data before assistants start buying.
+7. **Measure AI quality without theatre** Why 95% correct can mean 57% for your users.
+8. **Build agents that finish the job** What has to surround the model so that it works.
+9. **Know what AI costs** How to count the cost of one solved task, not one request.
+10. **The first 90 days** A plan by week and a one-page checklist.
 
 ## One idea from it
 

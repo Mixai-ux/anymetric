@@ -31,4 +31,4 @@ Generated on build, never edited by hand: canonical, hreflang, JSON-LD, sitemap.
 
 ## Playbook
 
-Text: `playbook/en.md`, `playbook/ru.md`. After an edit run `python3 scripts/playbook.py` (needs Playwright with Chromium) and commit the PDFs in `public/files`. The form gives the file right after submit; other languages get the English file.
+Text: `playbook/<lang>.md` for all seven languages, sources in `playbook/sources.txt`. After an edit run `python3 scripts/playbook.py` (needs Playwright with Chromium) and commit the PDFs in `public/files`. The form gives the file right after submit; each language gets its own PDF.

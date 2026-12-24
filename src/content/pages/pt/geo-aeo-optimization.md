@@ -10,7 +10,7 @@ service:
 stats:
 - {value: 50+, label: auditorias de UX/CX e produto}
 status: draft
-source: '48443334f9'
+source: '42941023cc'
 updated: '2026-12-22'
 faq:
 - q: O que é otimização GEO?
@@ -38,7 +38,7 @@ Os dois se apoiam no SEO e não o substituem. Uma página que os buscadores não
 
 ## Por que isso importa para a receita
 
-O relatório State of AEO da HubSpot citou 11,4% de conversão em visitas vindas de IA contra 5,3% na busca orgânica, no e-commerce global ([fonte](https://blog.hubspot.com/marketing/brands-with-high-ai-search-citations)). É um único relatório e os resultados variam por mercado. Tratamos as respostas de IA como um canal a medir, não como uma promessa.
+Segundo a Adobe Analytics, na Cyber Monday de 2026 as visitas vindas de assistentes de IA a lojas on-line dos Estados Unidos converteram 72% mais que as outras ([fonte](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record)). Um ano antes a diferença era de 17%. É uma única fonte e um único mercado, e a Adobe não informa o tamanho desse tráfego. Tratamos as respostas de IA como um canal a medir, não como uma promessa.
 
 ## SEO comparado a GEO e AEO
 

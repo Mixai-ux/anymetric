@@ -69,7 +69,7 @@ playbook:
       label: Company
       placeholder: Your company
   button: Get the playbook →
-  micro: PDF, 11 pages. No drip sequence. Just the content.
+  micro: PDF. No drip sequence. Just the content.
   okTitle: Your playbook is ready.
   okText: Save the file or send it to a colleague.
   file: Download the PDF →

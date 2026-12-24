@@ -11,7 +11,7 @@ stats:
 - value: 50+
   label: UX/CX- und Produkt-Audits
 status: draft
-source: '48443334f9'
+source: '42941023cc'
 updated: '2026-12-22'
 faq:
 - q: Was ist GEO-Optimierung?
@@ -47,7 +47,7 @@ Beides baut auf SEO auf und ersetzt es nicht. Eine Seite, die Suchmaschinen nich
 
 ## Warum das für den Umsatz zählt
 
-Der State-of-AEO-Bericht von HubSpot nennt eine Conversion-Rate von 11,4 % für KI-Verweise gegenüber 5,3 % für organische Suche im globalen E-Commerce ([Quelle](https://blog.hubspot.com/marketing/brands-with-high-ai-search-citations)). Das ist ein einzelner Bericht, und Ergebnisse unterscheiden sich je nach Markt. Wir behandeln KI-Antworten als messbaren Kanal, nicht als Versprechen.
+Laut Adobe Analytics lag die Conversion von Besuchen über KI-Assistenten in US-Onlineshops am Cyber Monday 2026 um 72 % über der von anderen Besuchen ([Quelle](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record)). Ein Jahr zuvor waren es 17 %. Das ist eine Quelle und ein Markt, und Adobe nennt die Größe dieses Traffics nicht. Wir behandeln KI-Antworten als messbaren Kanal, nicht als Versprechen.
 
 ## SEO im Vergleich zu GEO und AEO
 
