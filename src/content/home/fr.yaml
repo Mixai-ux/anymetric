@@ -1,0 +1,206 @@
+title: 'Anymetric : product management, projets et croissance'
+description: 'Product management pour l’e-commerce et le SaaS : acquisition, onboarding, conversion, rétention, audits et agents IA. Paiement flexible.'
+updated: '2026-12-24'
+status: draft
+orgDescription: 'Product management pour l’e-commerce et le SaaS : acquisition de clients, onboarding, conversion, rétention, audits produit et agents IA.'
+hero:
+  eyebrow: Produit · Projets
+  eyebrowMore: ' · Design · Automatisation'
+  h1: Votre prochain 2× est déjà dans le produit.
+  lines:
+  - Votre prochain
+  - <em>2×</em> est déjà
+  - dans le produit.
+  sub: 'Nous pilotons le product management d’e-commerce et de SaaS : nous trouvons le frein au chiffre d’affaires que vos indicateurs ne montrent pas, nous le levons avec l’IA en quelques semaines et nous avançons par jalons que vous pouvez vérifier.'
+  cta: Demander l’audit gratuit →
+  more: Ce que nous améliorons
+stats:
+- value: +103%
+  label: ventes en ligne, retail
+- value: ×3
+  label: conversion en commande
+- value: +58%
+  label: conversion d’un trimestre à l’autre
+- value: 50+
+  label: audits UX/CX et produit
+statsNote: Comment ces chiffres ont été mesurés, et leurs limites
+work:
+  tag: 01 · Notre façon de travailler
+  h2: Une équipe produit <em>pour votre besoin.</em>
+  rows:
+  - n: A
+    page: product-management-outsourcing
+    h: Product management externalisé
+    p: 'Direction produit à temps partiel ou équipe produit externe complète : roadmap, backlog, discovery, livraison et résultats, de bout en bout. Un product management classique, qui intègre le product management IA.'
+  - n: B
+    page: ai-product-management
+    h: Product management IA
+    p: 'Cas d’usage, évaluation, contrôles qualité et déploiement de fonctions et de produits IA : de l’idée à un produit que les gens continuent d’utiliser.'
+  - n: C
+    page: product-team
+    h: Développement produit et équipe
+    p: 'Un responsable produit senior et une équipe pour votre besoin : design, développement web et mobile, QA, data, DevOps, CTO. À l’heure, à la tâche, au jalon ou au projet.'
+  - n: D
+    page: project-management
+    h: Gestion de projet
+    p: Livraisons, prestataires, migrations et lancements, dans le respect du plan, du budget et des délais.
+fix:
+  tag: 02 · Ce que nous améliorons
+  h2: De la première visite au <em>réachat.</em>
+  rows:
+  - n: '01'
+    page: customer-acquisition
+    h: Acquisition de clients
+    p: 'SEO, visibilité dans la recherche IA (GEO / AEO), trafic et entonnoir par canal : être trouvé sur Google et cité par ChatGPT.'
+  - n: '02'
+    page: onboarding-activation
+    h: Onboarding et activation
+    p: Inscription, premier achat, première valeur. Nous retirons ce qui arrête les nouveaux utilisateurs avant qu’ils commencent.
+  - n: '03'
+    page: conversion-optimization
+    h: Optimisation de la conversion
+    p: Catalogue, panier et paiement, repensés à partir de la recherche UX et testés avec des données.
+  - n: '04'
+    page: customer-retention
+    h: Rétention et réachat
+    p: Fidélité, messages selon le cycle de vie, réactivation des clients partis.
+  - n: '05'
+    page: product-audit
+    h: 'Audit produit : fonctionnel et non fonctionnel'
+    p: 'Fonctionnel : UX et ergonomie, parcours client, endroits où se perdent clients et revenus. Non fonctionnel : vitesse, réponse du serveur, sécurité, architecture, accès pour les moteurs de recherche et les agents IA.'
+  - n: '06'
+    page: ai-agents
+    h: Agents IA et automatisation
+    p: Agents de chat et vocaux, automatisation des processus et IA sur vos serveurs, sur la base des améliorations ci-dessus.
+chips:
+- geo-aeo-optimization
+- results
+systems:
+  tag: 03 · Systèmes
+  h2: Comment l’argent <em>circule vraiment.</em>
+  cards:
+  - h: GEO / AEO
+    p: Le client interroge une IA. Votre marque devient la réponse citée.
+    href: /geo-aeo-optimization
+    more: Optimisation GEO / AEO →
+    alt: De la question à l’IA puis à la réponse citée
+    labels:
+    - question
+    - IA
+    - cité
+  - h: Agent vocal
+    p: Un appel manqué entre, un rendez-vous qualifié sort. Plusieurs langues, 24 h/24.
+    href: '#voice'
+    more: Écouter un exemple →
+    alt: De l’appel au rendez-vous
+    labels:
+    - appel
+    - rendez-vous
+  - h: Automatisation par agents
+    p: Trois files d’attente manuelles deviennent un seul processus qui se termine tout seul.
+    href: /ai-agents
+    more: Automatiser un processus →
+    alt: Trois files réunies dans un processus avec un agent
+    labels:
+    - agent
+voice:
+  tag: 04 · IA conversationnelle
+  h2: Parlez au produit <em>qui vend.</em>
+  sub: 'Un agent vocal et de chat sur votre site : il répond aux questions, qualifie les prospects et réserve l’appel.'
+  cta: Écoutez-le sur votre cas →
+  note: Conversation illustrative
+  chat:
+  - Bonjour, je suis l’assistant d’anymetric. Que voulez-vous améliorer ?
+  - Nous perdons des appels après 18 h.
+  - Alors les soirées sont votre gain le moins cher. Je peux répondre, qualifier et réserver. On fait un audit de 10 minutes ?
+  - Oui, jeudi.
+approach:
+  tag: 05 · Méthode
+  h2: Comment nous <em>travaillons.</em>
+  steps:
+  - h: Trouver
+    p: L’occasion de revenu la plus rapide.
+  - h: Planifier
+    p: Un plan priorisé, pas une présentation.
+  - h: Livrer
+    p: Construire, tester, publier. Vite.
+  - h: Mesurer
+    p: Itérer et cumuler les gains.
+  - h: Répéter
+    p: Nous continuons. Vous grandissez.
+audit:
+  tag: 06 · Audit gratuit
+  h2: Lequel de vos indicateurs est le plus <em>sous-estimé ?</em>
+  lead: Dites-nous où vous êtes bloqué, ou bien où se cache selon vous la plus grande occasion. Un AI PM senior vous renvoie un audit direct et applicable. Sans argumentaire commercial.
+  steps:
+  - Envoyez votre défi
+  - Recevez un audit personnalisé sous 48 h
+  - Décidez si nous vous convenons, sans pression
+  fields:
+    name:
+      label: Nom complet
+      placeholder: Votre nom
+    email:
+      label: E-mail professionnel
+      placeholder: nom@entreprise.com
+    company:
+      label: Entreprise
+      placeholder: Votre entreprise
+    role:
+      label: Votre rôle
+      placeholder: CMO / CTO / Fondateur
+    focus:
+      label: Domaine prioritaire
+      placeholder: ''
+    challenge:
+      label: Votre défi et l’indicateur à améliorer
+      placeholder: Par exemple, notre conversion a baissé depuis l’essor de la recherche IA. Nous perdons en visibilité et voulons savoir quoi corriger en premier.
+  button: Envoyer et recevoir l’audit →
+  micro: Réponse d’un AI PM senior sous 48 h. Pas d’équipe commerciale. Pas de relance, sauf si vous le souhaitez.
+  options:
+  - Choisissez votre priorité...
+  - Revenus et conversion
+  - Réduction des coûts et automatisation
+  - Développement de produits IA
+  - Expérience client et rétention
+  - Visibilité dans les IA (GEO / AEO)
+  - Données et analytique
+playbook:
+  tag: 07 · Téléchargement gratuit
+  h2: Le playbook de <em>croissance.</em>
+  lead: Les cadres, architectures et stratégies que nous utilisons pour faire bouger les revenus, de l’optimisation GEO aux systèmes à agents.
+  fields:
+    email:
+      label: E-mail professionnel
+      placeholder: nom@entreprise.com
+    company:
+      label: Entreprise
+      placeholder: Votre entreprise
+  button: Obtenir le playbook →
+  micro: PDF en anglais, 11 pages. Pas de série d’e-mails, seulement le contenu.
+faq:
+  tag: 08 · Questions
+  h2: Des questions qui méritent <em>de vraies réponses.</em>
+  lead: Formulées comme les décideurs les cherchent et comme les IA les citent.
+  items:
+  - q: Qu’est-ce que le product management externalisé ?
+    a: 'C’est un product management assuré par un responsable senior ou une équipe externe au lieu d’une embauche. Le périmètre est le même : stratégie, roadmap, backlog, livraison et résultats. Vous avez l’expérience senior sans salaire permanent et pouvez augmenter ou réduire la collaboration.'
+  - q: Quelle différence avec une agence ou un directeur produit salarié ?
+    a: Une agence livre en général des éléments, comme des maquettes ou du code, et un directeur produit salarié est un engagement de long terme. Nous prenons en charge les décisions et les résultats produit sur un périmètre et une période définis, avec votre équipe et vos prestataires.
+  - q: Quel indicateur corriger en premier ?
+    a: Celui qui fait perdre le plus de revenus. L’audit gratuit examine ensemble l’acquisition, l’onboarding, la conversion et la rétention, et renvoie vos trois meilleures occasions, pour que le choix repose sur des données et non sur une opinion.
+  - q: Que comprend l’audit gratuit et combien de temps prend-il ?
+    a: 'Envoyez votre défi avec le formulaire et, sous 48 heures, un product manager IA senior vous renvoie une analyse personnalisée : vos trois meilleures occasions de revenu, le chemin le plus rapide vers un premier résultat et une estimation du périmètre. Tout est livré par écrit et nous restons disponibles pour en parler.'
+  - q: Comment facturez-vous ?
+    a: De la façon qui convient au besoin. À l’heure, au jalon, au projet ou au forfait mensuel. Pour les jalons et les projets, l’indicateur et le résultat sont convenus avant de commencer. Les tarifs sont ceux d’Europe centrale, avec une expertise senior. L’audit gratuit vous donne un périmètre clair avant tout engagement financier.
+  - q: Combien de temps dure un projet type ?
+    a: L’audit et le backlog prennent environ une semaine. Une première automatisation en service ou une optimisation GEO prend de deux à quatre semaines. Un produit IA complet (MLP) prend de quatre à huit semaines selon le périmètre, et l’installation sur vos serveurs ajoute une à deux semaines pour l’infrastructure. Les délais sont convenus avant de commencer.
+  - q: Qu’est-ce que l’optimisation GEO et agit-elle sur les revenus ?
+    a: Le GEO (optimisation pour les moteurs génératifs) structure votre contenu et vos signaux d’autorité pour que des IA comme ChatGPT, Perplexity et Gemini puissent vous citer. Le rapport State of AEO de HubSpot a cité un taux de conversion de 11,4 % pour les visites venues des IA contre 5,3 % pour la recherche naturelle dans l’e-commerce mondial. C’est un seul rapport et les résultats varient selon le marché. Nous ne promettons ni citations ni positions.
+  - q: Créez-vous des agents IA et installez-vous l’IA sur nos serveurs ?
+    a: 'Oui. Nous créons des agents de chat et vocaux et automatisons des processus. L’installation sur vos serveurs est l’un de nos services principaux : modèles locaux, orchestration hébergée chez vous et architecture en conteneurs, pour que vos données restent dans votre environnement.'
+start:
+  tag: 09 · Commencer
+  h2: Quel indicateur <em>faire bouger d’abord ?</em>
+  lead: Envoyez-nous votre défi. Nous identifions vos 3 meilleures occasions de revenu et renvoyons un plan d’action priorisé sous 48 heures. Sans engagement.
+  button: Demander l’audit gratuit →

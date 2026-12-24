@@ -7,8 +7,10 @@ const RU = 'https://ru.anymetric.ai'; // GitHub Pages mirror: the main host is b
 export const LOCALES = {
   en: { code: 'en', target: 'main', site: MAIN, prefix: '', og: 'en_GB', name: 'English', dir: 'ltr' },
   de: { code: 'de', target: 'main', site: MAIN, prefix: '/de', og: 'de_DE', name: 'Deutsch', dir: 'ltr', menu: true },
-  pt: { code: 'pt-BR', target: 'main', site: MAIN, prefix: '/pt-br', og: 'pt_BR', name: 'Português', dir: 'ltr' },
-  ar: { code: 'ar', target: 'main', site: MAIN, prefix: '/ar', og: 'ar_AR', name: 'العربية', dir: 'rtl' },
+  pt: { code: 'pt-BR', target: 'main', site: MAIN, prefix: '/pt-br', og: 'pt_BR', name: 'Português', dir: 'ltr', menu: true },
+  ar: { code: 'ar', target: 'main', site: MAIN, prefix: '/ar', og: 'ar_AR', name: 'العربية', dir: 'rtl', menu: true },
+  es: { code: 'es', target: 'main', site: MAIN, prefix: '/es', og: 'es_LA', name: 'Español', dir: 'ltr', menu: true },
+  fr: { code: 'fr', target: 'main', site: MAIN, prefix: '/fr', og: 'fr_FR', name: 'Français', dir: 'ltr', menu: true },
   ru: { code: 'ru', target: 'ru', site: RU, prefix: '', og: 'ru_RU', name: 'Русский', dir: 'ltr' },
 };
 

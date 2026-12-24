@@ -59,7 +59,7 @@ form:
 playbook:
   tag: Free download
   h2: Get the <em>playbook.</em>
-  lead: Enter your work email and we send it to that address.
+  lead: Enter your work email. The PDF opens for download right after you send the form.
   cta: Get the playbook →
   fields:
     email:
@@ -69,7 +69,10 @@ playbook:
       label: Company
       placeholder: Your company
   button: Get the playbook →
-  micro: Sent by email. No drip sequence. Just the content.
+  micro: PDF, 11 pages. No drip sequence. Just the content.
+  okTitle: Your playbook is ready.
+  okText: Save the file or send it to a colleague.
+  file: Download the PDF →
 notFound:
   title: Page not found
   h1: This page does not exist.

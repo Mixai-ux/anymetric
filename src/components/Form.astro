@@ -5,9 +5,12 @@ interface Props { lang: string; name: string; subject: string; copy: any; id: st
 const { lang, name, subject, copy, id, wide = [], options, event, single } = Astro.props;
 const t = ui(lang).form;
 const AUTO = { name: 'name', email: 'email', company: 'organization' } as Record<string, string>;
-const thanks = target.site + href(lang, '/thank-you');
+const isPlaybook = name === 'playbook-download';
+const pb = ui(lang).playbook;
+const file = `/files/anymetric-product-growth-playbook-${lang === 'ru' ? 'ru' : 'en'}.pdf`;
+const thanks = target.site + (isPlaybook ? file : href(lang, '/thank-you'));
 ---
-<form class="form-grid reveal" name={name} method="POST" action="https://api.web3forms.com/submit" style={single ? 'grid-template-columns:1fr' : undefined} data-event={event} data-sending={t.sending} data-ok-title={t.okTitle} data-ok-text={t.okText} data-error={t.error}>
+<form class="form-grid reveal" name={name} method="POST" action="https://api.web3forms.com/submit" style={single ? 'grid-template-columns:1fr' : undefined} data-event={event} data-sending={t.sending} data-ok-title={isPlaybook ? pb.okTitle : t.okTitle} data-ok-text={isPlaybook ? pb.okText : t.okText} data-file={isPlaybook ? file : undefined} data-file-label={isPlaybook ? pb.file : undefined} data-error={t.error}>
   <input type="hidden" name="access_key" value={target.formKey}>
   <input type="hidden" name="subject" value={`${target.subject}${['en', 'ru'].includes(lang) ? '' : ` [${lang}]`} ${subject}`}>
   <input type="hidden" name="redirect" value={thanks}>

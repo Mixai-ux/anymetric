@@ -77,6 +77,7 @@ chips:
 - ai-product-management
 - product-audit
 - geo-aeo-optimization
+- results
 systems:
   tag: 03 · Sistemas
   h2: Como o dinheiro <em>realmente se move.</em>
@@ -179,7 +180,7 @@ playbook:
       label: Empresa
       placeholder: Sua empresa
   button: Receber o playbook →
-  micro: Enviado por e-mail. Sem sequência de mensagens. Só o conteúdo.
+  micro: PDF em inglês, 11 páginas. Sem sequência de e-mails, só o conteúdo.
 faq:
   tag: 08 · Perguntas
   h2: Perguntas que merecem <em>respostas de verdade.</em>

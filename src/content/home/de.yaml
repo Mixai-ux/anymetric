@@ -77,6 +77,7 @@ chips:
 - on-premise-ai
 - white-label
 - results
+- product-audit
 systems:
   tag: 03 · Systeme
   h2: Wie sich Umsatz <em>wirklich bewegt.</em>
@@ -179,7 +180,7 @@ playbook:
       label: Unternehmen
       placeholder: Ihr Unternehmen
   button: Playbook anfordern →
-  micro: Kommt per E-Mail. Keine E-Mail-Serie, nur der Inhalt.
+  micro: PDF auf Englisch, 11 Seiten. Keine E-Mail-Serie, nur der Inhalt.
 faq:
   tag: 08 · FAQ
   h2: Fragen, die <em>echte Antworten</em> verdienen.

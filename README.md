@@ -28,3 +28,7 @@ Generated on build, never edited by hand: canonical, hreflang, JSON-LD, sitemap.
 - **Add a language:** one line in `locales.mjs`, one line in `SUGGEST` in `src/scripts/site.js`, then `ui`, `home` and at least one page. CSS uses logical properties (`padding-inline-start`, `inset-inline-end`), so right-to-left works from `dir: 'rtl'`.
 
 `npm run build` stops if a link is dead, FAQ markup differs from the text, a client brand or a guarantee appears, or hreflang is not reciprocal.
+
+## Playbook
+
+Text: `playbook/en.md`, `playbook/ru.md`. After an edit run `python3 scripts/playbook.py` (needs Playwright with Chromium) and commit the PDFs in `public/files`. The form gives the file right after submit; other languages get the English file.

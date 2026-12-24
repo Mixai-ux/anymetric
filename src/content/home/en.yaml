@@ -183,7 +183,7 @@ playbook:
       label: Company
       placeholder: Your company
   button: Get the playbook →
-  micro: Sent by email. No drip sequence. Just the content.
+  micro: PDF, 11 pages. No drip sequence. Just the content.
 faq:
   tag: 08 · FAQ
   h2: Questions that deserve <em>real answers.</em>

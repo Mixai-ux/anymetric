@@ -18,6 +18,9 @@
 /*.svg
   Cache-Control: public, max-age=604800
 
+/files/*
+  X-Robots-Tag: noindex
+
 # Markdown copies are for AI agents; the HTML page stays the indexed version.
 /*.md
   X-Robots-Tag: noindex
