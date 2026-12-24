@@ -7,7 +7,7 @@ const t = ui(lang).form;
 const AUTO = { name: 'name', email: 'email', company: 'organization' } as Record<string, string>;
 const isPlaybook = name === 'playbook-download';
 const pb = ui(lang).playbook;
-const file = `/files/anymetric-product-growth-playbook-${lang === 'ru' ? 'ru' : 'en'}.pdf`;
+const file = `/files/anymetric-product-growth-playbook-${lang}.pdf`;
 const thanks = target.site + (isPlaybook ? file : href(lang, '/thank-you'));
 ---
 <form class="form-grid reveal" name={name} method="POST" action="https://api.web3forms.com/submit" style={single ? 'grid-template-columns:1fr' : undefined} data-event={event} data-sending={t.sending} data-ok-title={isPlaybook ? pb.okTitle : t.okTitle} data-ok-text={isPlaybook ? pb.okText : t.okText} data-file={isPlaybook ? file : undefined} data-file-label={isPlaybook ? pb.file : undefined} data-error={t.error}>

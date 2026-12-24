@@ -69,10 +69,10 @@ playbook:
       label: Unternehmen
       placeholder: Ihr Unternehmen
   button: Playbook anfordern →
-  micro: PDF auf Englisch, 11 Seiten. Keine E-Mail-Serie, nur der Inhalt.
+  micro: PDF auf Deutsch. Keine E-Mail-Serie, nur der Inhalt.
   okTitle: Ihr Playbook ist bereit.
   okText: Speichern Sie die Datei oder leiten Sie sie weiter.
-  file: PDF herunterladen (Englisch) →
+  file: PDF herunterladen →
 notFound:
   title: Seite nicht gefunden
   h1: Diese Seite gibt es nicht.

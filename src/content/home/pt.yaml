@@ -180,7 +180,7 @@ playbook:
       label: Empresa
       placeholder: Sua empresa
   button: Receber o playbook →
-  micro: PDF em inglês, 11 páginas. Sem sequência de e-mails, só o conteúdo.
+  micro: PDF em português. Sem sequência de e-mails, só o conteúdo.
 faq:
   tag: 08 · Perguntas
   h2: Perguntas que merecem <em>respostas de verdade.</em>
@@ -199,7 +199,7 @@ faq:
   - q: Quanto tempo leva um projeto típico?
     a: Auditoria e backlog levam cerca de uma semana. Uma primeira automação em produção ou otimização GEO leva de duas a quatro semanas. Um produto de IA completo (MLP) leva de quatro a oito semanas, conforme o escopo, e instalações em servidor próprio somam uma a duas semanas de infraestrutura. Todos os prazos são combinados antes do início.
   - q: O que é otimização GEO e ela afeta a receita?
-    a: GEO (generative engine optimization) organiza seu conteúdo e seus sinais de autoridade para que IAs como ChatGPT, Perplexity e Gemini possam citar você. O relatório State of AEO da HubSpot citou 11,4% de conversão em visitas vindas de IA contra 5,3% na busca orgânica, no e-commerce global. É um único relatório e os resultados variam por mercado. Não prometemos citações nem posições.
+    a: GEO (generative engine optimization) organiza seu conteúdo e seus sinais de autoridade para que IAs como ChatGPT, Perplexity e Gemini possam citar você. Segundo a Adobe Analytics, na Cyber Monday de 2026 as visitas vindas de assistentes de IA a lojas on-line dos Estados Unidos converteram 72% mais que as outras. Um ano antes a diferença era de 17%. É uma única fonte e um único mercado, e a Adobe não informa o tamanho desse tráfego. Não prometemos citações nem posições.
   - q: Vocês criam agentes de IA e instalam IA em nossos próprios servidores?
     a: Sim. Criamos agentes de chat e voz e automação de processos, e a instalação em servidor próprio é um dos nossos serviços principais, com modelos locais, orquestração própria e arquitetura em contêineres. Assim seus dados permanecem no seu ambiente.
 start:

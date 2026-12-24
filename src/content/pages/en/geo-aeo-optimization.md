@@ -41,7 +41,7 @@ They build on SEO rather than replace it. A page that search engines cannot craw
 
 ## Why it matters for revenue
 
-HubSpot's State of AEO report cited an 11.4% conversion rate for AI referrals against 5.3% for organic search in global e-commerce ([source](https://blog.hubspot.com/marketing/brands-with-high-ai-search-citations)). It is one report and results differ by market. We treat AI answers as a channel to measure, not a promise.
+On Cyber Monday 2026, visits from AI assistants to US online shops converted 72% better than other visits, according to Adobe Analytics ([source](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record)). A year earlier the gap was 17%. This is one source and one market, and Adobe does not say how large that traffic is. We treat AI answers as a channel to measure, not a promise.
 
 ## SEO versus GEO and AEO
 

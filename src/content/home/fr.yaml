@@ -177,7 +177,7 @@ playbook:
       label: Entreprise
       placeholder: Votre entreprise
   button: Obtenir le playbook →
-  micro: PDF en anglais, 11 pages. Pas de série d’e-mails, seulement le contenu.
+  micro: PDF en français. Pas de série d’e-mails, seulement le contenu.
 faq:
   tag: 08 · Questions
   h2: Des questions qui méritent <em>de vraies réponses.</em>
@@ -196,7 +196,7 @@ faq:
   - q: Combien de temps dure un projet type ?
     a: L’audit et le backlog prennent environ une semaine. Une première automatisation en service ou une optimisation GEO prend de deux à quatre semaines. Un produit IA complet (MLP) prend de quatre à huit semaines selon le périmètre, et l’installation sur vos serveurs ajoute une à deux semaines pour l’infrastructure. Les délais sont convenus avant de commencer.
   - q: Qu’est-ce que l’optimisation GEO et agit-elle sur les revenus ?
-    a: Le GEO (optimisation pour les moteurs génératifs) structure votre contenu et vos signaux d’autorité pour que des IA comme ChatGPT, Perplexity et Gemini puissent vous citer. Le rapport State of AEO de HubSpot a cité un taux de conversion de 11,4 % pour les visites venues des IA contre 5,3 % pour la recherche naturelle dans l’e-commerce mondial. C’est un seul rapport et les résultats varient selon le marché. Nous ne promettons ni citations ni positions.
+    a: Le GEO (optimisation pour les moteurs génératifs) structure votre contenu et vos signaux d’autorité pour que des IA comme ChatGPT, Perplexity et Gemini puissent vous citer. Selon Adobe Analytics, lors du Cyber Monday 2026, les visites venues d’assistants IA vers les boutiques en ligne américaines ont converti 72 % de mieux que les autres. Un an plus tôt, l’écart était de 17 %. C’est une seule source et un seul marché, et Adobe ne précise pas le volume de ce trafic. Nous ne promettons ni citations ni positions.
   - q: Créez-vous des agents IA et installez-vous l’IA sur nos serveurs ?
     a: 'Oui. Nous créons des agents de chat et vocaux et automatisons des processus. L’installation sur vos serveurs est l’un de nos services principaux : modèles locaux, orchestration hébergée chez vous et architecture en conteneurs, pour que vos données restent dans votre environnement.'
 start:

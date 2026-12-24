@@ -50,7 +50,7 @@ related:
 
 ## Why AI-search visibility matters for revenue
 
-One industry report, HubSpot's State of AEO, cited an 11.4% conversion rate for AI referrals against 5.3% for organic search in global e-commerce ([source](https://blog.hubspot.com/marketing/brands-with-high-ai-search-citations)). It is one report, and results vary by market, but it is a reason to treat AI answers as an acquisition channel, not a curiosity.
+On Cyber Monday 2026, visits from AI assistants to US online shops converted 72% better than other visits, according to Adobe Analytics ([source](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record)). A year earlier the gap was 17%. This is one source and one market, and Adobe does not say how large that traffic is. It is a reason to treat AI answers as an acquisition channel, not a curiosity.
 
 ## What you get
 

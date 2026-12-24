@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && node scripts/check.mjs dist",
-    "build:ru": "cross-env TARGET=ru astro build && node scripts/mirror.mjs && node scripts/check.mjs dist-ru",
+    "build:ru": "cross-env TARGET=ru astro build && node scripts/mirror.mjs && node scripts/ru-files.mjs && node scripts/check.mjs dist-ru",
     "i18n": "node scripts/i18n.mjs"
   },
   "dependencies": {

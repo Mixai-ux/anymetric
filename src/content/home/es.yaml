@@ -177,7 +177,7 @@ playbook:
       label: Empresa
       placeholder: Su empresa
   button: Obtener el playbook →
-  micro: PDF en inglés, 11 páginas. Sin cadena de correos, solo el contenido.
+  micro: PDF en español. Sin cadena de correos, solo el contenido.
 faq:
   tag: 08 · Preguntas
   h2: Preguntas que merecen <em>respuestas reales.</em>
@@ -196,7 +196,7 @@ faq:
   - q: ¿Cuánto dura un proyecto típico?
     a: La auditoría y el backlog toman cerca de una semana. Una primera automatización en uso o una optimización GEO toma de dos a cuatro semanas. Un producto de IA completo (MLP) toma de cuatro a ocho semanas según el alcance, y la instalación en servidores propios suma una o dos semanas de infraestructura. Los plazos se acuerdan antes de empezar.
   - q: ¿Qué es la optimización GEO y afecta a los ingresos?
-    a: GEO (optimización para motores generativos) ordena su contenido y sus señales de autoridad para que IA como ChatGPT, Perplexity y Gemini puedan citarlo. El informe State of AEO de HubSpot citó una conversión del 11,4% para visitas desde IA frente al 5,3% de la búsqueda orgánica en el e-commerce global. Es un solo informe y los resultados varían según el mercado. No prometemos citas ni posiciones.
+    a: GEO (optimización para motores generativos) ordena su contenido y sus señales de autoridad para que IA como ChatGPT, Perplexity y Gemini puedan citarlo. Según Adobe Analytics, en el Cyber Monday de 2026 las visitas desde asistentes de IA a tiendas en línea de Estados Unidos convirtieron un 72% más que las demás. Un año antes la diferencia era del 17%. Es una sola fuente y un solo mercado, y Adobe no dice qué tan grande es ese tráfico. No prometemos citas ni posiciones.
   - q: ¿Crean agentes de IA e instalan IA en nuestros servidores?
     a: 'Sí. Creamos agentes de chat y voz y automatizamos procesos. La instalación en servidores propios es uno de nuestros servicios principales: modelos locales, orquestación propia y arquitectura en contenedores, para que sus datos se queden en su entorno.'
 start:
