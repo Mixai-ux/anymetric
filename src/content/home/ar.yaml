@@ -77,6 +77,7 @@ chips:
 - ai-product-management
 - product-audit
 - geo-aeo-optimization
+- results
 systems:
   tag: 03 · الأنظمة
   h2: كيف تتحرك الإيرادات <em>فعلاً.</em>
@@ -179,7 +180,7 @@ playbook:
       label: الشركة
       placeholder: اسم شركتك
   button: احصل على الدليل ←
-  micro: يصلك عبر البريد الإلكتروني. لا سلسلة رسائل، بل المحتوى فقط.
+  micro: ملف PDF بالإنجليزية، 11 صفحة. بلا سلسلة رسائل، المحتوى فقط.
 faq:
   tag: 08 · الأسئلة
   h2: أسئلة تستحق <em>إجابات حقيقية.</em>

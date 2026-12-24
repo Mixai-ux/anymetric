@@ -59,7 +59,7 @@ form:
 playbook:
   tag: Kostenloser Download
   h2: Holen Sie sich das <em>Playbook.</em>
-  lead: Geben Sie Ihre geschäftliche E-Mail ein, wir senden es an diese Adresse.
+  lead: Geben Sie Ihre geschäftliche E-Mail ein. Das PDF steht direkt nach dem Absenden zum Download bereit.
   cta: Playbook anfordern →
   fields:
     email:
@@ -69,7 +69,10 @@ playbook:
       label: Unternehmen
       placeholder: Ihr Unternehmen
   button: Playbook anfordern →
-  micro: Kommt per E-Mail. Keine E-Mail-Serie, nur der Inhalt.
+  micro: PDF auf Englisch, 11 Seiten. Keine E-Mail-Serie, nur der Inhalt.
+  okTitle: Ihr Playbook ist bereit.
+  okText: Speichern Sie die Datei oder leiten Sie sie weiter.
+  file: PDF herunterladen (Englisch) →
 notFound:
   title: Seite nicht gefunden
   h1: Diese Seite gibt es nicht.

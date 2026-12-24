@@ -55,7 +55,7 @@ if (dock) {
 // Language menu and a suggestion instead of a forced redirect
 const sw = $('langSw');
 document.addEventListener('click', (e) => { if (!sw.contains(e.target)) sw.removeAttribute('open'); if (e.target.closest('[data-lang]')) store.set('am_lang_chosen', 'manual'); });
-const SUGGEST = { en: 'This page is available in English', de: 'Diese Seite gibt es auch auf Deutsch', ru: 'Эта страница есть на русском', pt: 'Esta página está disponível em português', ar: 'هذه الصفحة متاحة بالعربية' };
+const SUGGEST = { en: 'This page is available in English', de: 'Diese Seite gibt es auch auf Deutsch', ru: 'Эта страница есть на русском', pt: 'Esta página está disponível em português', ar: 'هذه الصفحة متاحة بالعربية', es: 'Esta página está disponible en español', fr: 'Cette page existe en français' };
 const here = document.documentElement.lang.slice(0, 2);
 const want = (navigator.language || '').slice(0, 2).toLowerCase();
 const alt = want !== here && SUGGEST[want] && document.querySelector(`link[rel=alternate][hreflang^="${want}"]`);
@@ -81,6 +81,7 @@ document.querySelectorAll('form[name]').forEach((form) => form.addEventListener(
     track('Form Submit Success', { form: form.getAttribute('name') });
     const ok = document.createElement('div'); ok.className = 'full form-ok'; ok.setAttribute('role', 'status');
     for (const s of ['✓', t.okTitle, t.okText]) { const p = document.createElement('p'); p.textContent = s; ok.append(p); }
+    if (t.file) { const a = document.createElement('a'); a.href = t.file; a.download = ''; a.className = 'btn'; a.textContent = t.fileLabel; a.addEventListener('click', () => track('Playbook File')); ok.append(a); }
     form.replaceChildren(ok);
   } catch (err) {
     console.error(err); btn.disabled = false; btn.textContent = text;

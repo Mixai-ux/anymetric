@@ -1,0 +1,101 @@
+skip: Aller au contenu
+home: Accueil
+services: Services
+geo: GEO / AEO
+results: Résultats
+freeAudit: Audit gratuit
+getAudit: Demander un audit gratuit
+aria:
+  main: Navigation principale
+  brand: anymetric, accueil
+  lang: Langue
+  burger: Ouvrir ou fermer le menu
+  menu: Menu
+  close: Fermer le menu
+  crumbs: Fil d’Ariane
+groups:
+  work: Notre façon de travailler
+  fix: Ce que nous améliorons
+  audit: Audit produit
+  more: Plus
+  company: Entreprise
+footer:
+  about: Une expertise concrète en produit, projets et croissance. Tous les modèles de collaboration.
+  place: Europe centrale
+  rights: © 2026 anymetric. Tous droits réservés.
+  cookieSettings: Paramètres des cookies
+page:
+  cta: Demander l’audit gratuit →
+  all: Tous les services
+  faq: Questions fréquentes
+  relatedTag: À voir aussi
+  related: Services associés
+  updated: Mis à jour le
+form:
+  tag: Audit gratuit
+  h2: Dites-nous quoi faire <em>bouger en premier.</em>
+  lead: Décrivez votre défi et l’indicateur que vous voulez améliorer. Un product manager IA senior répond sous 48 heures avec une analyse directe. Sans argumentaire commercial.
+  fields:
+    name:
+      label: Nom complet
+      placeholder: Votre nom
+    email:
+      label: E-mail professionnel
+      placeholder: nom@entreprise.com
+    company:
+      label: Entreprise
+      placeholder: Votre entreprise
+    challenge:
+      label: Votre défi et l’indicateur à améliorer
+      placeholder: L’indicateur à faire bouger, le point de blocage ou l’occasion que vous pensez manquer.
+  button: Envoyer et recevoir l’audit →
+  micro: Réponse d’un AI PM senior sous 48 h. Pas d’équipe commerciale. Pas de relance, sauf si vous le souhaitez.
+  consent: 'En envoyant ce formulaire, vous acceptez que nous utilisions vos données pour vous répondre. Voir la '
+  consentLink: Politique de confidentialité (en anglais)
+  sending: Envoi…
+  okTitle: Bien reçu. Un AI PM senior vous répondra sous 48 heures.
+  okText: Vérifiez votre boîte de réception et, au cas où, le dossier des indésirables.
+  error: Une erreur s’est produite. Réessayez ou écrivez à lab@anymetric.ai
+playbook:
+  tag: Téléchargement gratuit
+  h2: Obtenez le <em>playbook.</em>
+  lead: Indiquez votre e-mail professionnel. Le PDF est disponible dès l’envoi du formulaire.
+  cta: Obtenir le playbook →
+  fields:
+    email:
+      label: E-mail professionnel
+      placeholder: nom@entreprise.com
+    company:
+      label: Entreprise
+      placeholder: Votre entreprise
+  button: Obtenir le playbook →
+  micro: PDF en anglais, 11 pages. Pas de série d’e-mails, seulement le contenu.
+  okTitle: Votre playbook est prêt.
+  okText: Enregistrez le fichier ou transmettez-le à un collègue.
+  file: Télécharger le PDF (en anglais) →
+notFound:
+  title: Page introuvable
+  h1: Cette page n’existe pas.
+  sub: L’adresse a peut-être changé ou n’a jamais existé. Partez de l’une de ces pages ou revenez à l’accueil.
+  cta: Aller à l’accueil →
+  cards:
+  - page: product-management-outsourcing
+    note: Direction produit à temps partiel ou équipe produit externe complète.
+  - page: product-audit
+    note: Audit fonctionnel et non fonctionnel avec une liste priorisée.
+  - page: product-team
+    note: Un expert ou une équipe pour votre besoin.
+  - page: geo-aeo-optimization
+    note: Apparaître dans les réponses des IA.
+contact:
+  title: Contact
+  h1: Écrivez-nous.
+  sub: Questions, retours, idées, tout ce que nous devrions corriger. Nous lisons chaque message, en général dans la journée.
+  email: E-mail (facultatif, pour que nous puissions répondre)
+  role: Votre rôle
+  message: Votre message
+  follow: Vous pouvez m’écrire par e-mail si vous avez une question
+  rolePh: Fondateur · PM · Marketing · Investisseur · Autre
+  messagePh: Ce que vous avez en tête. Ce qui n’était pas clair. Ce que vous aimeriez voir. Soyez franc.
+  button: Envoyer le message
+  okTitle: Bien reçu.

@@ -1,0 +1,206 @@
+title: 'Anymetric: gestión de producto, proyectos y crecimiento'
+description: 'Gestión de producto para e-commerce y SaaS: adquisición, onboarding, conversión, retención, auditorías y agentes de IA. Pago flexible.'
+updated: '2026-12-24'
+status: draft
+orgDescription: 'Gestión de producto para e-commerce y SaaS: adquisición de clientes, onboarding, conversión, retención, auditorías de producto y agentes de IA.'
+hero:
+  eyebrow: Producto · Proyectos
+  eyebrowMore: ' · Diseño · Automatización'
+  h1: Su próximo 2× ya está en el producto.
+  lines:
+  - Su próximo
+  - <em>2×</em> ya está
+  - en el producto.
+  sub: 'Llevamos la gestión de producto de e-commerce y SaaS: encontramos el cuello de botella de ingresos que sus métricas no muestran, lo resolvemos con IA en semanas y trabajamos por hitos que usted puede verificar.'
+  cta: Solicitar auditoría gratis →
+  more: Qué mejoramos
+stats:
+- value: +103%
+  label: ventas online en retail
+- value: ×3
+  label: conversión a pedido
+- value: +58%
+  label: conversión trimestre a trimestre
+- value: 50+
+  label: auditorías de UX/CX y producto
+statsNote: Cómo se midieron estas cifras y cuáles son sus límites
+work:
+  tag: 01 · Cómo trabajamos
+  h2: Un equipo de producto <em>para su tarea.</em>
+  rows:
+  - n: A
+    page: product-management-outsourcing
+    h: Gestión de producto externalizada
+    p: 'Dirección de producto a tiempo parcial o un equipo de producto externo completo: roadmap, backlog, discovery, entrega y resultados, de principio a fin. Gestión de producto clásica, con gestión de producto de IA incluida.'
+  - n: B
+    page: ai-product-management
+    h: Gestión de productos de IA
+    p: 'Casos de uso, evaluación, controles de calidad y lanzamiento de funciones y productos de IA: de la idea a algo que la gente sigue usando.'
+  - n: C
+    page: product-team
+    h: Desarrollo de producto y equipo
+    p: 'Un líder de producto sénior y un equipo para su tarea: diseño, desarrollo web y móvil, QA, datos, DevOps, CTO. Por hora, tarea, hito o proyecto.'
+  - n: D
+    page: project-management
+    h: Gestión de proyectos
+    p: Entregas, proveedores, migraciones y lanzamientos según plan, presupuesto y fecha.
+fix:
+  tag: 02 · Qué mejoramos
+  h2: De la primera visita a la <em>recompra.</em>
+  rows:
+  - n: '01'
+    page: customer-acquisition
+    h: Adquisición de clientes
+    p: 'SEO, visibilidad en la búsqueda con IA (GEO / AEO), tráfico y embudo por canal: que lo encuentren en Google y lo nombre ChatGPT.'
+  - n: '02'
+    page: onboarding-activation
+    h: Onboarding y activación
+    p: Registro, primera compra, primer valor. Quitamos lo que frena a los usuarios nuevos antes de empezar.
+  - n: '03'
+    page: conversion-optimization
+    h: Optimización de la conversión
+    p: Catálogo, carrito y pago, rediseñados a partir de investigación de UX y probados con datos.
+  - n: '04'
+    page: customer-retention
+    h: Retención y recompra
+    p: Fidelización, mensajes según el ciclo de vida, reactivación de clientes que se fueron.
+  - n: '05'
+    page: product-audit
+    h: 'Auditoría de producto: funcional y no funcional'
+    p: 'Funcional: UX y usabilidad, el recorrido del cliente, dónde se pierden clientes e ingresos. No funcional: velocidad, respuesta del servidor, seguridad, arquitectura, acceso para buscadores y agentes de IA.'
+  - n: '06'
+    page: ai-agents
+    h: Agentes de IA y automatización
+    p: Agentes de chat y voz, automatización de procesos e IA en servidores propios, sobre la base de las mejoras anteriores.
+chips:
+- geo-aeo-optimization
+- results
+systems:
+  tag: 03 · Sistemas
+  h2: Cómo se mueve <em>realmente el dinero.</em>
+  cards:
+  - h: GEO / AEO
+    p: El cliente pregunta a una IA. Su marca pasa a ser la respuesta citada.
+    href: /geo-aeo-optimization
+    more: Optimización GEO / AEO →
+    alt: De la consulta a la IA y a la respuesta citada
+    labels:
+    - consulta
+    - IA
+    - citado
+  - h: Agente de voz
+    p: Entra una llamada perdida, sale una cita calificada. Varios idiomas, 24/7.
+    href: '#voice'
+    more: Cómo suena →
+    alt: De la llamada a la cita
+    labels:
+    - llamada
+    - cita
+  - h: Automatización con agentes
+    p: Tres colas manuales se convierten en un flujo que se completa solo.
+    href: /ai-agents
+    more: Automatizar un proceso →
+    alt: Tres colas en un flujo con un agente
+    labels:
+    - agente
+voice:
+  tag: 04 · IA conversacional
+  h2: Hable con el producto <em>que vende.</em>
+  sub: 'Un agente de voz y chat en su sitio: responde preguntas, califica clientes potenciales y agenda la llamada.'
+  cta: Escúchelo con su caso →
+  note: Conversación ilustrativa
+  chat:
+  - Hola, soy el asistente de anymetric. ¿Qué quiere mejorar?
+  - Perdemos llamadas después de las 6 de la tarde.
+  - Entonces las noches son su mejora más barata. Puedo responder, calificar y agendar. ¿Hacemos una auditoría de 10 minutos?
+  - Sí, el jueves.
+approach:
+  tag: 05 · Método
+  h2: Cómo <em>trabajamos.</em>
+  steps:
+  - h: Encontrar
+    p: La oportunidad de ingresos más rápida.
+  - h: Planificar
+    p: Un plan priorizado, no una presentación.
+  - h: Lanzar
+    p: Construir, probar, publicar. Rápido.
+  - h: Medir
+    p: Iterar y acumular mejoras.
+  - h: Repetir
+    p: Seguimos trabajando. Usted crece.
+audit:
+  tag: 06 · Auditoría gratis
+  h2: ¿Cuál de sus métricas es la más <em>subestimada?</em>
+  lead: Cuéntenos dónde está atascado o dónde sospecha que se esconde la mayor oportunidad. Un AI PM sénior le devuelve una auditoría directa y aplicable. Sin discurso de ventas.
+  steps:
+  - Envíe su desafío
+  - Reciba una auditoría personalizada en 48 horas
+  - Decida si encajamos, sin presión
+  fields:
+    name:
+      label: Nombre completo
+      placeholder: Su nombre
+    email:
+      label: Correo de trabajo
+      placeholder: nombre@empresa.com
+    company:
+      label: Empresa
+      placeholder: Su empresa
+    role:
+      label: Su rol
+      placeholder: CMO / CTO / Fundador
+    focus:
+      label: Área principal
+      placeholder: ''
+    challenge:
+      label: Su desafío y la métrica que quiere mejorar
+      placeholder: Por ejemplo, la conversión bajó desde que creció la búsqueda con IA. Perdemos visibilidad y necesitamos saber qué corregir primero.
+  button: Enviar y recibir la auditoría →
+  micro: Responde un AI PM sénior en 48 horas. Sin equipo de ventas. Sin seguimiento, salvo que usted lo pida.
+  options:
+  - Elija su prioridad...
+  - Ingresos y conversión
+  - Reducción de costos y automatización
+  - Desarrollo de productos de IA
+  - Experiencia del cliente y retención
+  - Visibilidad en IA (GEO / AEO)
+  - Datos y analítica
+playbook:
+  tag: 07 · Descarga gratuita
+  h2: El playbook de <em>crecimiento.</em>
+  lead: Los marcos, arquitecturas y estrategias que usamos para mover métricas de ingresos, desde la optimización GEO hasta los sistemas con agentes.
+  fields:
+    email:
+      label: Correo de trabajo
+      placeholder: nombre@empresa.com
+    company:
+      label: Empresa
+      placeholder: Su empresa
+  button: Obtener el playbook →
+  micro: PDF en inglés, 11 páginas. Sin cadena de correos, solo el contenido.
+faq:
+  tag: 08 · Preguntas
+  h2: Preguntas que merecen <em>respuestas reales.</em>
+  lead: Formuladas como las buscan quienes deciden y como las citan las IA.
+  items:
+  - q: ¿Qué es la gestión de producto externalizada?
+    a: 'Es la gestión de producto a cargo de un líder sénior o un equipo externo en lugar de una contratación fija. El alcance es el mismo: estrategia, roadmap, backlog, entrega y resultados. Obtiene experiencia sénior sin un salario permanente y puede ampliar o reducir la colaboración.'
+  - q: ¿En qué se diferencia de una agencia o de un director de producto fijo?
+    a: Una agencia suele entregar piezas, como diseños o código, y un director de producto fijo es un compromiso a largo plazo. Nosotros asumimos las decisiones y los resultados de producto en un alcance y un periodo definidos, junto con su equipo y sus proveedores.
+  - q: ¿Qué métrica conviene arreglar primero?
+    a: La que tiene la mayor fuga de ingresos. La auditoría gratuita revisa juntas la adquisición, el onboarding, la conversión y la retención, y devuelve sus tres mejores oportunidades, para que la elección se base en datos y no en opiniones.
+  - q: ¿Qué incluye la auditoría gratuita y cuánto tarda?
+    a: 'Envíe su desafío con el formulario y en 48 horas un product manager sénior de IA le devuelve un análisis personalizado: sus tres mejores oportunidades de ingresos, el camino más rápido al primer resultado y una estimación aproximada del alcance. Se entrega por escrito y, si quiere comentarlo, estamos disponibles.'
+  - q: ¿Cómo cobran?
+    a: De la forma que convenga a la tarea. Por hora, por hito, por proyecto o con una cuota mensual. En hitos y proyectos, la métrica y el resultado se acuerdan antes de empezar. Las tarifas son de Europa Central, con experiencia sénior. La auditoría gratuita le da un alcance claro antes de cualquier compromiso económico.
+  - q: ¿Cuánto dura un proyecto típico?
+    a: La auditoría y el backlog toman cerca de una semana. Una primera automatización en uso o una optimización GEO toma de dos a cuatro semanas. Un producto de IA completo (MLP) toma de cuatro a ocho semanas según el alcance, y la instalación en servidores propios suma una o dos semanas de infraestructura. Los plazos se acuerdan antes de empezar.
+  - q: ¿Qué es la optimización GEO y afecta a los ingresos?
+    a: GEO (optimización para motores generativos) ordena su contenido y sus señales de autoridad para que IA como ChatGPT, Perplexity y Gemini puedan citarlo. El informe State of AEO de HubSpot citó una conversión del 11,4% para visitas desde IA frente al 5,3% de la búsqueda orgánica en el e-commerce global. Es un solo informe y los resultados varían según el mercado. No prometemos citas ni posiciones.
+  - q: ¿Crean agentes de IA e instalan IA en nuestros servidores?
+    a: 'Sí. Creamos agentes de chat y voz y automatizamos procesos. La instalación en servidores propios es uno de nuestros servicios principales: modelos locales, orquestación propia y arquitectura en contenedores, para que sus datos se queden en su entorno.'
+start:
+  tag: 09 · Empezar
+  h2: ¿Qué métrica <em>movemos primero?</em>
+  lead: Envíenos su desafío. Identificamos sus 3 mejores oportunidades de ingresos y devolvemos un plan de acción priorizado en 48 horas. Sin compromiso.
+  button: Solicitar auditoría gratis →
