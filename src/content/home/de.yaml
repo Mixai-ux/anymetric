@@ -1,0 +1,208 @@
+title: 'Anymetric: Produktmanagement, Projekte und Wachstum'
+description: 'Produktmanagement für E-Commerce und SaaS: Kundengewinnung, Onboarding, Conversion, Kundenbindung, Audits und KI-Agenten. Flexible Abrechnung.'
+status: draft
+updated: '2026-12-22'
+orgDescription: 'Produktmanagement für E-Commerce und SaaS: Kundengewinnung, Onboarding, Conversion, Kundenbindung, Produkt-Audits und KI-Agenten.'
+hero:
+  eyebrow: Produkt · Projekte
+  eyebrowMore: ' · Design · Automatisierung'
+  h1: Ihr nächstes 2× steckt schon im Produkt.
+  lines:
+  - Ihr nächstes
+  - <em>2×</em> steckt schon
+  - im Produkt.
+  sub: 'Wir übernehmen Produktmanagement für E-Commerce und SaaS: Wir finden den Umsatzengpass, den Ihre Kennzahlen nicht zeigen, beheben ihn mit KI in wenigen Wochen und arbeiten nach überprüfbaren Meilensteinen.'
+  cta: Kostenloses Audit anfordern →
+  more: Was wir verbessern
+stats:
+- value: +103%
+  label: Online-Umsatz im Handel
+- value: ×3
+  label: Bestell-Conversion
+- value: +58%
+  label: Conversion zum Vorquartal
+- value: 50+
+  label: UX/CX- und Produkt-Audits
+statsNote: Wie diese Zahlen entstanden sind und wo ihre Grenzen liegen
+work:
+  tag: 01 · So arbeiten wir
+  h2: Ein Produktteam <em>für Ihre Aufgabe.</em>
+  rows:
+  - n: A
+    page: product-management-outsourcing
+    h: Externes Produktmanagement
+    p: 'Fractional Head of Product oder ein komplettes externes Produktteam: Roadmap, Backlog, Discovery, Umsetzung und Ergebnisse aus einer Hand. Klassisches Produktmanagement, KI-Produktmanagement inklusive.'
+  - n: B
+    page: ai-product-management
+    h: KI-Produktmanagement
+    p: 'Anwendungsfälle, Evaluierung, Qualitätsprüfungen und Rollout für KI-Funktionen und KI-Produkte: von der Idee bis zu etwas, das Menschen dauerhaft nutzen.'
+  - n: C
+    page: product-team
+    h: Produktentwicklung und Team
+    p: 'Erfahrene Produktleitung und ein Team für Ihre Aufgabe: Design, Web- und Mobile-Entwicklung, QA, Daten, DevOps, CTO. Nach Stunden, Aufgabe, Meilenstein oder Projekt.'
+  - n: D
+    page: project-management
+    h: Projektmanagement
+    p: Umsetzung, Dienstleister, Migrationen und Launches nach Plan, Budget und Termin.
+fix:
+  tag: 02 · Was wir verbessern
+  h2: Vom ersten Besuch bis zum <em>Wiederkauf.</em>
+  rows:
+  - n: '01'
+    page: customer-acquisition
+    h: Kundengewinnung
+    p: 'SEO, Sichtbarkeit in der KI-Suche (GEO / AEO), Traffic und Kanal-Funnel: bei Google gefunden und von ChatGPT genannt werden.'
+  - n: '02'
+    page: onboarding-activation
+    h: Onboarding und Aktivierung
+    p: Registrierung, erster Kauf, erster Nutzen. Wir entfernen, was neue Nutzer vor dem Start aufhält.
+  - n: '03'
+    page: conversion-optimization
+    h: Conversion-Optimierung
+    p: Katalog, Warenkorb und Checkout, auf Basis von UX-Research überarbeitet und mit Daten getestet.
+  - n: '04'
+    page: customer-retention
+    h: Kundenbindung und Wiederkauf
+    p: Loyalität, Lifecycle-Kommunikation, Reaktivierung abgewanderter Kunden.
+  - n: '05'
+    page: product-audit
+    h: 'Produkt-Audit: funktional und nicht-funktional'
+    p: 'Funktional: UX und Usability, die Customer Journey, wo Kunden und Umsatz verloren gehen. Nicht-funktional: Geschwindigkeit, Serverantwort, Sicherheit, Architektur, Lesbarkeit für Suchmaschinen und KI-Agenten.'
+  - n: '06'
+    page: ai-agents
+    h: KI-Agenten und Automatisierung
+    p: Chat- und Sprachagenten, Workflow-Automatisierung und On-Premise-KI, aufbauend auf den Verbesserungen oben.
+chips:
+- geo-aeo-optimization
+- on-premise-ai
+- white-label
+- results
+systems:
+  tag: 03 · Systeme
+  h2: Wie sich Umsatz <em>wirklich bewegt.</em>
+  cards:
+  - h: GEO / AEO
+    p: Ein Kunde fragt eine KI. Ihre Marke wird zur zitierten Antwort.
+    href: /geo-aeo-optimization
+    more: GEO- und AEO-Optimierung →
+    alt: Von der Anfrage über die KI zur zitierten Antwort
+    labels:
+    - Frage
+    - KI
+    - zitiert
+  - h: Sprachagent
+    p: Verpasster Anruf rein, qualifizierte Buchung raus. Mehrsprachig, rund um die Uhr.
+    href: '#voice'
+    more: So klingt es →
+    alt: Vom Anruf zur Buchung
+    labels:
+    - Anruf
+    - gebucht
+  - h: Agentische Automatisierung
+    p: Drei manuelle Warteschlangen werden zu einem Workflow, der sich selbst abschließt.
+    href: /ai-agents
+    more: Workflow automatisieren →
+    alt: Drei Warteschlangen in einen Agenten-Workflow
+    labels:
+    - Agent
+voice:
+  tag: 04 · Conversational AI
+  h2: Sprechen Sie mit dem Produkt, <em>das verkauft.</em>
+  sub: 'Ein Sprach- und Chat-Agent auf Ihrer Website: beantwortet Fragen, qualifiziert Leads, bucht den Termin.'
+  cta: An Ihrem Anwendungsfall hören →
+  note: Beispielhafter Dialog
+  chat:
+  - Hallo, hier ist der Assistent von anymetric. Was möchten Sie verbessern?
+  - Nach 18 Uhr verlieren wir Anrufe.
+  - Dann sind die Abende Ihr günstigster Gewinn. Ich kann antworten, qualifizieren und buchen. Möchten Sie ein 10-Minuten-Audit?
+  - Ja, am Donnerstag.
+approach:
+  tag: 05 · Vorgehen
+  h2: So <em>arbeiten wir.</em>
+  steps:
+  - h: Finden
+    p: Die schnellste Umsatzchance.
+  - h: Planen
+    p: Ein priorisierter Plan, keine Präsentation.
+  - h: Umsetzen
+    p: Bauen, testen, ausliefern. Schnell.
+  - h: Messen
+    p: Verbessern und den Effekt aufbauen.
+  - h: Wiederholen
+    p: Wir arbeiten weiter. Sie wachsen.
+audit:
+  tag: 06 · Kostenloses Audit
+  h2: Welche Ihrer Kennzahlen wird am meisten <em>unterschätzt?</em>
+  lead: Sagen Sie uns, wo Sie feststecken oder wo Sie die größte ungenutzte Chance vermuten. Ein Senior AI PM meldet sich mit einem direkten, umsetzbaren Audit. Ohne Verkaufspräsentation.
+  steps:
+  - Herausforderung einreichen
+  - Persönliches Audit innerhalb von 48 Stunden erhalten
+  - Ohne Druck entscheiden, ob wir zueinander passen
+  fields:
+    name:
+      label: Vor- und Nachname
+      placeholder: Ihr Name
+    email:
+      label: Geschäftliche E-Mail
+      placeholder: name@firma.de
+    company:
+      label: Unternehmen
+      placeholder: Ihr Unternehmen
+    role:
+      label: Ihre Rolle
+      placeholder: CMO / CTO / Gründer
+    focus:
+      label: Schwerpunkt
+      placeholder: ''
+    challenge:
+      label: Ihre Herausforderung und die Kennzahl, die Sie verbessern möchten
+      placeholder: Zum Beispiel ist unsere Conversion-Rate gesunken, seit die KI-Suche wächst. Wir verlieren Sichtbarkeit und wollen wissen, was zuerst zu tun ist.
+  button: Kostenloses Audit anfragen →
+  micro: Antwort von einem Senior AI PM innerhalb von 48 Stunden. Kein Vertriebsteam. Kein Nachfassen, wenn Sie es nicht wünschen.
+  options:
+  - Priorität wählen...
+  - Umsatzwachstum und Conversion
+  - Kostensenkung und Automatisierung
+  - KI-Produktentwicklung
+  - Kundenerlebnis und Kundenbindung
+  - Sichtbarkeit in KI (GEO / AEO)
+  - Daten und Analytics
+playbook:
+  tag: 07 · Kostenloser Download
+  h2: Das Product Growth <em>Playbook.</em>
+  lead: Die Frameworks, Architekturen und Strategien, mit denen wir an Umsatzkennzahlen arbeiten, von GEO-Optimierung bis zu agentischen Systemen.
+  fields:
+    email:
+      label: Geschäftliche E-Mail
+      placeholder: name@firma.de
+    company:
+      label: Unternehmen
+      placeholder: Ihr Unternehmen
+  button: Playbook anfordern →
+  micro: Kommt per E-Mail. Keine E-Mail-Serie, nur der Inhalt.
+faq:
+  tag: 08 · FAQ
+  h2: Fragen, die <em>echte Antworten</em> verdienen.
+  lead: So formuliert, wie Entscheider suchen und wie KI-Systeme zitieren.
+  items:
+  - q: Was ist externes Produktmanagement?
+    a: Produktmanagement durch einen externen Senior Product Lead oder ein Team statt einer Festanstellung. Der Umfang ist derselbe, also Strategie, Roadmap, Backlog, Umsetzung und Ergebnisse. Sie erhalten Seniorität ohne dauerhaftes Gehalt und können den Umfang anpassen.
+  - q: Was unterscheidet das von einer Agentur oder einem fest angestellten Head of Product?
+    a: Eine Agentur liefert meist Ergebnisse wie Designs oder Code, und ein fest angestellter Head of Product ist eine langfristige Bindung. Wir übernehmen Produktentscheidungen und Ergebnisse für einen definierten Umfang und Zeitraum und arbeiten mit Ihrem Team und Ihren Dienstleistern.
+  - q: Welche Kennzahl sollten wir zuerst verbessern?
+    a: Die mit dem größten Umsatzverlust. Das kostenlose Audit betrachtet Kundengewinnung, Onboarding, Conversion und Kundenbindung zusammen und nennt Ihre drei größten Chancen, damit die Wahl auf Daten statt auf Meinungen beruht.
+  - q: Was enthält das kostenlose Audit und wie lange dauert es?
+    a: Sie reichen Ihre Herausforderung über das Formular ein, und innerhalb von 48 Stunden erhalten Sie von einem Senior AI Product Manager eine persönliche Analyse mit Ihren drei größten Umsatzchancen, dem schnellsten Weg zu einem ersten Ergebnis und einer groben Aufwandsschätzung. Das Audit kommt schriftlich, und wenn Sie es besprechen möchten, sind wir da.
+  - q: Wie rechnen Sie ab?
+    a: So, wie es zur Aufgabe passt. Nach Stunden, pro Meilenstein, pro Projekt oder als monatlicher Retainer. Bei Meilensteinen und Projekten werden Kennzahl und Ergebnis vor Beginn vereinbart. Das kostenlose Audit gibt Ihnen einen klaren Umfang, bevor Sie sich finanziell binden.
+  - q: Wie lange dauert ein typisches Projekt?
+    a: Audit und Backlog dauern etwa eine Woche. Eine erste produktive Automatisierung oder GEO-Optimierung dauert zwei bis vier Wochen. Ein vollständiges KI-Produkt (MLP) dauert je nach Umfang vier bis acht Wochen, und On-Premise-Installationen benötigen ein bis zwei Wochen zusätzlich für die Infrastruktur. Alle Zeitpläne werden vor Beginn vereinbart.
+  - q: Was ist GEO-Optimierung und wirkt sie sich auf den Umsatz aus?
+    a: GEO (Generative Engine Optimization) strukturiert Ihre Inhalte und Vertrauenssignale so, dass KI-Systeme wie ChatGPT, Perplexity und Gemini Sie zitieren können. Der State-of-AEO-Bericht von HubSpot nennt eine Conversion-Rate von 11,4 % für KI-Verweise gegenüber 5,3 % für organische Suche im globalen E-Commerce. Das ist ein einzelner Bericht, und die Ergebnisse unterscheiden sich je nach Markt. Wir versprechen keine Zitate oder Rankings.
+  - q: Entwickeln Sie KI-Agenten und betreiben Sie KI auf unseren eigenen Servern?
+    a: Ja. Wir bauen Chat- und Sprachagenten sowie Workflow-Automatisierung, und On-Premise-Installation gehört zu unseren Kernleistungen, mit lokalen Modellen, selbst gehosteter Orchestrierung und containerisierter Architektur. So bleiben Ihre Daten in Ihrer Umgebung.
+start:
+  tag: 09 · Start
+  h2: Welche Kennzahl sollen wir <em>zuerst bewegen?</em>
+  lead: Senden Sie uns Ihre Herausforderung. Wir ermitteln Ihre drei größten Umsatzchancen und senden innerhalb von 48 Stunden einen priorisierten Aktionsplan. Unverbindlich.
+  button: Kostenloses Audit anfordern →

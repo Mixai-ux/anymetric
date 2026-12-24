@@ -1,0 +1,7 @@
+---
+import Home from '../../components/Home.astro';
+import { LOCALES } from '../../lib/locales.mjs';
+import { homePages } from '../../lib/routes';
+export const getStaticPaths = () => homePages.filter((l) => LOCALES[l].prefix).map((lang) => ({ params: { home: LOCALES[lang].prefix.slice(1) }, props: { lang } }));
+---
+<Home lang={Astro.props.lang} />

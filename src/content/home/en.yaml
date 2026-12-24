@@ -1,0 +1,212 @@
+title: 'Anymetric: Product Management, Projects and Growth'
+description: 'Product management for e-commerce and SaaS: acquisition, onboarding, conversion, retention, audits and AI agents. By hour, milestone or project.'
+updated: '2026-12-22'
+orgDescription: 'Product management for e-commerce and SaaS: customer acquisition, onboarding, conversion, retention, product audits and AI agents.'
+hero:
+  eyebrow: Product · Projects
+  eyebrowMore: ' · Design · Automation'
+  h1: Your next 2× is already in the product.
+  lines:
+  - Your next
+  - <em>2×</em> is already
+  - in the product.
+  sub: 'We run product management for e-commerce and SaaS: find the revenue bottleneck your metrics miss, fix it with AI in weeks, and work to milestones you can verify.'
+  cta: Get the free audit →
+  more: See what we fix
+stats:
+- value: +103%
+  label: online retail sales
+- value: ×3
+  label: order conversion
+- value: +58%
+  label: conversion QoQ
+- value: 50+
+  label: UX/CX and product audits
+statsNote: How these figures were measured, and their limits
+work:
+  tag: 01 · How we work
+  h2: A product team <em>for your task.</em>
+  rows:
+  - n: A
+    page: product-management-outsourcing
+    h: Product management outsourcing
+    p: 'Fractional head of product or a full outsourced product team: roadmap, backlog, discovery, delivery and results, owned end to end. Classic product management, with AI product management inside it.'
+  - n: B
+    page: ai-product-management
+    h: AI product management
+    p: 'Use cases, evaluation, quality gates and rollout for AI features and products: from idea to something people keep using.'
+  - n: C
+    page: product-team
+    h: Product development and team
+    p: 'A senior product lead and a team for your task: design, web and mobile development, QA, data, DevOps, CTO. By the hour, task, milestone or project.'
+  - n: D
+    page: project-management
+    h: Project management
+    p: Delivery, vendors, migrations and launches run to plan, budget and date.
+fix:
+  tag: 02 · What we fix
+  h2: From first visit to <em>repeat purchase.</em>
+  rows:
+  - n: '01'
+    page: customer-acquisition
+    h: Customer acquisition
+    p: 'SEO, AI-search visibility (GEO / AEO), traffic and channel funnel: be found on Google and named by ChatGPT.'
+  - n: '02'
+    page: onboarding-activation
+    h: Customer onboarding and activation
+    p: Signup, first purchase, first value. Remove what stops new users before they start.
+  - n: '03'
+    page: conversion-optimization
+    h: Conversion rate optimization
+    p: Catalog, cart and checkout, rebuilt on UX research and tested with data.
+  - n: '04'
+    page: customer-retention
+    h: Customer retention and repeat purchase
+    p: Loyalty, lifecycle messaging, reactivation of customers who left.
+  - n: '05'
+    page: product-audit
+    h: 'Product audit: functional and non-functional'
+    p: 'Functional: UX and usability, the customer journey, where customers and revenue drop off. Non-functional: speed, server response, security, architecture, crawlability by search engines and AI agents.'
+  - n: '06'
+    page: ai-agents
+    h: AI agents and automation
+    p: Chat and voice agents, workflow automation and on-premise AI, built on the fixes above.
+chips:
+- ux-audit
+- customer-journey-audit
+- performance-audit
+- seo-audit
+- geo-aeo-optimization
+- on-premise-ai
+- white-label
+- results
+- playbook
+systems:
+  tag: 03 · Systems
+  h2: How the money <em>actually moves.</em>
+  cards:
+  - h: GEO / AEO
+    p: Customer asks an AI engine. Your brand becomes the cited answer.
+    href: /geo-aeo-optimization
+    more: GEO / AEO optimization →
+    alt: Query to AI to cited answer
+    labels:
+    - query
+    - AI
+    - cited
+  - h: Voice agent
+    p: Missed call in, qualified booking out. Multilingual, 24/7.
+    href: '#voice'
+    more: How it sounds →
+    alt: Call to booked
+    labels:
+    - call
+    - booked
+  - h: Agentic automation
+    p: Three manual queues collapse into one workflow that finishes itself.
+    href: /ai-agents
+    more: Automate a workflow →
+    alt: Three queues into one agent workflow
+    labels:
+    - agent
+voice:
+  tag: 04 · Conversational AI
+  h2: Talk to the product <em>that sells.</em>
+  sub: 'A voice and chat agent on your site: answers questions, qualifies leads, books the call.'
+  cta: Hear it on your use case →
+  note: Illustrative conversation
+  chat:
+  - Hi, this is the anymetric assistant. What would you like to move?
+  - We lose calls after 6pm.
+  - Then evenings are your cheapest win. I can answer, qualify and book. Want a 10-minute audit?
+  - Yes, Thursday.
+approach:
+  tag: 05 · Approach
+  h2: How we <em>work.</em>
+  steps:
+  - h: Find
+    p: The fastest revenue opportunity.
+  - h: Plan
+    p: A prioritised plan, not a slide deck.
+  - h: Ship
+    p: Build, test, ship. Fast.
+  - h: Measure
+    p: Iterate and compound.
+  - h: Repeat
+    p: We keep working. You grow.
+audit:
+  tag: 06 · Free audit
+  h2: Which of your metrics is the most <em>underestimated?</em>
+  lead: Tell us where you're stuck, or where you suspect the biggest untapped opportunity hides. A senior AI PM comes back with a direct, actionable audit. No pitch.
+  steps:
+  - Submit your challenge
+  - Receive a personalised audit within 48h
+  - Decide if we're the right fit, no pressure
+  fields:
+    name:
+      label: Full name
+      placeholder: Your name
+    email:
+      label: Work email
+      placeholder: you@company.com
+    company:
+      label: Company
+      placeholder: Your company
+    role:
+      label: Your role
+      placeholder: CMO / CTO / Founder
+    focus:
+      label: Primary focus area
+      placeholder: ''
+    challenge:
+      label: Your challenge & the metric you want to move
+      placeholder: E.g. Our conversion rate dropped since AI search grew. We're losing inbound visibility and need to understand what to fix first.
+  button: Submit for free audit →
+  micro: Answered by a senior AI PM within 48h. No sales team. No follow-up unless you want one.
+  options:
+  - Select your priority...
+  - Revenue growth & conversion
+  - Cost reduction & automation
+  - AI product development
+  - Customer experience & retention
+  - AI visibility (GEO / AEO)
+  - Data & analytics intelligence
+playbook:
+  tag: 07 · Free download
+  h2: The Product Growth <em>Playbook.</em>
+  lead: The frameworks, architectures and strategies we use to move revenue metrics, from GEO optimisation to agentic systems.
+  fields:
+    email:
+      label: Work email
+      placeholder: your@company.com
+    company:
+      label: Company
+      placeholder: Your company
+  button: Get the playbook →
+  micro: Sent by email. No drip sequence. Just the content.
+faq:
+  tag: 08 · FAQ
+  h2: Questions that deserve <em>real answers.</em>
+  lead: Phrased the way decision-makers search, and the way AI engines cite.
+  items:
+  - q: What is outsourced product management?
+    a: 'It is product management delivered by an external senior product lead or team instead of a full-time hire. The scope is the same: strategy, roadmap, backlog, delivery and results. You get seniority without a permanent salary and can scale up or down.'
+  - q: How is it different from an agency or a full-time head of product?
+    a: An agency usually delivers outputs such as designs or code, and a full-time head of product is a long-term commitment. We take ownership of product decisions and results for a defined scope and period, working with your existing team and vendors.
+  - q: Which metric should we fix first?
+    a: The one with the biggest revenue leak. The free audit looks at acquisition, onboarding, conversion and retention together and returns your top three opportunities, so the choice rests on data rather than opinion.
+  - q: What does a free audit include and how long does it take?
+    a: 'Submit your challenge through the form, and within 48 hours a senior AI product manager returns a personalised analysis: your top three revenue opportunities, the fastest path to a first result and a rough scope estimate. It is delivered asynchronously, and if you want to discuss it further, we are available.'
+  - q: How do you charge?
+    a: In the way that suits the task. By the hour, by milestone, per project or as a monthly retainer. For milestones and projects, the metric and the result are agreed before work starts. Rates are Central European, at senior expertise. The free audit gives you a clear scope before any financial commitment.
+  - q: How long does a typical project take?
+    a: Audit and backlog take about one week. A first deployed automation or GEO optimisation takes two to four weeks. A full AI product (MLP) takes four to eight weeks depending on scope, and on-premise deployments add one to two weeks for infrastructure. All timelines are agreed before work begins.
+  - q: What is GEO optimization and does it affect revenue?
+    a: GEO (generative engine optimization) structures your content and authority signals so AI engines such as ChatGPT, Perplexity and Gemini can cite you. HubSpot's State of AEO report cited an 11.4% conversion rate for AI referrals against 5.3% for organic search in global e-commerce. It is one report, and results vary by market. We make no promise of citations or rankings.
+  - q: Do you build AI agents and deploy AI on our own servers?
+    a: 'Yes. We build chat and voice agents and workflow automation, and on-premise deployment is one of our core service types: local models, self-hosted orchestration and containerised architecture, so your data stays in your environment.'
+start:
+  tag: 09 · Start
+  h2: Which metric should we <em>move first?</em>
+  lead: Send us your challenge. We map your top 3 revenue opportunities and return a prioritised action plan within 48 hours. No obligation.
+  button: Get the free audit →

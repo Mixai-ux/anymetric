@@ -1,0 +1,12 @@
+
+# Russian site lives on the GitHub Pages mirror (main host is blocked in Russia). Old /ru/ copy redirects there.
+/ru https://ru.anymetric.ai/ 301
+/ru/ https://ru.anymetric.ai/ 301
+/ru/index.html https://ru.anymetric.ai/ 301
+/ru/* https://ru.anymetric.ai/:splat 301
+
+# Old/planned slugs consolidated into the new service pages
+/ai-strategy-audit /product-audit 301
+/voice-ai-agent /ai-agents 301
+/agentic-automation /ai-agents 301
+/ai-product-build /ai-product-management 301

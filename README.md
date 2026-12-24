@@ -1,8 +1,30 @@
 # anymetric.ai
 
-Static site for [anymetric.ai](https://anymetric.ai), hosted on Cloudflare Pages (auto-deploy on push to main). Russian mirror: separate repo `anymetric-ru`, GitHub Pages, ru.anymetric.ai.
+Astro, static output. One repository builds two sites from the same content:
 
-- No build step. Shared styles in `site.css`, shared scripts: `lang-detect.js`, `consent.js` (Clarity loads only after consent).
-- Forms post to web3forms; leads arrive by email.
-- `_headers` (security headers and cache rules), `_redirects`, `functions/_middleware.js` (country cookie, HTML only).
-- Service pages are generated from templates kept outside this repo. Edit with care, or regenerate.
+| Site | Command | Output | Hosting |
+|---|---|---|---|
+| anymetric.ai (EN, DE, PT-BR, AR) | `npm run build` | `dist` | Cloudflare Pages |
+| ru.anymetric.ai (RU) | `npm run build:ru` | `dist-ru` | GitHub Pages, repo `anymetric-ru` |
+
+Cloudflare Pages settings: build command `npm run build`, output directory `dist`. Node version comes from `.node-version`.
+
+## Where things are
+
+- `src/content/pages/<lang>/<page>.md`: service page text, SEO fields, FAQ. File name = URL.
+- `src/content/home/<lang>.yaml`: homepage. `src/content/ui/<lang>.yaml`: menu, buttons, forms, footer.
+- `src/content/legal/<lang>/`: privacy, terms, cookies.
+- `src/lib/locales.mjs`: languages and hosts. `src/lib/site.ts`: menu order.
+
+Generated on build, never edited by hand: canonical, hreflang, JSON-LD, sitemap.xml, robots.txt, llms.txt, Markdown copies (`/product-audit.md`).
+
+## Everyday tasks
+
+- **Edit a text:** change the `.md` file, set `updated`, commit.
+- **Translate a page:** copy the EN file to the language folder with the same name, translate, set `status: draft`, run `npm run i18n -- sync <lang>/<page>`.
+- **Publish a translation:** after a native speaker has checked it, remove `status: draft`. The page then enters hreflang, sitemap and llms.txt by itself.
+- **Languages in the menu:** a language appears once its homepage is published, or earlier with `menu: true` in `locales.mjs`. Drafts open by direct link for the reviewer.
+- **See outdated translations:** `npm run i18n`.
+- **Add a language:** one line in `locales.mjs`, one line in `SUGGEST` in `src/scripts/site.js`, then `ui`, `home` and at least one page. CSS uses logical properties (`padding-inline-start`, `inset-inline-end`), so right-to-left works from `dir: 'rtl'`.
+
+`npm run build` stops if a link is dead, FAQ markup differs from the text, a client brand or a guarantee appears, or hreflang is not reciprocal.

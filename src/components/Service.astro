@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import Form from './Form.astro';
+import { LOCALES } from '../lib/locales.mjs';
+import { sections } from '../lib/body';
+import { href, isFallback, label, ui, url } from '../lib/site';
+const { lang, slug, entry } = Astro.props;
+const d = entry.data;
+const t = ui(lang);
+const play = d.form === 'playbook';
+const f = play ? t.playbook : t.form;
+const anchor = play ? 'get' : 'audit';
+const page = url(lang, slug);
+const crumb = d.crumb ?? d.nav;
+const trail = [{ name: t.home, item: url(lang, '') }, ...(d.parent ? [{ name: label(lang, d.parent), item: url(lang, d.parent) }] : []), { name: crumb }];
+const org = { '@id': new URL(page).origin + '/#org' };
+const schema = [
+  { '@type': 'BreadcrumbList', itemListElement: trail.map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })) },
+  { '@type': 'FAQPage', inLanguage: LOCALES[lang].code, mainEntity: d.faq.map((x: any) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) },
+  ...(d.service ? [{ '@type': 'Service', name: d.service.name, serviceType: d.service.type, description: d.description, url: page, provider: org }] : []),
+];
+---
+<Base lang={lang} slug={slug} title={`${d.title} | Anymetric`} description={d.description} noindex={d.status === 'draft'} schema={schema} markdown dock={play ? undefined : '#audit'}>
+<header class="ph"><div class="wrap">
+  <ol class="crumbs" aria-label={t.aria.crumbs}><li><a href={href(lang, '/')}>{t.home}</a></li>{d.parent && <li><a href={href(lang, '/' + d.parent)}>{label(lang, d.parent)}</a></li>}<li aria-current="page">{crumb}</li></ol>
+  <h1>{d.h1}</h1>
+  <p class="sub">{d.sub}</p>
+  <div class="cta"><a class="btn" href={`#${anchor}`} data-event={play ? undefined : 'CTA Click — Free Audit'}>{play ? f.cta : t.page.cta}</a><a class="btn ghost" href={href(lang, '/#services')}>{t.page.all}</a></div>
+  {d.stats.length > 0 && <div class={`stats n${d.stats.length}`}>{d.stats.map((s: any) => <div class="stat reveal"><b>{s.value}</b><span>{s.label}</span></div>)}</div>}
+</div></header>
+{sections(entry.body, lang).map((s) => <section class="pg"><div class="wrap"><h2 class="reveal" set:html={s.h2} /><div class="body reveal" set:html={s.html} /></div></section>)}
+<section class="pg pg-faq"><div class="wrap"><h2 class="reveal">{t.page.faq}</h2><div class="body reveal">{d.faq.map((x: any, i: number) => <details class="faq" open={i === 0}><summary>{x.q}</summary><div class="faq-a">{x.a}</div></details>)}<p class="updated">{t.page.updated} <time datetime={d.updated}>{new Date(d.updated).toLocaleDateString(LOCALES[lang].code + (lang === 'ar' ? '-u-nu-latn' : lang === 'en' ? '-GB' : ''), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></p></div></div></section>
+<section class="rel"><div class="wrap">
+  <span class="mono idx">{t.page.relatedTag}</span>
+  <h2 style="font-size:clamp(26px,5vw,40px);margin-top:10px">{t.page.related}</h2>
+  <div class={`rel-grid r${d.related.length}`}>{d.related.map((r: any) => <a class="rel-card" href={href(lang, '/' + r.page)} hreflang={isFallback(lang, r.page) ? 'en' : undefined}><b>{r.label ?? label(lang, r.page)}</b><span>{r.note}</span></a>)}</div>
+</div></section>
+<section class="big-cta pg-cta" id={anchor}><div class="wrap two">
+  <div class="reveal"><span class="mono idx">{f.tag}</span><h2 set:html={f.h2} /><p class="lead">{f.lead}</p></div>
+  {play ? <Form lang={lang} name="playbook-download" subject="Playbook download" copy={f} id="p" event="Playbook Download" single />
+        : <Form lang={lang} name="audit-intake" subject={`Service page: /${slug}`} copy={f} id="a" wide={['company', 'challenge']} event="Audit Form Submit" />}
+</div></section>
+</Base>
