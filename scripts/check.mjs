@@ -51,6 +51,10 @@ for (const [c, d] of canon) for (const l of d.querySelectorAll('link[hreflang]')
   const o = canon.get(l); if (!o) errors.push(`${c}: hreflang to missing or noindex ${l}`);
   else if (!o.querySelectorAll('link[hreflang]').some((x) => x.getAttribute('href') === c)) errors.push(`${c}: hreflang not reciprocal with ${l}`);
 }
+// Every article must exist in every language.
+const A = 'src/content/articles', langs = readdirSync('src/content/ui').map((f) => f.slice(0, 2));
+const slugs = new Set(langs.flatMap((l) => (existsSync(join(A, l)) ? readdirSync(join(A, l)) : [])));
+for (const l of langs) for (const s of slugs) if (!existsSync(join(A, l, s))) errors.push(`article ${s} is missing in ${l}`);
 const locs = [...readFileSync(join(dir, 'sitemap.xml'), 'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 for (const l of locs) if (!canon.has(l)) errors.push('sitemap has non-indexable ' + l);
 for (const c of canon.keys()) if (!locs.includes(c) && !/\/(privacy|terms|cookies)$/.test(c)) errors.push('missing in sitemap ' + c);

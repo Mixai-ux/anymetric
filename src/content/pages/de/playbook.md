@@ -6,8 +6,8 @@ h1: 'Das Product Growth Playbook'
 sub: 'Wie Sie die Kennzahl finden, die Sie Geld kostet, das Problem beheben und die Wirkung belegen. Kostenlos, mit Quellen und einer Checkliste zum Ausdrucken.'
 form: playbook
 status: draft
-source: 'daac1aabfd'
-updated: '2026-12-24'
+source: '4b30f33578'
+updated: '2026-12-25'
 faq:
 - q: 'Wie erhalte ich das Playbook?'
   a: 'Geben Sie unten Ihre geschäftliche E-Mail ein. Das PDF steht direkt nach dem Absenden zum Download bereit.'
@@ -41,7 +41,7 @@ related:
 
 ## Ein Gedanke daraus
 
-Stellen Sie eine Frage zu Ihrer Hauptkennzahl: Können neue Nutzer sie allein erhöhen, ohne je wiederzukommen? Wenn ja, misst sie Ausgaben und keinen Nutzen. Beobachten Sie stattdessen Kunden, die zurückkamen.
+Stellen Sie eine Frage zu Ihrer Hauptkennzahl: Können neue Nutzer sie allein erhöhen, ohne je wiederzukommen? Wenn ja, misst sie Ausgaben und keinen Nutzen. Beobachten Sie stattdessen Kunden, die zurückkamen. [Das Beispiel Uber in Zahlen](/insights/growth-metric-hides-losses).
 
 ## Für wen es ist
 

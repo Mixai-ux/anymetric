@@ -6,8 +6,8 @@ h1: 'Le playbook de croissance produit'
 sub: 'Comment trouver l’indicateur qui vous coûte de l’argent, le corriger et prouver que la correction a marché. Gratuit, avec les sources et une liste de contrôle à imprimer.'
 form: playbook
 status: draft
-source: 'daac1aabfd'
-updated: '2026-12-24'
+source: '4b30f33578'
+updated: '2026-12-25'
 faq:
 - q: 'Comment recevoir le playbook ?'
   a: 'Indiquez ci-dessous votre e-mail professionnel. Le PDF est disponible dès l’envoi du formulaire.'
@@ -41,7 +41,7 @@ related:
 
 ## Une idée du document
 
-Posez une question sur votre indicateur principal : les nouveaux utilisateurs peuvent-ils le faire monter seuls, sans jamais revenir ? Si oui, il mesure une dépense et non une valeur. Suivez plutôt les clients qui sont revenus.
+Posez une question sur votre indicateur principal : les nouveaux utilisateurs peuvent-ils le faire monter seuls, sans jamais revenir ? Si oui, il mesure une dépense et non une valeur. Suivez plutôt les clients qui sont revenus. [L’exemple d’Uber en chiffres](/insights/growth-metric-hides-losses).
 
 ## Pour qui
 

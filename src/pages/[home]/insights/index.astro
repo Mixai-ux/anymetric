@@ -1,0 +1,7 @@
+---
+import Insights from '../../../components/Insights.astro';
+import { LOCALES } from '../../../lib/locales.mjs';
+import { insightLangs } from '../../../lib/routes';
+export const getStaticPaths = () => insightLangs.filter((l) => LOCALES[l].prefix).map((lang) => ({ params: { home: LOCALES[lang].prefix.slice(1) }, props: { lang } }));
+---
+<Insights lang={Astro.props.lang} />

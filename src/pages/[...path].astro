@@ -1,8 +1,9 @@
 ---
+import Article from '../components/Article.astro';
 import Service from '../components/Service.astro';
 import Simple from '../components/Simple.astro';
 import { routes } from '../lib/routes';
 export const getStaticPaths = () => routes as any;
 const { kind, ...props } = Astro.props as any;
 ---
-{kind === 'service' ? <Service {...props} /> : <Simple {...props} />}
+{kind === 'article' ? <Article {...props} /> : kind === 'service' ? <Service {...props} /> : <Simple {...props} />}

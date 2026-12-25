@@ -10,7 +10,7 @@ const layers = [['#12b5c2', '-2'], ['#e8390e', '2'], ['#111110', '0']];
 const top = [['product-audit', label(lang, 'product-audit')], ['geo-aeo-optimization', t.geo], ['results', t.results]].filter(([s]) => page(lang, s));
 const here = (s: string) => (s === slug ? 'page' : undefined);
 const arrow = LOCALES[lang].dir === 'rtl' ? '←' : '→';
-const groups = [['work', NAV.work], ['fix', NAV.fix], ['audit', NAV.audit], ['more', [NAV.ai[0], NAV.ai[1], 'white-label', 'results', 'playbook']]] as [string, string[]][];
+const groups = [['work', NAV.work], ['fix', NAV.fix], ['audit', NAV.audit], ['more', [NAV.ai[0], NAV.ai[1], 'white-label', 'results', 'playbook', 'insights/']]] as [string, string[]][];
 ---
 <nav class="nav" aria-label={t.aria.main}><div class="wrap">
   <a class="brand" href={h('/')} aria-label={t.aria.brand}><svg viewBox="0 0 30 28" fill="none" aria-hidden="true"><g stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">{layers.map(([c, x]) => <g stroke={c} opacity={x === '0' ? undefined : '.75'} stroke-width={x === '0' ? '2.4' : undefined} transform={`translate(${x},0)`}><path d={A}/><path d={B}/></g>)}</g></svg>anymetric</a>

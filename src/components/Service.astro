@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Form from './Form.astro';
 import { LOCALES } from '../lib/locales.mjs';
 import { sections } from '../lib/body';
-import { href, isFallback, label, ui, url } from '../lib/site';
+import { fmtDate, href, isFallback, label, ui, url } from '../lib/site';
 const { lang, slug, entry } = Astro.props;
 const d = entry.data;
 const t = ui(lang);
@@ -29,7 +29,7 @@ const schema = [
   {d.stats.length > 0 && <div class={`stats n${d.stats.length}`}>{d.stats.map((s: any) => <div class="stat reveal"><b>{s.value}</b><span>{s.label}</span></div>)}</div>}
 </div></header>
 {sections(entry.body, lang).map((s) => <section class="pg"><div class="wrap"><h2 class="reveal" set:html={s.h2} /><div class="body reveal" set:html={s.html} /></div></section>)}
-<section class="pg pg-faq"><div class="wrap"><h2 class="reveal">{t.page.faq}</h2><div class="body reveal">{d.faq.map((x: any, i: number) => <details class="faq" open={i === 0}><summary>{x.q}</summary><div class="faq-a">{x.a}</div></details>)}<p class="updated">{t.page.updated} <time datetime={d.updated}>{new Date(d.updated).toLocaleDateString(LOCALES[lang].code + (lang === 'ar' ? '-u-nu-latn' : lang === 'en' ? '-GB' : ''), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></p></div></div></section>
+<section class="pg pg-faq"><div class="wrap"><h2 class="reveal">{t.page.faq}</h2><div class="body reveal">{d.faq.map((x: any, i: number) => <details class="faq" open={i === 0}><summary>{x.q}</summary><div class="faq-a">{x.a}</div></details>)}<p class="updated">{t.page.updated} <time datetime={d.updated}>{fmtDate(lang, d.updated)}</time></p></div></div></section>
 <section class="rel"><div class="wrap">
   <span class="mono idx">{t.page.relatedTag}</span>
   <h2 style="font-size:clamp(26px,5vw,40px);margin-top:10px">{t.page.related}</h2>

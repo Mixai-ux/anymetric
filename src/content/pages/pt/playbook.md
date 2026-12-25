@@ -6,8 +6,8 @@ h1: 'O playbook de crescimento de produto'
 sub: 'Como encontrar a métrica que custa dinheiro, corrigi-la e provar que a correção funcionou. Gratuito, com fontes e um checklist para imprimir.'
 form: playbook
 status: draft
-source: 'daac1aabfd'
-updated: '2026-12-24'
+source: '4b30f33578'
+updated: '2026-12-25'
 faq:
 - q: 'Como recebo o playbook?'
   a: 'Informe abaixo seu e-mail profissional. O PDF fica disponível logo após o envio do formulário.'
@@ -41,7 +41,7 @@ related:
 
 ## Uma ideia do documento
 
-Faça uma pergunta sobre a sua métrica principal: usuários novos conseguem aumentá-la sozinhos, sem nunca voltar? Se sim, ela mede gasto e não valor. Acompanhe os clientes que voltaram.
+Faça uma pergunta sobre a sua métrica principal: usuários novos conseguem aumentá-la sozinhos, sem nunca voltar? Se sim, ela mede gasto e não valor. Acompanhe os clientes que voltaram. [O exemplo da Uber em números](/insights/growth-metric-hides-losses).
 
 ## Para quem é
 

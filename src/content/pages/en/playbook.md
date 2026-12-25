@@ -5,7 +5,7 @@ nav: Product Growth Playbook
 h1: The Product Growth Playbook
 sub: How to find the metric that is costing you money, fix it and prove the fix worked. Free, with sources and a checklist to print.
 form: playbook
-updated: '2026-12-24'
+updated: '2026-12-25'
 faq:
 - q: How do I get the playbook?
   a: Enter your work email below. The PDF is ready to download right after you send the form.
@@ -39,7 +39,7 @@ related:
 
 ## One idea from it
 
-Ask one question about your main metric: can new users alone push it up without ever returning? If yes, it measures spending, not value. Track customers who came back instead.
+Ask one question about your main metric: can new users alone push it up without ever returning? If yes, it measures spending, not value. Track customers who came back instead. [The Uber example with figures](/insights/growth-metric-hides-losses).
 
 ## Who it is for
 

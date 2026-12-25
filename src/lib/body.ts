@@ -5,6 +5,10 @@ import { href } from './site';
 export function sections(md: string, lang: string) {
   const m = new Marked({ renderer: {
     link({ href: h, tokens }) { return `<a href="${href(lang, h)}">${this.parser.parseInline(tokens)}</a>`; },
+    table({ header, rows }) {
+      const row = (cells: any[], tag: string) => `<tr>${cells.map((c, i) => { const t = i || tag === 'th' ? tag : 'th'; return `<${t}${t === 'th' ? ` scope="${tag === 'th' ? 'col' : 'row'}"` : ''}>${this.parser.parseInline(c.tokens)}</${t}>`; }).join('')}</tr>`;
+      return `<table><thead>${row(header, 'th')}</thead><tbody>${rows.map((x) => row(x, 'td')).join('')}</tbody></table>`;
+    },
     list(l) {
       const items = l.items.map((i) => ({ i, t: ((i.tokens[0] as any)?.tokens ?? []) as any[] }));
       if (l.ordered) return `<ol class="how">${items.map(({ t }) => {
