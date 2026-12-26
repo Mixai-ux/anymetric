@@ -41,4 +41,23 @@ const home = defineCollection({
   schema: z.looseObject({ title: z.string().max(65), description: z.string().max(160), updated: date, status }),
 });
 
-export const collections = { pages, legal, ui, home };
+// Insights: every article exists in every language (scripts/check.mjs). Strings of the section itself are in insights/<lang>.yaml.
+const articles = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/articles' }),
+  schema: z.strictObject({
+    title: z.string().max(56),
+    description: z.string().min(50).max(160),
+    h1: z.string(),
+    sub: z.string(),
+    published: date,
+    updated: date,
+    status,
+    related: z.array(z.strictObject({ page: z.string(), note: z.string() })),
+  }),
+});
+const insights = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/insights' }),
+  schema: z.strictObject({ nav: z.string(), title: z.string().max(56), description: z.string().min(50).max(160), h1: z.string(), sub: z.string(), published: z.string(), related: z.string(), status }),
+});
+
+export const collections = { articles, insights, pages, legal, ui, home };

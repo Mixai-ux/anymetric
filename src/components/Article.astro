@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Form from './Form.astro';
+import { LOCALES } from '../lib/locales.mjs';
+import { sections } from '../lib/body';
+import { fmtDate, href, insights, label, ui, url } from '../lib/site';
+const { lang, slug, entry } = Astro.props;
+const d = entry.data;
+const t = ui(lang);
+const s = insights.find((i) => i.id === lang)!.data;
+const list = href(lang, '/insights/');
+const link = url(lang, slug);
+const org = { '@id': LOCALES[lang].site + '/#org' };
+const trail = [{ name: t.home, item: url(lang, '') }, { name: s.nav, item: url(lang, 'insights/') }, { name: d.h1 }];
+const schema = [
+  { '@type': 'BreadcrumbList', itemListElement: trail.map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })) },
+  { '@type': 'Article', headline: d.h1, description: d.description, inLanguage: LOCALES[lang].code, url: link, mainEntityOfPage: link, image: LOCALES[lang].site + '/og-image-v3.png',
+    datePublished: d.published, dateModified: d.updated, author: org, publisher: org },
+];
+---
+<Base lang={lang} slug={slug} title={`${d.title} | Anymetric`} description={d.description} noindex={d.status === 'draft'} schema={schema} markdown article={d}>
+<article>
+<header class="ph"><div class="wrap">
+  <ol class="crumbs" aria-label={t.aria.crumbs}><li><a href={href(lang, '/')}>{t.home}</a></li><li><a href={list}>{s.nav}</a></li></ol>
+  <h1>{d.h1}</h1>
+  <p class="sub">{d.sub}</p>
+  <p class="byline">{s.published} <time datetime={d.published}>{fmtDate(lang, d.published)}</time>{d.updated !== d.published && <>. {t.page.updated} <time datetime={d.updated}>{fmtDate(lang, d.updated)}</time></>}</p>
+</div></header>
+{sections(entry.body, lang).map((x) => <section class="pg"><div class="wrap"><h2 set:html={x.h2} /><div class="body" set:html={x.html} /></div></section>)}
+</article>
+<section class="rel"><div class="wrap">
+  <h2 style="font-size:clamp(26px,5vw,40px)">{s.related}</h2>
+  <div class={`rel-grid r${d.related.length}`}>{d.related.map((r: any) => <a class="rel-card" href={href(lang, '/' + r.page)}><b>{label(lang, r.page)}</b><span>{r.note}</span></a>)}</div>
+</div></section>
+<section class="big-cta pg-cta" id="audit"><div class="wrap two">
+  <div><span class="mono idx">{t.form.tag}</span><h2 set:html={t.form.h2} /><p class="lead">{t.form.lead}</p></div>
+  <Form lang={lang} name="audit-intake" subject={`Insight: /${slug}`} copy={t.form} id="a" wide={['company', 'challenge']} event="Audit Form Submit" />
+</div></section>
+</Base>

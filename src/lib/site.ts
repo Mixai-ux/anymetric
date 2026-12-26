@@ -4,12 +4,17 @@ import { LOCALES, LANGS, target } from './locales.mjs';
 export const pages = await getCollection('pages');
 export const homes = await getCollection('home');
 export const uis = await getCollection('ui');
+export const articles = await getCollection('articles');
+export const insights = await getCollection('insights');
 export const legals = await getCollection('legal');
 export const LEGAL = ['privacy', 'terms', 'cookies'];
 
 const has = new Map<string, any>();
 for (const p of pages) has.set(p.id, p);
 for (const p of legals) has.set(p.id, { data: { status: 'published' } });
+for (const a of articles) has.set(a.id.replace('/', '/insights/'), a);
+// The list page appears once the language has a published article.
+for (const i of insights) if (articles.some((a) => a.id.startsWith(i.id + '/') && a.data.status === 'published')) has.set(`${i.id}/insights/`, i);
 for (const h of homes) has.set(`${h.id}/`, h);
 
 export const ui = (lang: string) => uis.find((u) => u.id === lang)!.data as any;
@@ -41,7 +46,9 @@ export const NAV = {
   fix: ['customer-acquisition', 'onboarding-activation', 'conversion-optimization', 'customer-retention', 'ai-agents'],
   ai: ['geo-aeo-optimization', 'on-premise-ai'],
   audit: ['product-audit', 'ux-audit', 'customer-journey-audit', 'performance-audit', 'seo-audit'],
-  company: ['results', 'white-label', 'playbook'],
+  company: ['results', 'white-label', 'playbook', 'insights/'],
 };
+/** Date in the reader's language. */
+export const fmtDate = (lang: string, d: string) => new Date(d).toLocaleDateString(LOCALES[lang].code + (lang === 'ar' ? '-u-nu-latn' : lang === 'en' ? '-GB' : ''), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 /** Menus list only pages that exist in this language. */
 export const own = (lang: string, slugs: string[]) => slugs.filter((s) => has.has(`${lang}/${s}`));

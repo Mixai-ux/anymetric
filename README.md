@@ -32,3 +32,8 @@ Generated on build, never edited by hand: canonical, hreflang, JSON-LD, sitemap.
 ## Playbook
 
 Text: `playbook/<lang>.md` for all seven languages, sources in `playbook/sources.txt`. After an edit run `python3 scripts/playbook.py` (needs Playwright with Chromium) and commit the PDFs in `public/files`. The form gives the file right after submit; each language gets its own PDF.
+
+## Insights
+Articles, no byline: `src/content/articles/<lang>/<slug>.md` → `/insights/<slug>`. Strings of the list page: `src/content/insights/<lang>.yaml`.
+The list at `/insights/`, menus, sitemap, llms.txt and Markdown copies update by themselves. Same slug in all languages = hreflang set. The build fails when an article is missing in any language.
+Every outside figure needs a link in the last section of the article. `status: draft` keeps an article noindex and out of the lists.

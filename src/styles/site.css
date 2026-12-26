@@ -388,3 +388,21 @@ html[lang=ar] :is(.mono,.fl,.links a,.mega summary,.mega .fh,.foot-col .fh,.draw
 [dir=rtl] .stat b{direction:ltr;text-align:right}
 html[lang=ar] h1 em{direction:ltr;unicode-bidi:isolate}
 [dir=rtl] .how li::before,[dir=rtl] .step b,[dir=rtl] .idx{font-variant-numeric:tabular-nums}
+
+/* ---- insights ---- */
+.byline{margin-top:26px;color:var(--ink-2);font-size:15px;padding-bottom:40px}
+.body table{width:100%;border-collapse:collapse;border-top:1px solid var(--ink);margin:4px 0 22px;font-size:15px;line-height:1.35}
+.body :is(th,td){text-align:start;vertical-align:top;padding-block:12px;padding-inline:0 10px;border-bottom:1px solid var(--line);font-weight:400}
+.body thead th{color:var(--ink-2);font-size:14px}
+.body tbody td{font-variant-numeric:tabular-nums}
+.body table+p{margin-top:0}
+.body .list+p{margin-top:18px}
+.posts{padding:40px 0 84px}
+.post{display:grid;gap:10px;padding:26px 0;border-top:1px solid var(--ink)}
+.post:last-child{border-bottom:1px solid var(--line)}
+.post time{color:var(--ink-2)}
+.post h2{font-size:clamp(24px,4vw,36px);line-height:1.1;letter-spacing:-.03em;transition:color .25s}
+.post:hover h2{color:var(--red-d)}
+.post p{color:var(--ink-2);margin-top:10px;max-width:680px}
+@media(max-width:480px){.body table{font-size:14px}.body :is(th,td){padding-inline-end:8px}}
+@media(min-width:900px){.post{grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:56px}}

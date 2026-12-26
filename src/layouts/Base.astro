@@ -5,8 +5,8 @@ import Footer from '../components/Footer.astro';
 import { LOCALES } from '../lib/locales.mjs';
 import { alternates, homes, ui, url } from '../lib/site';
 
-interface Props { dock?: string; lang: string; slug: string; title: string; description: string; noindex?: boolean; schema?: object[]; markdown?: boolean }
-const { lang, slug, title, description, noindex = false, schema = [], markdown = false, dock } = Astro.props;
+interface Props { dock?: string; lang: string; slug: string; title: string; description: string; noindex?: boolean; schema?: object[]; markdown?: boolean; article?: { published: string; updated: string } }
+const { lang, slug, title, description, noindex = false, schema = [], markdown = false, dock, article } = Astro.props;
 const loc = LOCALES[lang];
 const t = ui(lang);
 const canonical = url(lang, slug);
@@ -42,7 +42,9 @@ const fonts = lang === 'ru' ? [it('cyrillic-800'), it('cyrillic-400')] : lang ==
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta property="og:type" content="website">
+<meta property="og:type" content={article ? 'article' : 'website'}>
+{article && <meta property="article:published_time" content={article.published}>}
+{article && <meta property="article:modified_time" content={article.updated}>}
 <meta property="og:url" content={canonical}>
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>

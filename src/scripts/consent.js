@@ -4,6 +4,8 @@
     en: ['We use cookies for session recordings (Microsoft Clarity) only if you agree. Basic visit statistics (Plausible) use no cookies.', 'Accept', 'Decline', 'Cookie settings'],
     de: ['Wir verwenden Cookies für Sitzungsaufzeichnungen (Microsoft Clarity) nur mit Ihrer Zustimmung. Einfache Besuchsstatistiken (Plausible) kommen ohne Cookies aus.', 'Akzeptieren', 'Ablehnen', 'Cookie-Einstellungen'],
     pt: ['Usamos cookies para gravar sessões (Microsoft Clarity) apenas se você concordar. As estatísticas básicas de visitas (Plausible) não usam cookies.', 'Aceitar', 'Recusar', 'Configurações de cookies'],
+    es: ['Usamos cookies para grabar sesiones (Microsoft Clarity) solo si usted acepta. Las estadísticas básicas de visitas (Plausible) no usan cookies.', 'Aceptar', 'Rechazar', 'Configuración de cookies'],
+    fr: ['Nous utilisons des cookies pour enregistrer les sessions (Microsoft Clarity) uniquement avec votre accord. Les statistiques de visite de base (Plausible) n’utilisent pas de cookies.', 'Accepter', 'Refuser', 'Paramètres des cookies'],
     ar: ['نستخدم ملفات تعريف الارتباط لتسجيل الجلسات (Microsoft Clarity) فقط إذا وافقت. إحصاءات الزيارات الأساسية (Plausible) لا تستخدم ملفات تعريف الارتباط.', 'قبول', 'رفض', 'إعدادات ملفات تعريف الارتباط'],
     ru: ['Cookie для записи сессий (Microsoft Clarity) используются только с вашего согласия. Базовая статистика посещений (Plausible) работает без cookie.', 'Принять', 'Отклонить', 'Настройки cookie']
   };

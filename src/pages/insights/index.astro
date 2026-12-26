@@ -1,0 +1,5 @@
+---
+import Insights from '../../components/Insights.astro';
+import { target } from '../../lib/locales.mjs';
+---
+<Insights lang={target.id === 'ru' ? 'ru' : 'en'} />
