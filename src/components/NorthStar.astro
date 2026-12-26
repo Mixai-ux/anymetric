@@ -1,0 +1,23 @@
+---
+import { BASE, SLIDERS, STARS, run, table } from '../lib/north-star.js';
+import T from '../lib/north-star.json';
+const { lang } = Astro.props;
+const t = (T as any)[lang], loc = lang === 'ar' ? 'en' : lang === 'pt' ? 'pt-BR' : lang;
+const R = Object.fromEntries(STARS.map((k) => [k, run(k, BASE, 10)]));
+const html = table(R, 10, t, loc);
+---
+<div class="ns" id="ns" data-t={JSON.stringify(t)} data-loc={loc}>
+  <div class="ns-ui">
+    <div class="ns-segs">
+      <fieldset><legend>{t.window}</legend><div class="ns-seg">{[.1, .3, 1].map((v, i) => <label><input type="radio" name="ns-w" value={v} checked={i === 0} /><span>{t.windows[i]}</span></label>)}</div></fieldset>
+      <fieldset><legend>{t.horizon}</legend><div class="ns-seg">{[5, 7, 10].map((v) => <label><input type="radio" name="ns-h" value={v} checked={v === 10} /><span>{v}</span></label>)}</div></fieldset>
+    </div>
+    <p class="ns-cap">{t.chart}</p>
+    <div class="ns-plot"><svg role="img" aria-label={t.chart}></svg><div class="ns-tip" hidden></div></div>
+    <ul class="ns-key">{STARS.map((k) => <li><i class={`ns-${k}`}></i>{t.names[k]}</li>)}</ul>
+    <div class="ns-ctl">{SLIDERS.map(([k, min, max, step]: any) => <div><label for={`ns-${k}`}><span>{t.sliders[k]}</span><output for={`ns-${k}`}></output></label><input type="range" id={`ns-${k}`} min={min} max={max} step={step} value={(BASE as any)[k]} /></div>)}</div>
+    <button type="button" class="ns-reset">{t.reset}</button>
+  </div>
+  <div class="ns-table" set:html={html}></div>
+</div>
+<script>import '../scripts/north-star.js';</script>

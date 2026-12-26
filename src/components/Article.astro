@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Form from './Form.astro';
+import NorthStar from './NorthStar.astro';
 import { LOCALES } from '../lib/locales.mjs';
 import { sections } from '../lib/body';
 import { fmtDate, href, insights, label, ui, url } from '../lib/site';
@@ -26,7 +27,7 @@ const schema = [
   <p class="sub">{d.sub}</p>
   <p class="byline">{s.published} <time datetime={d.published}>{fmtDate(lang, d.published)}</time>{d.updated !== d.published && <>. {t.page.updated} <time datetime={d.updated}>{fmtDate(lang, d.updated)}</time></>}</p>
 </div></header>
-{sections(entry.body, lang).map((x) => <section class="pg"><div class="wrap"><h2 set:html={x.h2} /><div class="body" set:html={x.html} /></div></section>)}
+{sections(entry.body, lang).map((x) => <section class="pg"><div class="wrap"><h2 set:html={x.h2} /><div class="body">{x.html.split('<!-- north-star-model -->').map((h, i) => <>{i > 0 && <NorthStar lang={lang} />}<Fragment set:html={h} /></>)}</div></div></section>)}
 </article>
 <section class="rel"><div class="wrap">
   <h2 style="font-size:clamp(26px,5vw,40px)">{s.related}</h2>
