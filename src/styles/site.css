@@ -405,4 +405,5 @@ html[lang=ar] h1 em{direction:ltr;unicode-bidi:isolate}
 .post:hover h2{color:var(--red-d)}
 .post p{color:var(--ink-2);margin-top:10px;max-width:680px}
 @media(max-width:480px){.body table{font-size:14px}.body :is(th,td){padding-inline-end:8px}}
+@media(max-width:360px){.body table{font-size:12.5px;hyphens:auto;overflow-wrap:anywhere}.body :is(th,td){padding-inline-end:5px}}
 @media(min-width:900px){.post{grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:56px}}
