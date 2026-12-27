@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Form from './Form.astro';
-import { LOCALES } from '../lib/locales.mjs';
+import { LOCALES, ORG } from '../lib/locales.mjs';
 import { sections } from '../lib/body';
 import { fmtDate, href, isFallback, label, ui, url } from '../lib/site';
 const { lang, slug, entry } = Astro.props;
@@ -13,7 +13,7 @@ const anchor = play ? 'get' : 'audit';
 const page = url(lang, slug);
 const crumb = d.crumb ?? d.nav;
 const trail = [{ name: t.home, item: url(lang, '') }, ...(d.parent ? [{ name: label(lang, d.parent), item: url(lang, d.parent) }] : []), { name: crumb }];
-const org = { '@id': new URL(page).origin + '/#org' };
+const org = { '@id': ORG };
 const schema = [
   { '@type': 'BreadcrumbList', itemListElement: trail.map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })) },
   { '@type': 'FAQPage', inLanguage: LOCALES[lang].code, mainEntity: d.faq.map((x: any) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) },

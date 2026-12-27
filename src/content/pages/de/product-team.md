@@ -7,7 +7,6 @@ sub: Eine erfahrene Produktleitung entscheidet, was gebaut wird, für wen und we
 service:
   name: Produktentwicklung und Team nach Bedarf
   type: Produktentwicklung und IT-Beratung
-status: draft
 source: 'ff4287f34a'
 updated: '2026-12-24'
 faq:

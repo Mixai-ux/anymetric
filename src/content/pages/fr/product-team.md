@@ -7,7 +7,6 @@ sub: Un responsable produit senior décide quoi construire, pour qui et quel ind
 service:
   name: Développement produit et équipe sur mesure
   type: Développement produit et conseil informatique
-status: draft
 source: 'ff4287f34a'
 updated: '2026-12-24'
 faq:

@@ -14,7 +14,6 @@ stats:
   label: Bestell-Conversion
 - value: +103%
   label: Online-Umsatz im Handel
-status: draft
 source: '9f0af285d7'
 updated: '2026-12-24'
 faq:

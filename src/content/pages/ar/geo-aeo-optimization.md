@@ -9,7 +9,6 @@ service:
   type: تحسين GEO وAEO
 stats:
 - {value: 50+, label: عملية تدقيق لتجربة المستخدم والمنتج}
-status: draft
 source: '42941023cc'
 updated: '2026-12-22'
 faq:

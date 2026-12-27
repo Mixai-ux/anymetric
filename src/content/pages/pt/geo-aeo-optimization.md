@@ -9,7 +9,6 @@ service:
   type: Otimização GEO e AEO
 stats:
 - {value: 50+, label: auditorias de UX/CX e produto}
-status: draft
 source: '42941023cc'
 updated: '2026-12-22'
 faq:

@@ -7,7 +7,6 @@ sub: Wir sind das stille F&E- und Produktteam hinter Ihrer Agentur. Kunde und Er
 service:
   name: White-Label-Partner für KI und Produkt
   type: White Label für Agenturen
-status: draft
 source: 'c9f002e9d7'
 updated: '2026-12-22'
 faq:

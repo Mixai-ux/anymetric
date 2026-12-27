@@ -9,7 +9,6 @@ service:
   type: إدارة منتجات الذكاء الاصطناعي
 stats:
 - {value: 50+, label: عملية تدقيق لتجربة المستخدم والمنتج}
-status: draft
 source: '5759708bfc'
 updated: '2026-12-22'
 faq:

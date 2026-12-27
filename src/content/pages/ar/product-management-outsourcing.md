@@ -11,7 +11,6 @@ stats:
 - {value: +58%, label: معدل التحويل مقارنة بالربع السابق}
 - {value: ×3, label: معدل تحويل الطلبات}
 - {value: +103%, label: المبيعات عبر الإنترنت في التجزئة}
-status: draft
 source: '9f0af285d7'
 updated: '2026-12-22'
 faq:

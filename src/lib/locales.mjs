@@ -21,5 +21,7 @@ const TARGETS = {
 
 const id = process.env.TARGET === 'ru' ? 'ru' : 'main';
 export const target = { id, ...TARGETS[id] };
+/** One company, one entity: both hosts point to the same @id in JSON-LD. */
+export const ORG = MAIN + '/#org';
 export const LANGS = Object.keys(LOCALES);
 export const buildLangs = LANGS.filter((l) => LOCALES[l].target === id);

@@ -16,7 +16,6 @@ stats:
   label: vendas online no varejo
 - value: 50+
   label: auditorias de UX/CX e produto
-status: draft
 source: '69117e2b99'
 updated: '2026-12-24'
 faq:

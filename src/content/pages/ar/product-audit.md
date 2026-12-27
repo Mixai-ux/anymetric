@@ -9,7 +9,6 @@ service:
   type: تدقيق المنتج
 stats:
 - {value: 50+, label: عملية تدقيق لتجربة المستخدم والمنتج}
-status: draft
 source: 'd94de0e2b3'
 updated: '2026-12-22'
 faq:
