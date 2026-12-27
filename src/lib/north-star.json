@@ -1,0 +1,226 @@
+{
+ "en": {
+  "window": "How soon the team sees the result",
+  "windows": [
+   "A week",
+   "A quarter",
+   "A year"
+  ],
+  "horizon": "Years",
+  "chart": "Total profit after marketing and fixed costs, $ billion",
+  "names": {
+   "pyramid": "Pyramid",
+   "net": "Equation",
+   "gross": "All trips",
+   "repeat": "Repeat trips only"
+  },
+  "sliders": {
+   "cac": "Cost of the first new customer",
+   "keep": "Yearly retention without spending",
+   "care": "Cost of retention per customer",
+   "spend": "Marketing cap per trip"
+  },
+  "reset": "Reset",
+  "year": "Year {n}",
+  "rows": {
+   "sum": "Profit over {n} years, $ billion",
+   "profit": "Profit that year, $ billion",
+   "trips": "Trips, billion",
+   "end": "Customers, million",
+   "keep": "Yearly retention",
+   "cost": "Marketing per trip"
+  }
+ },
+ "ru": {
+  "window": "Через сколько команда видит результат",
+  "windows": [
+   "Неделя",
+   "Квартал",
+   "Год"
+  ],
+  "horizon": "Лет",
+  "chart": "Накопленная прибыль после маркетинга и постоянных затрат, млрд $",
+  "names": {
+   "pyramid": "Пирамида",
+   "net": "Уравнение",
+   "gross": "Все поездки",
+   "repeat": "Только повторные"
+  },
+  "sliders": {
+   "cac": "Цена первого нового клиента",
+   "keep": "Удержание за год без вложений",
+   "care": "Цена удержания на клиента",
+   "spend": "Потолок маркетинга на поездку"
+  },
+  "reset": "Вернуть исходные",
+  "year": "Год {n}",
+  "rows": {
+   "sum": "Прибыль за {n} лет, млрд $",
+   "profit": "Прибыль за этот год, млрд $",
+   "trips": "Поездки, млрд",
+   "end": "Клиенты, млн",
+   "keep": "Удержание за год",
+   "cost": "Маркетинг на поездку"
+  }
+ },
+ "de": {
+  "window": "Wann das Team das Ergebnis sieht",
+  "windows": [
+   "Woche",
+   "Quartal",
+   "Jahr"
+  ],
+  "horizon": "Jahre",
+  "chart": "Gesamtgewinn nach Marketing und Fixkosten, Mrd. $",
+  "names": {
+   "pyramid": "Pyramide",
+   "net": "Gleichung",
+   "gross": "Alle Fahrten",
+   "repeat": "Nur Wiederholung"
+  },
+  "sliders": {
+   "cac": "Kosten des ersten Neukunden",
+   "keep": "Kundenbindung pro Jahr ohne Ausgaben",
+   "care": "Kosten der Bindung pro Kunde",
+   "spend": "Marketing-Obergrenze pro Fahrt"
+  },
+  "reset": "Zurücksetzen",
+  "year": "Jahr {n}",
+  "rows": {
+   "sum": "Gewinn über {n} Jahre, Mrd. $",
+   "profit": "Gewinn in diesem Jahr, Mrd. $",
+   "trips": "Fahrten, Mrd.",
+   "end": "Kunden, Mio.",
+   "keep": "Kundenbindung pro Jahr",
+   "cost": "Marketing pro Fahrt"
+  }
+ },
+ "es": {
+  "window": "Cuándo ve el equipo el resultado",
+  "windows": [
+   "Semana",
+   "Trimestre",
+   "Año"
+  ],
+  "horizon": "Años",
+  "chart": "Ganancia total después de marketing y costos fijos, miles de millones de USD",
+  "names": {
+   "pyramid": "Pirámide",
+   "net": "Ecuación",
+   "gross": "Todos los viajes",
+   "repeat": "Solo repetidos"
+  },
+  "sliders": {
+   "cac": "Costo del primer cliente nuevo",
+   "keep": "Retención anual sin gastar",
+   "care": "Costo de retención por cliente",
+   "spend": "Tope de marketing por viaje"
+  },
+  "reset": "Restablecer",
+  "year": "Año {n}",
+  "rows": {
+   "sum": "Ganancia en {n} años, miles de M USD",
+   "profit": "Ganancia de ese año, miles de M USD",
+   "trips": "Viajes, miles de M",
+   "end": "Clientes, M",
+   "keep": "Retención anual",
+   "cost": "Marketing por viaje"
+  }
+ },
+ "fr": {
+  "window": "Quand l’équipe voit le résultat",
+  "windows": [
+   "Semaine",
+   "Trimestre",
+   "Année"
+  ],
+  "horizon": "Années",
+  "chart": "Bénéfice total après marketing et coûts fixes, Md $",
+  "names": {
+   "pyramid": "Pyramide",
+   "net": "Équation",
+   "gross": "Tous les trajets",
+   "repeat": "Trajets répétés"
+  },
+  "sliders": {
+   "cac": "Coût du premier nouveau client",
+   "keep": "Fidélisation annuelle sans dépense",
+   "care": "Coût de fidélisation par client",
+   "spend": "Plafond marketing par trajet"
+  },
+  "reset": "Réinitialiser",
+  "year": "Année {n}",
+  "rows": {
+   "sum": "Bénéfice sur {n} ans, Md $",
+   "profit": "Bénéfice de l’année, Md $",
+   "trips": "Trajets, Md",
+   "end": "Clients, M",
+   "keep": "Fidélisation annuelle",
+   "cost": "Marketing par trajet"
+  }
+ },
+ "pt": {
+  "window": "Quando a equipe vê o resultado",
+  "windows": [
+   "Semana",
+   "Trimestre",
+   "Ano"
+  ],
+  "horizon": "Anos",
+  "chart": "Lucro total depois de marketing e custos fixos, US$ bi",
+  "names": {
+   "pyramid": "Pirâmide",
+   "net": "Equação",
+   "gross": "Todas as viagens",
+   "repeat": "Só repetidas"
+  },
+  "sliders": {
+   "cac": "Custo do primeiro cliente novo",
+   "keep": "Retenção anual sem gastar",
+   "care": "Custo de retenção por cliente",
+   "spend": "Teto de marketing por viagem"
+  },
+  "reset": "Restaurar",
+  "year": "Ano {n}",
+  "rows": {
+   "sum": "Lucro em {n} anos, US$ bi",
+   "profit": "Lucro nesse ano, US$ bi",
+   "trips": "Viagens, bi",
+   "end": "Clientes, mi",
+   "keep": "Retenção anual",
+   "cost": "Marketing por viagem"
+  }
+ },
+ "ar": {
+  "window": "متى يرى الفريق النتيجة",
+  "windows": [
+   "أسبوع",
+   "ربع سنة",
+   "سنة"
+  ],
+  "horizon": "السنوات",
+  "chart": "إجمالي الربح بعد التسويق والتكاليف الثابتة، مليار دولار",
+  "names": {
+   "pyramid": "الهرم",
+   "net": "المعادلة",
+   "gross": "كل الرحلات",
+   "repeat": "المتكررة فقط"
+  },
+  "sliders": {
+   "cac": "كلفة أول عميل جديد",
+   "keep": "الاحتفاظ السنوي من دون إنفاق",
+   "care": "كلفة الاحتفاظ لكل عميل",
+   "spend": "سقف التسويق لكل رحلة"
+  },
+  "reset": "إعادة الضبط",
+  "year": "السنة {n}",
+  "rows": {
+   "sum": "الربح خلال {n} سنوات، مليار دولار",
+   "profit": "ربح تلك السنة، مليار دولار",
+   "trips": "الرحلات، مليار",
+   "end": "العملاء، مليون",
+   "keep": "الاحتفاظ السنوي",
+   "cost": "التسويق لكل رحلة"
+  }
+ }
+}

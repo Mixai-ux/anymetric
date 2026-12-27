@@ -1,8 +1,8 @@
 ---
-title: 'Votre indicateur monte, l’entreprise perd de l’argent'
-description: 'En 2019, les trajets Uber ont augmenté de 32 % et le budget marketing de 47 %. Ce que ce chiffre cache et comment Uber a progressé.'
-h1: 'Votre indicateur principal peut monter pendant que l’entreprise perd de l’argent'
-sub: 'En 2019, les trajets Uber ont augmenté de 32 %. Les dépenses de ventes et de marketing ont augmenté de 47 %. Les deux chiffres sont vrais, mais un seul fait bonne figure dans un tableau de bord. En 2025, la même entreprise était devenue un bon exemple de correction.'
+title: 'Une entreprise, quatre indicateurs North Star'
+description: 'Un calculateur : la même entreprise pilotée dix ans avec quatre North Star. Ce qu’un indicateur simple cache et quelles limites lui donner.'
+h1: 'Une entreprise, quatre North Star, quatre résultats différents'
+sub: 'Le marché, les prix et le plafond de budget ne changent pas. Seul change l’indicateur pour lequel on félicite l’équipe. Dans notre modèle, le résultat sur dix ans va d’un bénéfice de 10,9 milliards de dollars à une perte de 20,8 milliards.'
 published: '2026-12-25'
 updated: '2026-12-26'
 related:
@@ -14,41 +14,51 @@ related:
   note: 'Pour une liste classée de ce qui vous coûte de l’argent.'
 ---
 
-## Ce que le nombre de trajets ne montrait pas
+## Essayez vous-même
 
-| | 2018 | 2019 | Évolution |
+Voici une place de marché de trajets inventée. Chaque année, l’équipe dépense son budget marketing pour faire monter le plus possible sa propre North Star. Déplacez les curseurs et regardez ce que gagne l’entreprise.
+
+<!-- north-star-model -->
+
+Toutes les données d’entrée sont nos hypothèses et ne décrivent aucune entreprise réelle. Un trajet rapporte 1,10 $ avant marketing, les coûts fixes sont de 2,5 Md $ par an et un client régulier fait 58 trajets par an. Le modèle laisse de côté les chauffeurs, les concurrents et les changements de prix.
+
+## Ce que chaque indicateur fait à l’équipe
+
+| North Star | Ce que fait l’équipe | Point faible |
+| --- | --- | --- |
+| Tous les trajets | Achète de nouveaux clients, car ils se voient tout de suite | La fidélisation prend du retard |
+| Trajets répétés | S’occupe des clients actuels | Personne n’en cherche de nouveaux, la base fond |
+| Équation : bénéfice de l’année plus trois ans des clients qui restent | Équilibre les deux | Difficile à expliquer, facile à tordre avec une prévision |
+| Pyramide : trajets plus limites | Grandit dans les limites | Grandit plus lentement |
+
+Dans le modèle, la pyramide a trois limites :
+
+- La fidélisation annuelle reste à 75 % ou plus.
+- Un nouveau client est rentabilisé en un an.
+- Le marketing ne coûte pas plus de 0,50 $ par trajet.
+
+Une vraie place de marché en demande une quatrième, pour le côté de l’offre : combien de chauffeurs, de vendeurs ou d’hôtes s’en vont.
+
+## Aucun indicateur ne gagne à chaque fois
+
+Nous avons testé 2 000 jeux d’hypothèses aléatoires sur dix ans. Quand l’équipe voit le résultat en une semaine, l’équation rapporte plus que le simple nombre de trajets dans 68 % des cas, et la pyramide dans 54 %. Quand elle attend un an, le simple nombre de trajets gagne plus souvent.
+
+Un indicateur simple n’est donc pas mauvais en soi. Le risque vient d’une période de suivi courte et d’un coût que personne ne voit. Les trajets répétés seuls n’ont fait mieux que dans 4 % des cas.
+
+## Une vraie entreprise : ce que montrent les rapports d’Uber
+
+Les trajets par semaine sont souvent cités comme la North Star d’Uber, même si ses rapports ne le confirment pas. Ils montrent en revanche comment le coût de la croissance a changé.
+
+| | 2019 | 2021 | 2025 |
 | --- | --- | --- | --- |
-| Trajets | 5,2 Md | 6,9 Md | +32 % |
-| Clients actifs par mois, 4e trimestre | 91 M | 111 M | +22 % |
-| Ventes et marketing | 3,2 Md $ | 4,6 Md $ | +47 % |
-| Dont remises, promotions, fidélité et remboursements | 1,4 Md $ | 2,5 Md $ | +1,1 Md $ |
-| Perte opérationnelle | 3,0 Md $ | 8,6 Md $ | +5,6 Md $ |
+| Trajets | 6,9 Md | 6,4 Md | 13,6 Md |
+| Ventes et marketing | 4,6 Md $ | 4,8 Md $ | 4,9 Md $ |
+| Ventes et marketing par trajet | 0,67 $ | 0,75 $ | 0,36 $ |
+| Résultat opérationnel | -8,6 Md $ | -3,8 Md $ | +5,6 Md $ |
 
-Les ventes et le marketing coûtaient environ 60 cents par trajet en 2018 et 67 cents en 2019. Sans la rémunération en actions, c’était environ 60 et 64 cents. Il y avait plus de trajets, et chacun demandait plus d’argent.
+Entre 2021 et 2025, les trajets ont doublé et le budget marketing n’a presque pas bougé. Uber publie aussi la fréquence de retour des clients : 6,2 trajets par mois fin 2025. C’est un bon exemple de croissance présentée à côté de son coût.
 
-Deux précisions rendent la comparaison juste. La perte de 2019 comprend une charge exceptionnelle de 3,6 milliards de dollars d’actions versées aux salariés lors de l’entrée en bourse. Sans elle, la perte est d’environ 5,0 milliards. Et le budget marketing sert aussi à garder les clients, pas seulement à en trouver. Ces chiffres ne prouvent donc pas qu’Uber cachait des départs. Ils montrent une chose plus simple : le nombre de trajets ne dit pas si la croissance est gagnée ou achetée.
-
-## Le chiffre qui complète le tableau
-
-Uber publie aussi la fréquence d’utilisation d’un client actif. Au deuxième trimestre 2023, les trajets ont augmenté de 22 %. Le nombre de clients actifs a progressé de 12 %, et les trajets mensuels par client de 9 %, à 5,6. Ce trimestre-là, Uber a publié son premier bénéfice opérationnel : 326 millions de dollars.
-
-La fréquence n’explique pas seule ce bénéfice. La maîtrise des coûts et d’autres changements ont joué. Mais cette répartition montre d’où vient la croissance : de nouvelles personnes, ou des mêmes qui reviennent plus souvent. Fin 2025, on comptait 6,2 trajets par mois pour 202 millions de clients.
-
-Le coût de la croissance a aussi baissé. En 2021, chaque trajet demandait 75 cents de ventes et de marketing, contre 36 cents en 2025, avec deux fois plus de trajets. Une partie de la baisse vient de changements de modèle et de comptabilité dans certains pays. En 2025, Uber a réalisé un bénéfice opérationnel de 5,6 milliards de dollars.
-
-## Les notes ne vous alerteront pas non plus
-
-Des chercheurs ont étudié une plateforme de travail en ligne où la part des travailleurs notés cinq étoiles est passée de 33 % à 85 % en six ans. Une grande partie de cette hausse venait de l’inflation des notes : les gens notaient mieux sans être plus satisfaits.
-
-Les faux avis ajoutent du bruit. Google dit avoir bloqué ou supprimé en 2025 292 millions d’avis Maps contraires à ses règles.
-
-Les enquêtes indépendantes donnent une image plus calme. Dans l’indice américain de satisfaction ACSI, Uber a obtenu 76 points sur 100 en 2024, 75 en 2025 et 76 en 2026. L’entreprise a beaucoup grandi pendant ce temps, et la satisfaction a à peine bougé.
-
-## Le côté de l’offre a besoin de son propre indicateur
-
-Une place de marché peut perdre l’autre moitié de ses utilisateurs alors que les commandes semblent bonnes. Après la pandémie, Uber manquait de chauffeurs. Un projet interne appelé Boomerang devait les faire revenir, et le PDG a lui-même conduit pour le service. Uber a ensuite simplifié l’inscription et affiché la destination aux chauffeurs avant la prise en charge.
-
-La leçon pour toute place de marché : comptez les vendeurs, chauffeurs ou hôtes qui reviennent avec autant de soin que les acheteurs qui reviennent.
+Un seul indicateur n’explique pas ce tournant. La perte de 2019 comprend une charge exceptionnelle de 3,6 milliards de dollars d’actions lors de l’entrée en bourse, 2021 était une année de pandémie, et des changements de modèle et de comptabilité dans certains pays ont ensuite réduit les dépenses de marketing.
 
 ## Que suivre à la place
 
@@ -73,16 +83,10 @@ L’idée de la North Star reste utile. Elle fonctionne quand l’indicateur com
 
 ## Sources
 
-- [Uber S-1, 2019](https://www.sec.gov/Archives/edgar/data/1543151/000119312519103850/d647752ds1.htm) : ventes et marketing, remises de 2018
-- [Uber 10-K pour 2019](https://www.sec.gov/Archives/edgar/data/0001543151/000154315120000010/fy2019q410kfinancialst.htm) : ventes et marketing, remises, perte opérationnelle
-- [Résultats d’Uber, 4e trimestre et année 2019](https://www.sec.gov/Archives/edgar/data/1543151/000154315120000005/uberq419earningspressrelea.htm) : trajets, clients actifs
-- [Uber 10-K, 2021](https://www.sec.gov/Archives/edgar/data/1543151/000154315122000008/uber-20211231.htm) : ventes et marketing, trajets de 2021
-- [Résultats d’Uber, 2e trimestre 2023](https://investor.uber.com/news-events/news/press-release-details/2023/Uber-Announces-Results-for-Second-Quarter-2023/default.aspx) : fréquence, premier bénéfice opérationnel
-- [Résultats d’Uber, 4e trimestre 2025](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Fourth-Quarter-and-Full-Year-2025/default.aspx) : clients actifs. Le chiffre 6,2 vient des [diapositives du rapport](https://ca.investing.com/news/company-news/uber-q4-2025-slides-strong-revenue-growth-amid-autonomous-vehicle-push-93CH-4438024)
-- [Uber 10-K, 2025](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm) : ventes et marketing, trajets, bénéfice opérationnel de 2025
-- [ACSI Travel Study 2025](https://theacsi.com/wp-content/uploads/2025/04/25apr_Travel-Study-FINAL-1.pdf) et [ACSI Travel Study 2026](https://theacsi.com/wp-content/uploads/2026/04/26apr_Travel-Study-FINAL.pdf)
-- [Filippas, Horton et Golden, Reputation Inflation, Marketing Science, 2022](https://www.nber.org/papers/w25857.pdf)
-- [Google Maps, avril 2026](https://blog.google/products-and-platforms/products/maps/new-ways-were-protecting-businesses-on-maps)
-- [Insider sur Project Boomerang, 2023](https://finance.yahoo.com/news/uber-ceo-moonlighted-driver-changed-203546776.html) et [Insider sur les changements pour les chauffeurs](https://www.yahoo.com/news/ubers-ceo-became-undercover-boss-124500417.html)
+- [Uber 10-K pour 2019](https://www.sec.gov/Archives/edgar/data/0001543151/000154315120000010/fy2019q410kfinancialst.htm) : ventes et marketing, résultat opérationnel
+- [Résultats d’Uber, 4e trimestre et année 2019](https://www.sec.gov/Archives/edgar/data/1543151/000154315120000005/uberq419earningspressrelea.htm) : trajets
+- [Uber 10-K pour 2021](https://www.sec.gov/Archives/edgar/data/1543151/000154315122000008/uber-20211231.htm) : trajets, ventes et marketing, résultat opérationnel
+- [Uber 10-K pour 2025](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm) : trajets, ventes et marketing, résultat opérationnel
+- [Résultats d’Uber, 4e trimestre 2025](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Fourth-Quarter-and-Full-Year-2025/default.aspx). Le chiffre 6,2 vient des [diapositives du rapport](https://ca.investing.com/news/company-news/uber-q4-2025-slides-strong-revenue-growth-amid-autonomous-vehicle-push-93CH-4438024)
 
-Le coût par trajet est notre propre calcul : ventes et marketing divisés par le nombre de trajets.
+Le coût par trajet et le modèle sont nos propres calculs.
