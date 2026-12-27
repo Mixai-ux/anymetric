@@ -13,7 +13,6 @@ stats:
   label: Online-Umsatz im Handel
 - value: 50+
   label: UX/CX- und Produkt-Audits
-status: draft
 source: '69117e2b99'
 updated: '2026-12-22'
 faq:

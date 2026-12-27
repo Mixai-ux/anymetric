@@ -11,7 +11,6 @@ stats:
 - {value: +58%, label: 'conversão, trimestre a trimestre'}
 - {value: ×3, label: conversão de pedidos}
 - {value: +103%, label: vendas online no varejo}
-status: draft
 source: '9f0af285d7'
 updated: '2026-12-22'
 faq:

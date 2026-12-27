@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Form from './Form.astro';
 import NorthStar from './NorthStar.astro';
-import { LOCALES } from '../lib/locales.mjs';
+import { LOCALES, ORG } from '../lib/locales.mjs';
 import { sections } from '../lib/body';
 import { fmtDate, href, insights, label, ui, url } from '../lib/site';
 const { lang, slug, entry } = Astro.props;
@@ -11,7 +11,7 @@ const t = ui(lang);
 const s = insights.find((i) => i.id === lang)!.data;
 const list = href(lang, '/insights/');
 const link = url(lang, slug);
-const org = { '@id': LOCALES[lang].site + '/#org' };
+const org = { '@id': ORG };
 const trail = [{ name: t.home, item: url(lang, '') }, { name: s.nav, item: url(lang, 'insights/') }, { name: d.h1 }];
 const schema = [
   { '@type': 'BreadcrumbList', itemListElement: trail.map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })) },

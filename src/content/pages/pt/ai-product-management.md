@@ -9,7 +9,6 @@ service:
   type: Gestão de produtos de IA
 stats:
 - {value: 50+, label: auditorias de UX/CX e produto}
-status: draft
 source: '5759708bfc'
 updated: '2026-12-22'
 faq:

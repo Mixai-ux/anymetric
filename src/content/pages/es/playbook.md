@@ -5,7 +5,6 @@ nav: 'Playbook de crecimiento'
 h1: 'El playbook de crecimiento de producto'
 sub: 'Cómo encontrar la métrica que le cuesta dinero, corregirla y demostrar que la corrección funcionó. Gratis, con fuentes y una lista de control para imprimir.'
 form: playbook
-status: draft
 source: '4b30f33578'
 updated: '2026-12-25'
 faq:

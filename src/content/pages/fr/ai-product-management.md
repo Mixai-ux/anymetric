@@ -10,7 +10,6 @@ service:
 stats:
 - value: 50+
   label: audits UX/CX et produit
-status: draft
 source: '5759708bfc'
 updated: '2026-12-24'
 faq:

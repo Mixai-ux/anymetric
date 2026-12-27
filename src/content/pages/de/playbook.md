@@ -5,7 +5,6 @@ nav: 'Product Growth Playbook'
 h1: 'Das Product Growth Playbook'
 sub: 'Wie Sie die Kennzahl finden, die Sie Geld kostet, das Problem beheben und die Wirkung belegen. Kostenlos, mit Quellen und einer Checkliste zum Ausdrucken.'
 form: playbook
-status: draft
 source: '4b30f33578'
 updated: '2026-12-25'
 faq:

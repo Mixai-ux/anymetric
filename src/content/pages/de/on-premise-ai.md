@@ -7,7 +7,6 @@ sub: 'Wir installieren KI-Systeme auf einer Infrastruktur, die Sie kontrollieren
 service:
   name: 'On-Premise-KI: Ihre Modelle, Ihre Server, Ihre Daten'
   type: On-Premise-KI
-status: draft
 source: 'cc2aab070a'
 updated: '2026-12-22'
 faq:

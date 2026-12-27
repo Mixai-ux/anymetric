@@ -7,7 +7,6 @@ sub: Un líder de producto sénior decide qué construir, para quién y qué mé
 service:
   name: Desarrollo de producto y equipo a medida
   type: Desarrollo de producto y consultoría de TI
-status: draft
 source: 'ff4287f34a'
 updated: '2026-12-24'
 faq:

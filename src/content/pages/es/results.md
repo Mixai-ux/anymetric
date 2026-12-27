@@ -16,7 +16,6 @@ stats:
   label: ventas online en retail
 - value: 50+
   label: auditorías de UX/CX y producto
-status: draft
 source: '69117e2b99'
 updated: '2026-12-24'
 faq:

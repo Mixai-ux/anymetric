@@ -14,7 +14,6 @@ stats:
   label: conversion en commande
 - value: +103%
   label: ventes en ligne, retail
-status: draft
 source: '9f0af285d7'
 updated: '2026-12-24'
 faq:

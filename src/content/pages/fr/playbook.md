@@ -5,7 +5,6 @@ nav: 'Playbook de croissance'
 h1: 'Le playbook de croissance produit'
 sub: 'Comment trouver l’indicateur qui vous coûte de l’argent, le corriger et prouver que la correction a marché. Gratuit, avec les sources et une liste de contrôle à imprimer.'
 form: playbook
-status: draft
 source: '4b30f33578'
 updated: '2026-12-25'
 faq:

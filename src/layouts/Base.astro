@@ -2,7 +2,7 @@
 import '../styles/site.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { LOCALES } from '../lib/locales.mjs';
+import { LOCALES, ORG } from '../lib/locales.mjs';
 import { alternates, homes, ui, url } from '../lib/site';
 
 interface Props { dock?: string; lang: string; slug: string; title: string; description: string; noindex?: boolean; schema?: object[]; markdown?: boolean; article?: { published: string; updated: string } }
@@ -11,11 +11,13 @@ const loc = LOCALES[lang];
 const t = ui(lang);
 const canonical = url(lang, slug);
 const alts = noindex ? [] : alternates(slug);
-const org = loc.site + '/#org';
+const org = ORG;
+const main = LOCALES.en.site;
 const graph = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'Organization', '@id': org, name: 'Anymetric', url: loc.site + '/', logo: loc.site + '/android-chrome-512.png',
+  { '@type': 'Organization', '@id': org, name: 'Anymetric', url: main + '/', sameAs: [LOCALES.ru.site + '/'], logo: main + '/android-chrome-512.png',
     email: 'lab@anymetric.ai', description: (homes.find((h) => h.id === lang)!.data as any).orgDescription,
-    address: { '@type': 'PostalAddress', addressCountry: 'RS' } },
+    address: { '@type': 'PostalAddress', addressLocality: 'Subotica', addressCountry: 'RS' },
+    knowsAbout: ['Product management', 'AI product management', 'E-commerce', 'SaaS', 'Conversion rate optimization', 'Customer retention', 'UX audit', 'Generative engine optimization'] },
   ...(slug === '' ? [{ '@type': 'WebSite', '@id': loc.site + '/#website', url: canonical, name: 'Anymetric', inLanguage: loc.code, publisher: { '@id': org } }] : []),
   ...schema,
 ] };
@@ -31,7 +33,7 @@ const fonts = lang === 'ru' ? [it('cyrillic-800'), it('cyrillic-400')] : lang ==
 <script is:inline>document.documentElement.className+=' js'</script>
 <title>{title}</title>
 <meta name="description" content={description}>
-{noindex && <meta name="robots" content="noindex">}
+<meta name="robots" content={noindex ? 'noindex' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'}>
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#fafafa">
 {!noindex && <link rel="canonical" href={canonical}>}
@@ -59,11 +61,14 @@ const fonts = lang === 'ru' ? [it('cyrillic-800'), it('cyrillic-400')] : lang ==
 <script type="application/ld+json" is:inline set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
 </head>
 <body>
+<!-- Cloudflare must not scramble the email: crawlers and AI engines read it. -->
+<!--email_off-->
 <a class="skip" href="#main">{t.skip}</a>
 <div class="progress" id="bar" aria-hidden="true"></div>
 <Header lang={lang} slug={slug} />
 <main id="main"><slot /></main>
 <Footer lang={lang} slug={slug} />
+<!--/email_off-->
 {dock && <div class="dock" id="dock"><a class="btn" href={dock} data-event="CTA Click — Free Audit">{t.getAudit} {loc.dir === 'rtl' ? '←' : '→'}</a></div>}
 <script>
   import '../scripts/site.js';
