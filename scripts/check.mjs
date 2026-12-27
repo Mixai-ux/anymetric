@@ -65,6 +65,8 @@ if (!isRu) {
     if (!csp.includes(createHash('sha256').update(s.innerHTML).digest('base64'))) errors.push(`${f}: inline script blocked by CSP`);
 }
 if (errors.length) { console.error(errors.join('\n') + `\n\n${errors.length} problem(s)`); process.exit(1); }
+// AI licence: robots.txt must point to it on its own host.
+if (!readFileSync(join(dir, 'robots.txt'), 'utf8').startsWith(`License: ${HOST}/license.xml`) || !existsSync(join(dir, 'license.xml'))) { console.error('license.xml is missing or not in robots.txt'); process.exit(1); }
 // IndexNow key file must hold its own name.
 const key = readdirSync(dir).find((f) => /^[0-9a-f]{32}\.txt$/.test(f));
 if (!key || readFileSync(join(dir, key), 'utf8').trim() !== key.slice(0, 32)) { console.error('IndexNow key file is missing or wrong'); process.exit(1); }

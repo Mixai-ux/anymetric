@@ -21,6 +21,9 @@
 /files/*
   X-Robots-Tag: noindex
 
+/license.xml
+  Content-Type: application/rsl+xml; charset=utf-8
+
 # Markdown copies are for AI agents; the HTML page stays the indexed version.
 /*.md
   X-Robots-Tag: noindex

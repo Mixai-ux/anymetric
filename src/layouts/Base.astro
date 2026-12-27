@@ -40,6 +40,7 @@ const fonts = lang === 'ru' ? [it('cyrillic-800'), it('cyrillic-400')] : lang ==
 {alts.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href}>)}
 {alts.some((a) => a.lang === 'en') && <link rel="alternate" hreflang="x-default" href={url('en', slug)}>}
 {markdown && !noindex && <link rel="alternate" type="text/markdown" href={canonical + '.md'}>}
+<link rel="license" type="application/rsl+xml" href="/license.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
