@@ -1,6 +1,6 @@
 ---
 title: Terms of Service
-date: 'Effective date: 1 April 2026'
+date: 'Effective date: 27 December 2026'
 ---
 
 By accessing anymetric.ai or engaging our services, you agree to the following terms.
@@ -33,6 +33,10 @@ Our liability is limited to the fees paid for the specific engagement in questio
 
 These terms are governed by the laws of the Republic of Serbia. Disputes will be resolved by the competent court in Subotica.
 
-## 8. Contact
+## 8. Website content and AI
+
+Search engines may index this website free of charge. AI companies may use its public texts to train models and to answer questions, also free of charge, if they credit Anymetric and give a working link to the source page wherever the content is shown or quoted. All other rights are reserved. The same terms in machine-readable form: [license.xml](/license.xml).
+
+## 9. Contact
 
 [lab@anymetric.ai](mailto:lab@anymetric.ai)
